@@ -1,0 +1,43 @@
+name: Actualizar ofertas
+
+on:
+  schedule:
+    - cron: "7 * * * *"      # cada hora, en el minuto 7 (hora UTC)
+  workflow_dispatch:          # botón "Run workflow" para lanzarlo a mano
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Revisar las webs de empleo
+        run: python -m scraper.main
+
+      - name: Guardar cambios (si hay ofertas nuevas o cerradas)
+        run: |
+          git config user.name "actualizador-practicas"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/data.json docs/index.html
+          if git diff --cached --quiet; then
+            echo "Sin cambios en las ofertas."
+          else
+            git commit -m "Ofertas actualizadas $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
