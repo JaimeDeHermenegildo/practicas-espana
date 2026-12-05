@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-05",
- "updatedAt": "2026-12-05T22:48+00:00",
+ "updatedAt": "2026-12-05T23:46+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -1308,16 +1308,16 @@
   },
   {
    "pay": "No publicada",
+   "payText": null,
    "start": "2026-10",
    "first_seen": "2026-12-05",
+   "detailed": true,
    "posted": "2026-11-10",
    "city": "Barcelona",
    "uid": "KPMG|1406121833",
    "company": "KPMG",
    "title": "Tech Program - Cyber Microsoft Barcelona - Octubre 2026",
    "url": "https://carreras.kpmg.es/job/Barcelona-L&apos;Hospitalet-de-Llob-Tech-Program-Cyber-Microsoft-Barcelona-Octubre-2026-08908/1406121833/",
-   "payText": null,
-   "detailed": true,
    "area": "Tecnología y datos",
    "type": "Prácticas / beca",
    "deadlineNote": "Sin fecha publicada",
