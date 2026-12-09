@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-09",
- "updatedAt": "2026-12-09T09:57+00:00",
+ "updatedAt": "2026-12-09T11:45+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -19,6 +19,24 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 9715982
+  },
+  {
+   "uid": "KPMG|1464611233",
+   "company": "KPMG",
+   "title": "Rocket Program Madrid - Marketing- Enero 2027\"",
+   "url": "https://carreras.kpmg.es/job/Madrid-Rocket-Program-Madrid-Marketing-Enero-2027-28046/1464611233/",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "pay": "No publicada",
+   "payText": null,
+   "detailed": true,
+   "city": "Madrid",
+   "area": "Marketing y comunicación",
+   "type": "Prácticas / beca",
+   "start": "2027-01",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 6264094
   },
   {
    "pay": "No publicada",
@@ -1688,7 +1706,7 @@
   "Citi": "ERROR (RuntimeError); conservadas 4",
   "J.P. Morgan": "1 prácticas",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "61 prácticas",
+  "KPMG": "62 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
