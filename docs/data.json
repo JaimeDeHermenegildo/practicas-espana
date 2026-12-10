@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-10",
- "updatedAt": "2026-12-10T13:47+00:00",
+ "updatedAt": "2026-12-10T15:46+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -824,24 +824,6 @@
    "first_seen": "2026-12-05",
    "detailed": true,
    "posted": "2026-11-17",
-   "city": "Madrid",
-   "uid": "KPMG|1449050933",
-   "company": "KPMG",
-   "title": "Tech Program - Prácticas Forensic Engineering Madrid Enero 2027",
-   "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Pr%C3%A1cticas-Forensic-Engineering-Madrid-Enero-2027-28046/1449050933/",
-   "area": "Riesgos y compliance",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "portal",
-   "id": 2309370
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": "2027-01",
-   "first_seen": "2026-12-05",
-   "detailed": true,
-   "posted": "2026-11-17",
    "city": "Barcelona",
    "uid": "KPMG|1448913633",
    "company": "KPMG",
@@ -942,6 +924,24 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 8445568
+  },
+  {
+   "pay": "No publicada",
+   "payText": null,
+   "start": "2027-01",
+   "first_seen": "2026-12-05",
+   "detailed": true,
+   "posted": "2026-11-17",
+   "city": "Madrid",
+   "uid": "KPMG|1449050933",
+   "company": "KPMG",
+   "title": "Tech Program - Prácticas Forensic Engineering Madrid Enero 2027",
+   "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Pr%C3%A1cticas-Forensic-Engineering-Madrid-Enero-2027-28046/1449050933/",
+   "area": "Riesgos y compliance",
+   "type": "Prácticas / beca",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 2309370
   },
   {
    "pay": "No publicada",
