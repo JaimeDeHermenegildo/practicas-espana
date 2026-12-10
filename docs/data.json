@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-10",
- "updatedAt": "2026-12-10T11:48+00:00",
+ "updatedAt": "2026-12-10T13:47+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -1043,24 +1043,6 @@
    "first_seen": "2026-12-05",
    "detailed": true,
    "posted": "2026-11-14",
-   "city": "Madrid",
-   "uid": "KPMG|1448539433",
-   "company": "KPMG",
-   "title": "Tech Program - Consultoría Consumo - Enero 2027 Madrid",
-   "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Consultor%C3%ADa-Consumo-Enero-2027-Madrid-28046/1448539433/",
-   "area": "Consultoría",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "portal",
-   "id": 3721988
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": "2027-01",
-   "first_seen": "2026-12-05",
-   "detailed": true,
-   "posted": "2026-11-14",
    "city": "Valencia",
    "uid": "KPMG|1438154533",
    "company": "KPMG",
@@ -1125,6 +1107,24 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 2089143
+  },
+  {
+   "pay": "No publicada",
+   "payText": null,
+   "start": "2027-01",
+   "first_seen": "2026-12-05",
+   "detailed": true,
+   "posted": "2026-11-14",
+   "city": "Madrid",
+   "uid": "KPMG|1448539433",
+   "company": "KPMG",
+   "title": "Tech Program - Consultoría Consumo - Enero 2027 Madrid",
+   "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Consultor%C3%ADa-Consumo-Enero-2027-Madrid-28046/1448539433/",
+   "area": "Consultoría",
+   "type": "Prácticas / beca",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 3721988
   },
   {
    "pay": "No publicada",
