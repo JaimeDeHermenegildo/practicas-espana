@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-11",
- "updatedAt": "2026-12-11T15:38+00:00",
+ "updatedAt": "2026-12-11T17:30+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -637,22 +637,6 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 6350689
-  },
-  {
-   "pay": "No publicada",
-   "start": "2027",
-   "first_seen": "2026-12-05",
-   "posted": "2026-11-23",
-   "city": "Madrid",
-   "uid": "J.P. Morgan|210810920",
-   "company": "J.P. Morgan",
-   "title": "2027 Global Private Bank Advisor Program - Full-time - Madrid",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810920/",
-   "area": "Wealth management",
-   "type": "Graduate programme",
-   "deadlineNote": "Sin fecha: cierra al cubrirse las plazas",
-   "check": "portal",
-   "id": 8287984
   },
   {
    "pay": "No publicada",
@@ -1586,6 +1570,7 @@
  ],
  "status": {
   "Banco Santander": "Ninguna práctica abierta en España en la última revisión.",
+  "J.P. Morgan": "Ninguna práctica abierta en España en la última revisión.",
   "HSBC": "Todavía no se revisa automáticamente (próxima fase). Consulta su web de empleo.",
   "Société Générale": "Todavía no se revisa automáticamente (próxima fase). Consulta su web de empleo."
  },
@@ -1704,7 +1689,7 @@
   "BBVA": "ERROR (RuntimeError); conservadas 1",
   "Deutsche Bank": "ERROR (RuntimeError); conservadas 3",
   "Citi": "ERROR (RuntimeError); conservadas 4",
-  "J.P. Morgan": "1 prácticas",
+  "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
   "KPMG": "62 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
