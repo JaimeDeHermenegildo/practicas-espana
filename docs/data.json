@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-11",
- "updatedAt": "2026-12-11T13:36+00:00",
+ "updatedAt": "2026-12-11T15:38+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -57,19 +57,19 @@
    "id": 3464892
   },
   {
+   "pay": "No publicada",
+   "payText": null,
+   "start": "2027-01",
+   "first_seen": "2026-12-11",
+   "detailed": true,
+   "posted": "2026-12-11",
+   "city": "Madrid",
    "uid": "KPMG|1465464533",
    "company": "KPMG",
    "title": "Rocket Program Madrid - Prácticas Corporate Finance M&A Sector Financiero - Enero 2027",
    "url": "https://carreras.kpmg.es/job/Madrid-Rocket-Program-Madrid-Pr%C3%A1cticas-Corporate-Finance-M&A-Sector-Financiero-Enero-2027-28046/1465464533/",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "pay": "No publicada",
-   "payText": null,
-   "detailed": true,
-   "city": "Madrid",
    "area": "Investment Banking",
    "type": "Prácticas / beca",
-   "start": "2027-01",
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 8753542
