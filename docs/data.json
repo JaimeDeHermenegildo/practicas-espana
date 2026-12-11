@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-11",
- "updatedAt": "2026-12-11T11:36+00:00",
+ "updatedAt": "2026-12-11T13:36+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -55,6 +55,24 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 3464892
+  },
+  {
+   "uid": "KPMG|1465464533",
+   "company": "KPMG",
+   "title": "Rocket Program Madrid - Prácticas Corporate Finance M&A Sector Financiero - Enero 2027",
+   "url": "https://carreras.kpmg.es/job/Madrid-Rocket-Program-Madrid-Pr%C3%A1cticas-Corporate-Finance-M&A-Sector-Financiero-Enero-2027-28046/1465464533/",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "pay": "No publicada",
+   "payText": null,
+   "detailed": true,
+   "city": "Madrid",
+   "area": "Investment Banking",
+   "type": "Prácticas / beca",
+   "start": "2027-01",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 8753542
   },
   {
    "pay": "No publicada",
@@ -671,24 +689,6 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 6073535
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": null,
-   "first_seen": "2026-12-05",
-   "detailed": true,
-   "posted": "2026-11-22",
-   "city": "Valencia",
-   "uid": "KPMG|1459528733",
-   "company": "KPMG",
-   "title": "Graduate Program Abogados DRI Valencia - Prácticas Máster de Acceso a la Abogacía",
-   "url": "https://carreras.kpmg.es/job/Valencia-Graduate-Program-Abogados-DRI-Valencia-Pr%C3%A1cticas-M%C3%A1ster-de-Acceso-a-la-Abogac%C3%ADa-46023/1459528733/",
-   "area": "Legal",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "portal",
-   "id": 1100450
   },
   {
    "pay": "No publicada",
