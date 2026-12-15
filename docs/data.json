@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-15",
- "updatedAt": "2026-12-15T10:02+00:00",
+ "updatedAt": "2026-12-15T11:43+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -251,24 +251,6 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 7607672
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": "2027-01",
-   "first_seen": "2026-12-05",
-   "detailed": true,
-   "posted": "2026-12-12",
-   "city": "Madrid",
-   "uid": "KPMG|1447954533",
-   "company": "KPMG",
-   "title": "Tech Program - Prácticas Ciberseguridad Generalista - Enero 2027 Madrid",
-   "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Pr%C3%A1cticas-Ciberseguridad-Generalista-Enero-2027-Madrid-28046/1447954533/",
-   "area": "Tecnología y datos",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "portal",
-   "id": 4959836
   },
   {
    "pay": "No publicada",
@@ -1652,7 +1634,7 @@
   "Citi": "ERROR (RuntimeError); conservadas 4",
   "J.P. Morgan": "1 prácticas",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "59 prácticas",
+  "KPMG": "58 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
