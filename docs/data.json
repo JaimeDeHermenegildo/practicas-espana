@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-15",
- "updatedAt": "2026-12-15T07:57+00:00",
+ "updatedAt": "2026-12-15T10:02+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -386,24 +386,6 @@
    "detailed": true,
    "posted": "2026-12-03",
    "city": "Madrid",
-   "uid": "KPMG|1444641633",
-   "company": "KPMG",
-   "title": "Rocket Program Madrid - Prácticas Enero 2027",
-   "url": "https://carreras.kpmg.es/job/Madrid-Rocket-Program-Madrid-Pr%C3%A1cticas-Enero-2027-28046/1444641633/",
-   "area": "Varias áreas",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "portal",
-   "id": 108495
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": "2027-01",
-   "first_seen": "2026-12-05",
-   "detailed": true,
-   "posted": "2026-12-03",
-   "city": "Madrid",
    "uid": "KPMG|1454426733",
    "company": "KPMG",
    "title": "Rocket Program Madrid - Governance, Risk & Compliance - Enero 2027",
@@ -413,6 +395,24 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 4555380
+  },
+  {
+   "pay": "No publicada",
+   "payText": null,
+   "start": "2027-01",
+   "first_seen": "2026-12-05",
+   "detailed": true,
+   "posted": "2026-12-03",
+   "city": "Madrid",
+   "uid": "KPMG|1444641633",
+   "company": "KPMG",
+   "title": "Rocket Program Madrid - Prácticas Enero 2027",
+   "url": "https://carreras.kpmg.es/job/Madrid-Rocket-Program-Madrid-Pr%C3%A1cticas-Enero-2027-28046/1444641633/",
+   "area": "Varias áreas",
+   "type": "Prácticas / beca",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 108495
   },
   {
    "pay": "No publicada",
@@ -1036,24 +1036,6 @@
   {
    "pay": "No publicada",
    "payText": null,
-   "start": "2026-10",
-   "first_seen": "2026-12-05",
-   "detailed": true,
-   "posted": "2026-11-18",
-   "city": "Madrid",
-   "uid": "KPMG|1439626233",
-   "company": "KPMG",
-   "title": "Rocket Program Madrid - Prácticas Corporate Finance M&A Sector Financiero - Octubre 2026",
-   "url": "https://carreras.kpmg.es/job/Madrid-Rocket-Program-Madrid-Pr%C3%A1cticas-Corporate-Finance-M&A-Sector-Financiero-Octubre-2026-28046/1439626233/",
-   "area": "Investment Banking",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "portal",
-   "id": 4537555
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
    "start": "2027-01",
    "first_seen": "2026-12-05",
    "detailed": true,
@@ -1670,7 +1652,7 @@
   "Citi": "ERROR (RuntimeError); conservadas 4",
   "J.P. Morgan": "1 prácticas",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "60 prácticas",
+  "KPMG": "59 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
