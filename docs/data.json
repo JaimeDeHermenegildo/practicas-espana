@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-15",
- "updatedAt": "2026-12-15T17:29+00:00",
+ "updatedAt": "2026-12-15T19:28+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -19,6 +19,24 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 1041124
+  },
+  {
+   "uid": "KPMG|1466498233",
+   "company": "KPMG",
+   "title": "Graduate Program Abogados | Prácticas RAC Área Legal | KPMG Valencia",
+   "url": "https://carreras.kpmg.es/job/Valencia-Graduate-Program-Abogados-Pr%C3%A1cticas-RAC-%C3%81rea-Legal-KPMG-Valencia-46023/1466498233/",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "pay": "No publicada",
+   "payText": null,
+   "detailed": true,
+   "city": "Valencia",
+   "area": "Legal",
+   "type": "Prácticas / beca",
+   "start": null,
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 2886263
   },
   {
    "pay": "No publicada",
@@ -1598,7 +1616,7 @@
   "Citi": "ERROR (RuntimeError); conservadas 4",
   "J.P. Morgan": "1 prácticas",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "56 prácticas",
+  "KPMG": "57 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
