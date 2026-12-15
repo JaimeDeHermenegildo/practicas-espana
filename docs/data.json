@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-15",
- "updatedAt": "2026-12-15T19:28+00:00",
+ "updatedAt": "2026-12-15T21:12+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -21,19 +21,19 @@
    "id": 1041124
   },
   {
+   "pay": "No publicada",
+   "payText": null,
+   "start": null,
+   "first_seen": "2026-12-15",
+   "detailed": true,
+   "posted": "2026-12-15",
+   "city": "Valencia",
    "uid": "KPMG|1466498233",
    "company": "KPMG",
    "title": "Graduate Program Abogados | Prácticas RAC Área Legal | KPMG Valencia",
    "url": "https://carreras.kpmg.es/job/Valencia-Graduate-Program-Abogados-Pr%C3%A1cticas-RAC-%C3%81rea-Legal-KPMG-Valencia-46023/1466498233/",
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-15",
-   "pay": "No publicada",
-   "payText": null,
-   "detailed": true,
-   "city": "Valencia",
    "area": "Legal",
    "type": "Prácticas / beca",
-   "start": null,
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 2886263
