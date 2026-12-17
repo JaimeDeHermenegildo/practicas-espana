@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-17",
- "updatedAt": "2026-12-17T10:45+00:00",
+ "updatedAt": "2026-12-17T11:40+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -37,6 +37,24 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 9754928
+  },
+  {
+   "uid": "KPMG|1467233533",
+   "company": "KPMG",
+   "title": "Beca Legal | Prácticas Laboral | KPMG Abogados Vigo",
+   "url": "https://carreras.kpmg.es/job/Vigo-Beca-Legal-Pr%C3%A1cticas-Laboral-KPMG-Abogados-Vigo-36201/1467233533/",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "pay": "No publicada",
+   "payText": null,
+   "detailed": true,
+   "city": "Vigo",
+   "area": "Legal",
+   "type": "Prácticas / beca",
+   "start": null,
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 1209851
   },
   {
    "pay": "No publicada",
@@ -1558,7 +1576,7 @@
   "Citi": "ERROR (RuntimeError); conservadas 2",
   "J.P. Morgan": "ERROR (JSONDecodeError); conservadas 1",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "56 prácticas",
+  "KPMG": "57 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
