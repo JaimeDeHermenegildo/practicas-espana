@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-17",
- "updatedAt": "2026-12-17T15:42+00:00",
+ "updatedAt": "2026-12-17T16:43+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -55,6 +55,42 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 1209851
+  },
+  {
+   "uid": "KPMG|1467392433",
+   "company": "KPMG",
+   "title": "Graduate Program Abogados - Prácticas Fiscal CTS - Septiembre 2027 KPMG Bilbao",
+   "url": "https://carreras.kpmg.es/job/Bilbao-Graduate-Program-Abogados-Pr%C3%A1cticas-Fiscal-CTS-Septiembre-2027-KPMG-Bilbao-48009/1467392433/",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "pay": "No publicada",
+   "payText": null,
+   "detailed": true,
+   "city": "Bilbao",
+   "area": "Fiscal",
+   "type": "Prácticas / beca",
+   "start": "2027-09",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 6605357
+  },
+  {
+   "uid": "KPMG|1467397633",
+   "company": "KPMG",
+   "title": "Graduate Program Abogados - Prácticas Legal Mercantil  - Septiembre 2027 KPMG Bilbao",
+   "url": "https://carreras.kpmg.es/job/Bilbao-Graduate-Program-Abogados-Pr%C3%A1cticas-Legal-Mercantil-Septiembre-2027-KPMG-Bilbao-48009/1467397633/",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "pay": "No publicada",
+   "payText": null,
+   "detailed": true,
+   "city": "Bilbao",
+   "area": "Legal",
+   "type": "Prácticas / beca",
+   "start": "2027-09",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 7776369
   },
   {
    "pay": "No publicada",
@@ -906,24 +942,6 @@
    "id": 8255894
   },
   {
-   "pay": "No publicada",
-   "payText": null,
-   "start": "2027-01",
-   "first_seen": "2026-12-05",
-   "detailed": true,
-   "posted": "2026-11-26",
-   "city": "Sevilla",
-   "uid": "KPMG|1452040333",
-   "company": "KPMG",
-   "title": "Rocket Program Sevilla- Auditoría- Enero 2027",
-   "url": "https://carreras.kpmg.es/job/Sevilla-Rocket-Program-Sevilla-Auditor%C3%ADa-Enero-2027-41012/1452040333/",
-   "area": "Auditoría",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "portal",
-   "id": 118264
-  },
-  {
    "company": "BNP Paribas",
    "title": "Beca OPC (Operational Permanent Control) – Nickel",
    "area": "Riesgos y compliance",
@@ -1576,7 +1594,7 @@
   "Citi": "ERROR (RuntimeError); conservadas 2",
   "J.P. Morgan": "ERROR (JSONDecodeError); conservadas 1",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "57 prácticas",
+  "KPMG": "58 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
