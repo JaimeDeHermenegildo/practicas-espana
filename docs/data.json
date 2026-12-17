@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-17",
- "updatedAt": "2026-12-17T17:36+00:00",
+ "updatedAt": "2026-12-17T18:45+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -93,19 +93,19 @@
    "id": 7776369
   },
   {
+   "pay": "No publicada",
+   "payText": null,
+   "start": "2027-09",
+   "first_seen": "2026-12-17",
+   "detailed": true,
+   "posted": "2026-12-17",
+   "city": "Las Palmas",
    "uid": "KPMG|1467440333",
    "company": "KPMG",
    "title": "Graduate Program Abogados - Prácticas Mercantil - Septiembre 2027 Las Palmas",
    "url": "https://carreras.kpmg.es/job/Las-Palmas-Graduate-Program-Abogados-Pr%C3%A1cticas-Mercantil-Septiembre-2027-Las-Palmas-35003/1467440333/",
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-17",
-   "pay": "No publicada",
-   "payText": null,
-   "detailed": true,
-   "city": "Las Palmas",
    "area": "Legal",
    "type": "Prácticas / beca",
-   "start": "2027-09",
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 3548714
