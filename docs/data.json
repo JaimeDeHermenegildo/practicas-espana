@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "updatedAt": "2026-12-18T14:48+00:00",
+ "updatedAt": "2026-12-18T15:41+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -361,24 +361,6 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 8055957
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": "2027-01",
-   "first_seen": "2026-12-05",
-   "detailed": true,
-   "posted": "2026-12-16",
-   "city": "Barcelona",
-   "uid": "KPMG|1448922533",
-   "company": "KPMG",
-   "title": "Rocket Program Barcelona - Prácticas Sectors Business Consulting - Enero 2027",
-   "url": "https://carreras.kpmg.es/job/Barcelona-L&apos;Hospitalet-de-Llob-Rocket-Program-Barcelona-Pr%C3%A1cticas-Sectors-Business-Consulting-Enero-2027-08908/1448922533/",
-   "area": "Consultoría",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "portal",
-   "id": 1267961
   },
   {
    "pay": "No publicada",
@@ -1648,7 +1630,7 @@
   "Citi": "ERROR (RuntimeError); conservadas 2",
   "J.P. Morgan": "ERROR (JSONDecodeError); conservadas 1",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "61 prácticas",
+  "KPMG": "60 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
