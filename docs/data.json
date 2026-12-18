@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "updatedAt": "2026-12-18T21:37+00:00",
+ "updatedAt": "2026-12-18T22:39+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -415,17 +415,17 @@
    "id": 8287984
   },
   {
+   "pay": "Salario publicado",
+   "payText": "€37,600",
+   "start": "2026-12",
+   "first_seen": "2026-12-16",
+   "detailed": true,
+   "posted": "2026-12-14",
+   "city": "Madrid",
    "uid": "Citi|26994570",
    "company": "Citi",
    "title": "Banking, Corporate Banking, Placement Analyst, Madrid - Spain, 2027 - June Start",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Madrid--Spain/Banking--Corporate-Banking--Placement-Analyst--Madrid---Spain--2027---June-Start_26994570",
-   "posted": "2026-12-14",
-   "first_seen": "2026-12-16",
-   "pay": "Salario publicado",
-   "payText": "€37,600",
-   "start": "2026-12",
-   "detailed": true,
-   "city": "Madrid",
    "area": "Corporate banking",
    "type": "Off-cycle",
    "deadlineNote": "Sin fecha: revisión continua (rolling)",
@@ -1268,6 +1268,24 @@
    "uid": "BNP Paribas|seed|https://group.bnpparibas/en/careers/job-offer/beca-prevencion-blanqueo-de-capitales"
   },
   {
+   "pay": "Salario publicado",
+   "payText": "€37,600",
+   "start": "2026-09",
+   "first_seen": "2026-12-16",
+   "detailed": true,
+   "posted": "2026-11-18",
+   "city": "Madrid",
+   "uid": "Citi|26996278",
+   "company": "Citi",
+   "title": "Banking, Investment Banking, Placement Analyst, Madrid - Spain 2027",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Madrid--Spain/Banking--Investment-Banking--Placement-Analyst--Madrid---Spain-2027_26996278",
+   "area": "Investment Banking",
+   "type": "Off-cycle",
+   "deadlineNote": "Sin fecha: revisión continua (rolling)",
+   "check": "portal",
+   "id": 5545511
+  },
+  {
    "company": "BNP Paribas",
    "title": "Beca IA Generativa en Front Office",
    "area": "Tecnología y datos",
@@ -1285,24 +1303,6 @@
    "updated": true,
    "deadlineNote": "Sin fecha publicada",
    "uid": "BNP Paribas|seed|https://group.bnpparibas/en/careers/job-offer/beca-ia-generativa-en-front-office"
-  },
-  {
-   "uid": "Citi|26996278",
-   "company": "Citi",
-   "title": "Banking, Investment Banking, Placement Analyst, Madrid - Spain 2027",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Madrid--Spain/Banking--Investment-Banking--Placement-Analyst--Madrid---Spain-2027_26996278",
-   "posted": "2026-11-16",
-   "first_seen": "2026-12-16",
-   "pay": "Salario publicado",
-   "payText": "€37,600",
-   "start": "2026-09",
-   "detailed": true,
-   "city": "Madrid",
-   "area": "Investment Banking",
-   "type": "Off-cycle",
-   "deadlineNote": "Sin fecha: revisión continua (rolling)",
-   "check": "portal",
-   "id": 5545511
   },
   {
    "company": "BNP Paribas",
@@ -1627,7 +1627,7 @@
   "Banco Santander": "ERROR (RuntimeError); conservadas 0",
   "BBVA": "ERROR (RuntimeError); conservadas 1",
   "Deutsche Bank": "ERROR (RuntimeError); conservadas 3",
-  "Citi": "ERROR (RuntimeError); conservadas 2",
+  "Citi": "2 prácticas",
   "J.P. Morgan": "ERROR (JSONDecodeError); conservadas 1",
   "Goldman Sachs": "2 prácticas",
   "KPMG": "60 prácticas",
