@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "updatedAt": "2026-12-18T22:39+00:00",
+ "updatedAt": "2026-12-18T23:35+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -343,24 +343,6 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 6201118
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": "2027-01",
-   "first_seen": "2026-12-05",
-   "detailed": true,
-   "posted": "2026-12-16",
-   "city": "Barcelona",
-   "uid": "KPMG|1448913633",
-   "company": "KPMG",
-   "title": "Rocket Program Barcelona - Prácticas Governance, Risk & Compliance - Enero 2027",
-   "url": "https://carreras.kpmg.es/job/Barcelona-L&apos;Hospitalet-de-Llob-Rocket-Program-Barcelona-Pr%C3%A1cticas-Governance%2C-Risk-&-Compliance-Enero-2027-08908/1448913633/",
-   "area": "Riesgos y compliance",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "portal",
-   "id": 8055957
   },
   {
    "pay": "No publicada",
@@ -737,24 +719,6 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 4555380
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": null,
-   "first_seen": "2026-12-05",
-   "detailed": true,
-   "posted": "2026-12-03",
-   "city": "Valencia",
-   "uid": "KPMG|1463139333",
-   "company": "KPMG",
-   "title": "Graduate Program Abogados RAC Valencia - Prácticas Máster de Acceso a la Abogacía | Prácticas enero",
-   "url": "https://carreras.kpmg.es/job/Valencia-Graduate-Program-Abogados-RAC-Valencia-Pr%C3%A1cticas-M%C3%A1ster-de-Acceso-a-la-Abogac%C3%ADa-Pr%C3%A1cticas-enero-46023/1463139333/",
-   "area": "Legal",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "portal",
-   "id": 1165712
   },
   {
    "company": "BNP Paribas",
@@ -1630,7 +1594,7 @@
   "Citi": "2 prácticas",
   "J.P. Morgan": "ERROR (JSONDecodeError); conservadas 1",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "60 prácticas",
+  "KPMG": "58 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
