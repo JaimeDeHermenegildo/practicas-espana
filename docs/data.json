@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "updatedAt": "2026-12-19T04:43+00:00",
+ "updatedAt": "2026-12-19T05:38+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -1592,7 +1592,7 @@
   "BBVA": "ERROR (RuntimeError); conservadas 1",
   "Deutsche Bank": "ERROR (RuntimeError); conservadas 3",
   "Citi": "ERROR (RuntimeError); conservadas 2",
-  "J.P. Morgan": "ERROR (RuntimeError); conservadas 1",
+  "J.P. Morgan": "ERROR (JSONDecodeError); conservadas 1",
   "Goldman Sachs": "2 prácticas",
   "KPMG": "58 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
