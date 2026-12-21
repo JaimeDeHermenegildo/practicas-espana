@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-21",
- "updatedAt": "2026-12-21T09:01+00:00",
+ "updatedAt": "2026-12-21T10:00+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -37,6 +37,24 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 5298723
+  },
+  {
+   "uid": "KPMG|1468142633",
+   "company": "KPMG",
+   "title": "Tech Program - Prácticas CIO Advisory - Marzo 2026 Madrid",
+   "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Pr%C3%A1cticas-CIO-Advisory-Marzo-2026-Madrid-28046/1468142633/",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "pay": "No publicada",
+   "payText": null,
+   "detailed": true,
+   "city": "Madrid",
+   "area": "Investment Banking",
+   "type": "Prácticas / beca",
+   "start": "2026-03",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 514576
   },
   {
    "pay": "No publicada",
@@ -1594,7 +1612,7 @@
   "Citi": "ERROR (RuntimeError); conservadas 2",
   "J.P. Morgan": "1 prácticas",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "58 prácticas",
+  "KPMG": "59 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
