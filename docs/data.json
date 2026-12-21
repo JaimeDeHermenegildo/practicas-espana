@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-21",
- "updatedAt": "2026-12-21T14:02+00:00",
+ "updatedAt": "2026-12-21T14:55+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -489,22 +489,6 @@
    "id": 2886263
   },
   {
-   "pay": "No publicada",
-   "start": "2027",
-   "first_seen": "2026-12-14",
-   "posted": "2026-12-14",
-   "city": "Madrid",
-   "uid": "J.P. Morgan|210810920",
-   "company": "J.P. Morgan",
-   "title": "2027 Global Private Bank Advisor Program - Full-time - Madrid",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810920/",
-   "area": "Wealth management",
-   "type": "Graduate programme",
-   "deadlineNote": "Sin fecha: cierra al cubrirse las plazas",
-   "check": "portal",
-   "id": 8287984
-  },
-  {
    "pay": "Salario publicado",
    "payText": "€37,600",
    "start": "2026-12",
@@ -665,6 +649,24 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 7607672
+  },
+  {
+   "uid": "KPMG|1447954533",
+   "company": "KPMG",
+   "title": "Tech Program - Prácticas Ciberseguridad Generalista - Enero 2027 Madrid",
+   "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Pr%C3%A1cticas-Ciberseguridad-Generalista-Enero-2027-Madrid-28046/1447954533/",
+   "posted": "2026-12-12",
+   "first_seen": "2026-12-21",
+   "pay": "No publicada",
+   "payText": null,
+   "detailed": true,
+   "city": "Madrid",
+   "area": "Tecnología y datos",
+   "type": "Prácticas / beca",
+   "start": "2027-01",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 4959836
   },
   {
    "pay": "No publicada",
@@ -1492,6 +1494,7 @@
  ],
  "status": {
   "Banco Santander": "Ninguna práctica abierta en España en la última revisión.",
+  "J.P. Morgan": "Ninguna práctica abierta en España en la última revisión.",
   "HSBC": "Todavía no se revisa automáticamente (próxima fase). Consulta su web de empleo.",
   "Société Générale": "Todavía no se revisa automáticamente (próxima fase). Consulta su web de empleo."
  },
@@ -1610,9 +1613,9 @@
   "BBVA": "ERROR (RuntimeError); conservadas 1",
   "Deutsche Bank": "ERROR (RuntimeError); conservadas 3",
   "Citi": "ERROR (RuntimeError); conservadas 2",
-  "J.P. Morgan": "1 prácticas",
+  "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "59 prácticas",
+  "KPMG": "60 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
