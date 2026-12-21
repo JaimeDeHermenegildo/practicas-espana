@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-21",
- "updatedAt": "2026-12-21T10:58+00:00",
+ "updatedAt": "2026-12-21T11:49+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -39,22 +39,40 @@
    "id": 5298723
   },
   {
+   "pay": "No publicada",
+   "payText": null,
+   "start": "2026-03",
+   "first_seen": "2026-12-21",
+   "detailed": true,
+   "posted": "2026-12-21",
+   "city": "Madrid",
    "uid": "KPMG|1468142633",
    "company": "KPMG",
    "title": "Tech Program - Prácticas CIO Advisory - Marzo 2026 Madrid",
    "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Pr%C3%A1cticas-CIO-Advisory-Marzo-2026-Madrid-28046/1468142633/",
+   "area": "Investment Banking",
+   "type": "Prácticas / beca",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 514576
+  },
+  {
+   "uid": "KPMG|1468190033",
+   "company": "KPMG",
+   "title": "Graduate Program - FS Strategy - Septiembre 2027",
+   "url": "https://carreras.kpmg.es/job/Madrid-Graduate-Program-FS-Strategy-Septiembre-2027-28046/1468190033/",
    "posted": "2026-12-21",
    "first_seen": "2026-12-21",
    "pay": "No publicada",
    "payText": null,
    "detailed": true,
    "city": "Madrid",
-   "area": "Investment Banking",
-   "type": "Prácticas / beca",
-   "start": "2026-03",
+   "area": "Consultoría",
+   "type": "Graduate programme",
+   "start": "2027-09",
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
-   "id": 514576
+   "id": 4129432
   },
   {
    "pay": "No publicada",
@@ -1612,7 +1630,7 @@
   "Citi": "ERROR (RuntimeError); conservadas 2",
   "J.P. Morgan": "1 prácticas",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "ERROR (ConnectTimeout); conservadas 59",
+  "KPMG": "60 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
