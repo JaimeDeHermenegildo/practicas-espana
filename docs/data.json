@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "updatedAt": "2026-12-22T12:58+00:00",
+ "updatedAt": "2026-12-22T14:02+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -55,6 +55,24 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 6083003
+  },
+  {
+   "uid": "KPMG|1468640333",
+   "company": "KPMG",
+   "title": "Tech Program - Prácticas Ciberseguridad Identidad Digital Barcelona - Marzo 2027",
+   "url": "https://carreras.kpmg.es/job/Barcelona-L&apos;Hospitalet-de-Llob-Tech-Program-Pr%C3%A1cticas-Ciberseguridad-Identidad-Digital-Barcelona-Marzo-2027-08908/1468640333/",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "pay": "No publicada",
+   "payText": null,
+   "detailed": true,
+   "city": "Barcelona",
+   "area": "Tecnología y datos",
+   "type": "Prácticas / beca",
+   "start": "2027-03",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 1693768
   },
   {
    "pay": "No publicada",
@@ -994,24 +1012,6 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 2700983
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": "2027-01",
-   "first_seen": "2026-12-05",
-   "detailed": true,
-   "posted": "2026-11-27",
-   "city": "Girona",
-   "uid": "KPMG|1442770633",
-   "company": "KPMG",
-   "title": "Prácticas Rocket Program Auditoría Girona - Enero 2027",
-   "url": "https://carreras.kpmg.es/job/Girona-Pr%C3%A1cticas-Rocket-Program-Auditor%C3%ADa-Girona-Enero-2027-17001/1442770633/",
-   "area": "Auditoría",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "portal",
-   "id": 3227109
   },
   {
    "pay": "No publicada",
