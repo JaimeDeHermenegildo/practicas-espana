@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "updatedAt": "2026-12-22T22:44+00:00",
+ "updatedAt": "2026-12-22T23:39+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -1615,7 +1615,7 @@
   "Citi": "ERROR (RuntimeError); conservadas 2",
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "ERROR (ConnectTimeout); conservadas 60",
+  "KPMG": "60 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
