@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "updatedAt": "2026-12-22T14:53+00:00",
+ "updatedAt": "2026-12-22T15:49+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -75,19 +75,19 @@
    "id": 1693768
   },
   {
+   "pay": "No publicada",
+   "payText": null,
+   "start": "2027-01",
+   "first_seen": "2026-12-22",
+   "detailed": true,
+   "posted": "2026-12-22",
+   "city": "Bilbao",
    "uid": "KPMG|1468648433",
    "company": "KPMG",
    "title": "Tech Program Bilbao - Prácticas Consultoría Sector Público - Enero 2027",
    "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Bilbao-Pr%C3%A1cticas-Consultor%C3%ADa-Sector-P%C3%BAblico-Enero-2027-28046/1468648433/",
-   "posted": "2026-12-22",
-   "first_seen": "2026-12-22",
-   "pay": "No publicada",
-   "payText": null,
-   "detailed": true,
-   "city": "Bilbao",
    "area": "Consultoría",
    "type": "Prácticas / beca",
-   "start": "2027-01",
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 4956578
