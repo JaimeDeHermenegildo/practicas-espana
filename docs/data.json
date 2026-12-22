@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "updatedAt": "2026-12-22T14:02+00:00",
+ "updatedAt": "2026-12-22T14:53+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -57,22 +57,40 @@
    "id": 6083003
   },
   {
+   "pay": "No publicada",
+   "payText": null,
+   "start": "2027-03",
+   "first_seen": "2026-12-22",
+   "detailed": true,
+   "posted": "2026-12-22",
+   "city": "Barcelona",
    "uid": "KPMG|1468640333",
    "company": "KPMG",
    "title": "Tech Program - Prácticas Ciberseguridad Identidad Digital Barcelona - Marzo 2027",
    "url": "https://carreras.kpmg.es/job/Barcelona-L&apos;Hospitalet-de-Llob-Tech-Program-Pr%C3%A1cticas-Ciberseguridad-Identidad-Digital-Barcelona-Marzo-2027-08908/1468640333/",
+   "area": "Tecnología y datos",
+   "type": "Prácticas / beca",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 1693768
+  },
+  {
+   "uid": "KPMG|1468648433",
+   "company": "KPMG",
+   "title": "Tech Program Bilbao - Prácticas Consultoría Sector Público - Enero 2027",
+   "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Bilbao-Pr%C3%A1cticas-Consultor%C3%ADa-Sector-P%C3%BAblico-Enero-2027-28046/1468648433/",
    "posted": "2026-12-22",
    "first_seen": "2026-12-22",
    "pay": "No publicada",
    "payText": null,
    "detailed": true,
-   "city": "Barcelona",
-   "area": "Tecnología y datos",
+   "city": "Bilbao",
+   "area": "Consultoría",
    "type": "Prácticas / beca",
-   "start": "2027-03",
+   "start": "2027-01",
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
-   "id": 1693768
+   "id": 4956578
   },
   {
    "pay": "No publicada",
@@ -1597,7 +1615,7 @@
   "Citi": "ERROR (RuntimeError); conservadas 2",
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "59 prácticas",
+  "KPMG": "60 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
