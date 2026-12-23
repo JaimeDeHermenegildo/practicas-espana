@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-23",
- "updatedAt": "2026-12-23T14:54+00:00",
+ "updatedAt": "2026-12-23T15:50+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -30,8 +30,8 @@
    "city": "Madrid",
    "uid": "KPMG|1468983733",
    "company": "KPMG",
-   "title": "Rocket Program Madrid - Asesoría Jurídica- Marzo 2027",
-   "url": "https://carreras.kpmg.es/job/Madrid-Rocket-Program-Madrid-Asesor%C3%ADa-Jur%C3%ADdica-Marzo-2027-28046/1468983733/",
+   "title": "Rocket Program Madrid - Asesoría Jurídica- Febrero 2027",
+   "url": "https://carreras.kpmg.es/job/Madrid-Rocket-Program-Madrid-Asesor%C3%ADa-Jur%C3%ADdica-Febrero-2027-28046/1468983733/",
    "area": "Legal",
    "type": "Prácticas / beca",
    "deadlineNote": "Sin fecha publicada",
@@ -910,24 +910,6 @@
    "detailed": true,
    "posted": "2026-12-03",
    "city": "Madrid",
-   "uid": "KPMG|1444641633",
-   "company": "KPMG",
-   "title": "Rocket Program Madrid - Prácticas Enero 2027",
-   "url": "https://carreras.kpmg.es/job/Madrid-Rocket-Program-Madrid-Pr%C3%A1cticas-Enero-2027-28046/1444641633/",
-   "area": "Varias áreas",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "portal",
-   "id": 108495
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": "2027-01",
-   "first_seen": "2026-12-05",
-   "detailed": true,
-   "posted": "2026-12-03",
-   "city": "Madrid",
    "uid": "KPMG|1454426733",
    "company": "KPMG",
    "title": "Rocket Program Madrid - Governance, Risk & Compliance - Enero 2027",
@@ -1633,7 +1615,7 @@
   "Citi": "ERROR (RuntimeError); conservadas 2",
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "61 prácticas",
+  "KPMG": "60 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
