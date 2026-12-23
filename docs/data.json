@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-23",
- "updatedAt": "2026-12-23T16:51+00:00",
+ "updatedAt": "2026-12-23T17:47+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -39,22 +39,40 @@
    "id": 2428334
   },
   {
+   "pay": "No publicada",
+   "payText": null,
+   "start": "2027-03",
+   "first_seen": "2026-12-23",
+   "detailed": true,
+   "posted": "2026-12-23",
+   "city": "Madrid",
    "uid": "KPMG|1469124633",
    "company": "KPMG",
    "title": "Rocket Program Madrid - Prácticas Marzo 2027",
    "url": "https://carreras.kpmg.es/job/Madrid-Rocket-Program-Madrid-Pr%C3%A1cticas-Marzo-2027-28046/1469124633/",
+   "area": "Varias áreas",
+   "type": "Prácticas / beca",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 7838040
+  },
+  {
+   "uid": "KPMG|1469133033",
+   "company": "KPMG",
+   "title": "Graduate Program Zaragoza Auditoria - Octubre 2027",
+   "url": "https://carreras.kpmg.es/job/Zaragoza-Graduate-Program-Zaragoza-Auditoria-Octubre-2027-50018/1469133033/",
    "posted": "2026-12-23",
    "first_seen": "2026-12-23",
    "pay": "No publicada",
    "payText": null,
    "detailed": true,
-   "city": "Madrid",
-   "area": "Varias áreas",
-   "type": "Prácticas / beca",
-   "start": "2027-03",
+   "city": "Zaragoza",
+   "area": "Auditoría",
+   "type": "Graduate programme",
+   "start": "2027-10",
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
-   "id": 7838040
+   "id": 2759779
   },
   {
    "pay": "No publicada",
@@ -1122,24 +1140,6 @@
    "updated": false,
    "deadlineNote": "Sin fecha publicada",
    "uid": "Deutsche Bank|seed|https://db.wd3.myworkdayjobs.com/en-US/DBWebSite/job/Madrid-Paseo-Castellana-18/Investment-Banking---Capital-Markets-Advisory-Professional-Practice-Programme--f-m-x-_R0455608"
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": "2027-01",
-   "first_seen": "2026-12-05",
-   "detailed": true,
-   "posted": "2026-11-26",
-   "city": "Madrid",
-   "uid": "KPMG|1420809133",
-   "company": "KPMG",
-   "title": "Rocket Program Madrid - O&C Coordinación Internacional - Enero 2027",
-   "url": "https://carreras.kpmg.es/job/Madrid-Rocket-Program-Madrid-O&C-Coordinaci%C3%B3n-Internacional-Enero-2027-28046/1420809133/",
-   "area": "Consultoría",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "portal",
-   "id": 3040257
   },
   {
    "pay": "No publicada",
