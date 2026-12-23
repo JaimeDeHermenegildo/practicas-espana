@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-23",
- "updatedAt": "2026-12-23T17:47+00:00",
+ "updatedAt": "2026-12-23T18:52+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -57,19 +57,19 @@
    "id": 7838040
   },
   {
+   "pay": "No publicada",
+   "payText": null,
+   "start": "2027-10",
+   "first_seen": "2026-12-23",
+   "detailed": true,
+   "posted": "2026-12-23",
+   "city": "Zaragoza",
    "uid": "KPMG|1469133033",
    "company": "KPMG",
    "title": "Graduate Program Zaragoza Auditoria - Octubre 2027",
    "url": "https://carreras.kpmg.es/job/Zaragoza-Graduate-Program-Zaragoza-Auditoria-Octubre-2027-50018/1469133033/",
-   "posted": "2026-12-23",
-   "first_seen": "2026-12-23",
-   "pay": "No publicada",
-   "payText": null,
-   "detailed": true,
-   "city": "Zaragoza",
    "area": "Auditoría",
    "type": "Graduate programme",
-   "start": "2027-10",
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 2759779
