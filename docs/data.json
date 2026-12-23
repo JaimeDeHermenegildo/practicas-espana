@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-23",
- "updatedAt": "2026-12-23T11:45+00:00",
+ "updatedAt": "2026-12-23T12:57+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -1203,24 +1203,6 @@
    "first_seen": "2026-12-05",
    "detailed": true,
    "posted": "2026-11-25",
-   "city": "Bilbao",
-   "uid": "KPMG|1451657833",
-   "company": "KPMG",
-   "title": "Rocket Program Bilbao- Governance, Risk & Compliance- Enero 2027",
-   "url": "https://carreras.kpmg.es/job/Madrid-Rocket-Program-Bilbao-Governance%2C-Risk-&-Compliance-Enero-2027-28046/1451657833/",
-   "area": "Riesgos y compliance",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "portal",
-   "id": 4159248
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": "2027-01",
-   "first_seen": "2026-12-05",
-   "detailed": true,
-   "posted": "2026-11-25",
    "city": "Madrid",
    "uid": "KPMG|1451667833",
    "company": "KPMG",
@@ -1651,7 +1633,7 @@
   "Citi": "ERROR (RuntimeError); conservadas 2",
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "62 prácticas",
+  "KPMG": "61 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
