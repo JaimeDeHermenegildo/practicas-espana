@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-23",
- "updatedAt": "2026-12-23T15:50+00:00",
+ "updatedAt": "2026-12-23T16:51+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -37,6 +37,24 @@
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 2428334
+  },
+  {
+   "uid": "KPMG|1469124633",
+   "company": "KPMG",
+   "title": "Rocket Program Madrid - Prácticas Marzo 2027",
+   "url": "https://carreras.kpmg.es/job/Madrid-Rocket-Program-Madrid-Pr%C3%A1cticas-Marzo-2027-28046/1469124633/",
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "pay": "No publicada",
+   "payText": null,
+   "detailed": true,
+   "city": "Madrid",
+   "area": "Varias áreas",
+   "type": "Prácticas / beca",
+   "start": "2027-03",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 7838040
   },
   {
    "pay": "No publicada",
@@ -1615,7 +1633,7 @@
   "Citi": "ERROR (RuntimeError); conservadas 2",
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
-  "KPMG": "60 prácticas",
+  "KPMG": "61 prácticas",
   "BNP Paribas": "ERROR (HTTPError); conservadas 14",
   "HSBC": "sin recolector (fase 2)",
   "Société Générale": "sin recolector (fase 2)"
