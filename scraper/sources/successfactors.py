@@ -1,4 +1,12 @@
-"""Portales SAP SuccessFactors (KPMG España: carreras.kpmg.es)."""
+"""Portales SAP SuccessFactors "Career Site" (KPMG España: carreras.kpmg.es; EY: careers.ey.com).
+
+Opciones de configuración:
+  base     raíz del portal (donde está /search/)
+  link     raíz para completar los enlaces relativos (por defecto, la misma que base)
+  queries  búsquedas que se lanzan (por defecto una sola, vacía: todo el portal)
+  extra    parámetros añadidos a cada búsqueda (p. ej. "&locationsearch=Spain")
+"""
+from urllib.parse import quote
 import re
 from datetime import date
 
@@ -48,21 +56,25 @@ def parse_page(html, base):
 
 def fetch_list(cfg):
     base = cfg["base"].rstrip("/")
-    out, seen, start = [], set(), 0
-    while start < 1000:
-        html = http.get_html(f"{base}/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow={start}")
-        rows = parse_page(html, base)
-        new = [r for r in rows if r["id"] not in seen]
-        if not new:
-            break
-        for r in new:
-            seen.add(r["id"])
-            out.append({
-                "uid": f"{cfg['name']}|{r['id']}", "company": cfg["name"], "title": r["title"],
-                "location": r["location"], "url": r["url"], "posted": r["posted"], "postedText": None,
-                "_detail": r["url"],
-            })
-        start += PAGE
+    link = cfg.get("link", base).rstrip("/")
+    out, seen = [], set()
+    for q in cfg.get("queries", [""]):
+        start = 0
+        while start < 1000:
+            html = http.get_html(f"{base}/search/?q={quote(q)}{cfg.get('extra', '')}"
+                                 f"&sortColumn=referencedate&sortDirection=desc&startrow={start}")
+            rows = parse_page(html, link)
+            new = [r for r in rows if r["id"] not in seen]
+            if not new:
+                break
+            for r in new:
+                seen.add(r["id"])
+                out.append({
+                    "uid": f"{cfg['name']}|{r['id']}", "company": cfg["name"], "title": r["title"],
+                    "location": r["location"], "url": r["url"], "posted": r["posted"], "postedText": None,
+                    "_detail": r["url"],
+                })
+            start += PAGE
     return out
 
 

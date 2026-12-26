@@ -1,13 +1,21 @@
-"""Portales Workday (Santander, BBVA, Deutsche Bank, Citi…).
+"""Portales Workday (*.myworkdayjobs.com): Santander, BBVA, Deutsche Bank, Citi, Marsh McLennan…
 
 Workday tiene detrás de cada portal una API JSON pública (la misma que usa
 la propia página): POST /wday/cxs/<tenant>/<site>/jobs
+
+- El filtro "España" se descubre solo: se pide la lista sin filtros y se busca,
+  entre los filtros que ofrece el portal, el valor "Spain"/"España".
+- Con filtro de España se leen todas las ofertas de España (sin palabras clave).
+  Sin él, se buscan unas pocas palabras clave, para no hacer cientos de peticiones.
 """
 import re
 from datetime import date, timedelta
 
 from .. import http
-from ..config import SEARCH_TERMS
+from ..classify import norm
+
+TERMS_NO_FACET = ["intern", "internship", "practicas", "becas", "graduate", "trainee", "off-cycle", "summer"]
+SPAIN_NAMES = {"spain", "espana", "es"}
 
 
 def _api(cfg):
@@ -31,16 +39,54 @@ def parse_posted(text, today=None):
     return None, None
 
 
+def find_spain_facet(facets):
+    """Busca en la lista de filtros de Workday el valor de España. Devuelve {parametro: [id]} o None."""
+    def walk(nodes, param=None):
+        for f in nodes or []:
+            p = f.get("facetParameter") or param
+            for v in f.get("values") or []:
+                if v.get("values"):  # grupo anidado (p. ej. locationMainGroup -> locationCountry)
+                    r = walk([v], p)
+                    if r:
+                        return r
+                    continue
+                if norm(v.get("descriptor", "")) in SPAIN_NAMES and v.get("id"):
+                    return {v.get("facetParameter") or p: [v["id"]]}
+        return None
+    return walk(facets)
+
+
+def brand_of(cfg, title):
+    """Portales compartidos por varias marcas (p. ej. Marsh McLennan): la marca va en el título."""
+    brands = cfg.get("brands")
+    if not brands:
+        return cfg["name"]
+    t = norm(title)
+    for word, name in brands.items():
+        if word in t:
+            return name
+    return cfg.get("default_brand", cfg["name"])
+
+
+def _page(cfg, facets, term, offset):
+    body = {"appliedFacets": facets or {}, "limit": 20, "offset": offset, "searchText": term}
+    return http.post_json(_api(cfg) + "/jobs", body)
+
+
 def fetch_list(cfg):
+    facets = cfg.get("facets")
+    if facets is None and not cfg.get("no_facet"):
+        first = _page(cfg, {}, "", 0)
+        facets = find_spain_facet(first.get("facets"))
+    terms = [""] if facets else TERMS_NO_FACET
     out, seen = [], set()
-    facets = cfg.get("facets") or {}
-    for term in SEARCH_TERMS:
+    for term in terms:
         offset, total = 0, None
+        limit = 600 if facets else 100
         while total is None or offset < total:
-            body = {"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": term}
-            data = http.post_json(_api(cfg) + "/jobs", body)
+            data = _page(cfg, facets, term, offset)
             if total is None:
-                total = min(int(data.get("total") or 0), 200)  # como mucho 200 resultados por término
+                total = min(int(data.get("total") or 0), limit)
             posts = data.get("jobPostings") or []
             if not posts:
                 break
@@ -51,10 +97,11 @@ def fetch_list(cfg):
                 seen.add(path)
                 posted, posted_text = parse_posted(p.get("postedOn"))
                 req = (p.get("bulletFields") or [path.rsplit("_", 1)[-1]])[0]
+                title = p.get("title", "").strip()
                 out.append({
                     "uid": f"{cfg['name']}|{req}",
-                    "company": cfg["name"],
-                    "title": p.get("title", "").strip(),
+                    "company": brand_of(cfg, title),
+                    "title": title,
                     "location": p.get("locationsText", ""),
                     "url": f"https://{cfg['host']}/en-US/{cfg['site']}{path}",
                     "posted": posted, "postedText": posted_text,
