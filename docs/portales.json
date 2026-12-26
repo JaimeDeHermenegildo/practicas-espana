@@ -17,6 +17,9 @@
  "Afi (Analistas Financieros Internacionales)": {
   "checked": "2026-12-26"
  },
+ "Afianza Asesores": {
+  "checked": "2026-12-26"
+ },
  "Alantra": {
   "checked": "2026-12-26"
  },
@@ -100,6 +103,11 @@
  "CVC Capital Partners": {
   "checked": "2026-12-26"
  },
+ "Cabify": {
+  "checked": "2026-12-26",
+  "kind": "greenhouse",
+  "slug": "cabify"
+ },
  "CaixaBank": {
   "checked": "2026-12-26"
  },
@@ -124,10 +132,16 @@
  "Cisco": {
   "checked": "2026-12-26"
  },
+ "Clarity AI": {
+  "checked": "2026-12-26"
+ },
  "Commerzbank": {
   "checked": "2026-12-26"
  },
  "Compass Lexecon": {
+  "checked": "2026-12-26"
+ },
+ "Crowe Spain": {
   "checked": "2026-12-26"
  },
  "Crédit Agricole CIB": {
@@ -145,6 +159,9 @@
   "checked": "2026-12-26"
  },
  "Deloitte Legal": {
+  "checked": "2026-12-26"
+ },
+ "Devo Technology": {
   "checked": "2026-12-26"
  },
  "EQT": {
@@ -165,10 +182,19 @@
  "FTI Consulting": {
   "checked": "2026-12-26"
  },
+ "Factorial": {
+  "checked": "2026-12-26"
+ },
+ "Fever": {
+  "checked": "2026-12-26"
+ },
  "Forvis Mazars": {
   "checked": "2026-12-26",
   "kind": "greenhouse",
   "slug": "forvismazars"
+ },
+ "Freepik": {
+  "checked": "2026-12-26"
  },
  "Frontier Economics": {
   "checked": "2026-12-26"
@@ -177,6 +203,9 @@
   "checked": "2026-12-26"
  },
  "Generali España": {
+  "checked": "2026-12-26"
+ },
+ "Glovo": {
   "checked": "2026-12-26"
  },
  "Google": {
@@ -214,6 +243,9 @@
  "Ibercaja": {
   "checked": "2026-12-26"
  },
+ "Idealista": {
+  "checked": "2026-12-26"
+ },
  "Indra / Minsait": {
   "checked": "2026-12-26"
  },
@@ -222,6 +254,11 @@
  },
  "Inmobiliaria Colonial": {
   "checked": "2026-12-26"
+ },
+ "Jobandtalent": {
+  "checked": "2026-12-26",
+  "kind": "lever",
+  "slug": "jobandtalent"
  },
  "KKR": {
   "checked": "2026-12-26"
@@ -301,6 +338,9 @@
  "PKF Attest": {
   "checked": "2026-12-26"
  },
+ "Perk (TravelPerk)": {
+  "checked": "2026-12-26"
+ },
  "Permira": {
   "checked": "2026-12-26",
   "kind": "greenhouse",
@@ -310,6 +350,12 @@
   "checked": "2026-12-26"
  },
  "PwC Tax & Legal": {
+  "checked": "2026-12-26"
+ },
+ "RSM Spain": {
+  "checked": "2026-12-26"
+ },
+ "Red Points": {
   "checked": "2026-12-26"
  },
  "Roland Berger": {
@@ -339,6 +385,9 @@
   "checked": "2026-12-26"
  },
  "Savills": {
+  "checked": "2026-12-26"
+ },
+ "Seedtag": {
   "checked": "2026-12-26"
  },
  "ServiceNow": {
@@ -372,6 +421,11 @@
   "kind": "smartrecruiters",
   "slug": "telefonicatech"
  },
+ "Typeform": {
+  "checked": "2026-12-26",
+  "kind": "greenhouse",
+  "slug": "typeform"
+ },
  "UBS": {
   "checked": "2026-12-26"
  },
@@ -380,6 +434,11 @@
  },
  "Vodafone España": {
   "checked": "2026-12-26"
+ },
+ "Wallapop": {
+  "checked": "2026-12-26",
+  "kind": "greenhouse",
+  "slug": "wallapop"
  },
  "Zurich España": {
   "checked": "2026-12-26"
