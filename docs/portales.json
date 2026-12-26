@@ -17,7 +17,13 @@
  "Amundi": {
   "checked": "2026-12-26"
  },
+ "Apple": {
+  "checked": "2026-12-26"
+ },
  "Ardian": {
+  "checked": "2026-12-26"
+ },
+ "Atos": {
   "checked": "2026-12-26"
  },
  "BBVA Asset Management": {
@@ -59,10 +65,16 @@
  "Cajamar": {
   "checked": "2026-12-26"
  },
+ "Capgemini": {
+  "checked": "2026-12-26"
+ },
  "Capgemini Invent": {
   "checked": "2026-12-26"
  },
  "Cinven": {
+  "checked": "2026-12-26"
+ },
+ "Cisco": {
   "checked": "2026-12-26"
  },
  "Commerzbank": {
@@ -82,6 +94,9 @@
  "EQT": {
   "checked": "2026-12-26"
  },
+ "Ericsson": {
+  "checked": "2026-12-26"
+ },
  "Generali España": {
   "checked": "2026-12-26"
  },
@@ -91,13 +106,28 @@
  "Grupo Catalana Occidente": {
   "checked": "2026-12-26"
  },
+ "HPE": {
+  "checked": "2026-12-26"
+ },
  "HSBC": {
+  "checked": "2026-12-26"
+ },
+ "Huawei": {
+  "checked": "2026-12-26"
+ },
+ "IBM": {
   "checked": "2026-12-26"
  },
  "IBM Consulting": {
   "checked": "2026-12-26"
  },
  "Ibercaja": {
+  "checked": "2026-12-26"
+ },
+ "Indra / Minsait": {
+  "checked": "2026-12-26"
+ },
+ "Inetum": {
   "checked": "2026-12-26"
  },
  "Inmobiliaria Colonial": {
@@ -121,6 +151,9 @@
  "Merlin Properties": {
   "checked": "2026-12-26"
  },
+ "Meta": {
+  "checked": "2026-12-26"
+ },
  "Microsoft": {
   "checked": "2026-12-26"
  },
@@ -133,10 +166,16 @@
  "Mutua Madrileña": {
   "checked": "2026-12-26"
  },
+ "NTT DATA": {
+  "checked": "2026-12-26"
+ },
  "Natixis CIB": {
   "checked": "2026-12-26"
  },
  "Nomura": {
+  "checked": "2026-12-26"
+ },
+ "Oracle": {
   "checked": "2026-12-26"
  },
  "Permira": {
@@ -147,7 +186,13 @@
  "PwC": {
   "checked": "2026-12-26"
  },
+ "SAP": {
+  "checked": "2026-12-26"
+ },
  "SMBC": {
+  "checked": "2026-12-26"
+ },
+ "Samsung": {
   "checked": "2026-12-26"
  },
  "Santalucía": {
@@ -161,6 +206,14 @@
  },
  "Société Générale": {
   "checked": "2026-12-26"
+ },
+ "Sopra Steria": {
+  "checked": "2026-12-26"
+ },
+ "Telefónica Tech": {
+  "checked": "2026-12-26",
+  "kind": "smartrecruiters",
+  "slug": "telefonicatech"
  },
  "UBS": {
   "checked": "2026-12-26"
