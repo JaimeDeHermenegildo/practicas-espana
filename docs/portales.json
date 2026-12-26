@@ -11,10 +11,21 @@
  "Accenture": {
   "checked": "2026-12-26"
  },
+ "Afi (Analistas Financieros Internacionales)": {
+  "checked": "2026-12-26"
+ },
  "Alantra": {
   "checked": "2026-12-26"
  },
+ "AlixPartners": {
+  "checked": "2026-12-26",
+  "kind": "greenhouse",
+  "slug": "alixpartners"
+ },
  "Allianz Seguros": {
+  "checked": "2026-12-26"
+ },
+ "Alvarez & Marsal": {
   "checked": "2026-12-26"
  },
  "Amadeus IT Group": {
@@ -54,6 +65,12 @@
   "checked": "2026-12-26"
  },
  "Barclays": {
+  "checked": "2026-12-26"
+ },
+ "Berkeley Research Group": {
+  "checked": "2026-12-26"
+ },
+ "Bip": {
   "checked": "2026-12-26"
  },
  "BofA Securities": {
@@ -98,6 +115,9 @@
  "Commerzbank": {
   "checked": "2026-12-26"
  },
+ "Compass Lexecon": {
+  "checked": "2026-12-26"
+ },
  "Crédit Agricole CIB": {
   "checked": "2026-12-26",
   "kind": "greenhouse",
@@ -122,6 +142,12 @@
   "checked": "2026-12-26"
  },
  "Ericsson": {
+  "checked": "2026-12-26"
+ },
+ "FTI Consulting": {
+  "checked": "2026-12-26"
+ },
+ "Frontier Economics": {
   "checked": "2026-12-26"
  },
  "Fujitsu": {
@@ -187,6 +213,9 @@
  "MUFG": {
   "checked": "2026-12-26"
  },
+ "Management Solutions": {
+  "checked": "2026-12-26"
+ },
  "Mapfre": {
   "checked": "2026-12-26"
  },
@@ -212,6 +241,9 @@
   "checked": "2026-12-26"
  },
  "Mutua Madrileña": {
+  "checked": "2026-12-26"
+ },
+ "NERA Economic Consulting": {
   "checked": "2026-12-26"
  },
  "NTT DATA": {
@@ -273,6 +305,9 @@
   "checked": "2026-12-26",
   "kind": "smartrecruiters",
   "slug": "servicenow"
+ },
+ "Sia Partners": {
+  "checked": "2026-12-26"
  },
  "Simon-Kucher": {
   "checked": "2026-12-26"
