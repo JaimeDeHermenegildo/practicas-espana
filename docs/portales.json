@@ -11,6 +11,9 @@
  "Accenture": {
   "checked": "2026-12-26"
  },
+ "Adade e-Consulting": {
+  "checked": "2026-12-26"
+ },
  "Afi (Analistas Financieros Internacionales)": {
   "checked": "2026-12-26"
  },
@@ -52,10 +55,19 @@
  "Atos": {
   "checked": "2026-12-26"
  },
+ "Auren": {
+  "checked": "2026-12-26"
+ },
  "BBVA Asset Management": {
   "checked": "2026-12-26"
  },
+ "BDO": {
+  "checked": "2026-12-26"
+ },
  "Bain & Company": {
+  "checked": "2026-12-26"
+ },
+ "Baker Tilly": {
   "checked": "2026-12-26"
  },
  "Banco Sabadell": {
@@ -138,7 +150,13 @@
  "EQT": {
   "checked": "2026-12-26"
  },
+ "ETL Global": {
+  "checked": "2026-12-26"
+ },
  "EY Abogados": {
+  "checked": "2026-12-26"
+ },
+ "Egon Zehnder": {
   "checked": "2026-12-26"
  },
  "Ericsson": {
@@ -146,6 +164,11 @@
  },
  "FTI Consulting": {
   "checked": "2026-12-26"
+ },
+ "Forvis Mazars": {
+  "checked": "2026-12-26",
+  "kind": "greenhouse",
+  "slug": "forvismazars"
  },
  "Frontier Economics": {
   "checked": "2026-12-26"
@@ -159,6 +182,11 @@
  "Google": {
   "checked": "2026-12-26"
  },
+ "Grant Thornton": {
+  "checked": "2026-12-26",
+  "kind": "recruitee",
+  "slug": "grantthornton"
+ },
  "Grupo Catalana Occidente": {
   "checked": "2026-12-26"
  },
@@ -166,6 +194,9 @@
   "checked": "2026-12-26"
  },
  "HSBC": {
+  "checked": "2026-12-26"
+ },
+ "Heidrick & Struggles": {
   "checked": "2026-12-26"
  },
  "Houlihan Lokey": {
@@ -199,6 +230,9 @@
   "checked": "2026-12-26"
  },
  "Kearney": {
+  "checked": "2026-12-26"
+ },
+ "Korn Ferry": {
   "checked": "2026-12-26"
  },
  "Kutxabank": {
@@ -264,6 +298,9 @@
  "PJT Partners": {
   "checked": "2026-12-26"
  },
+ "PKF Attest": {
+  "checked": "2026-12-26"
+ },
  "Permira": {
   "checked": "2026-12-26",
   "kind": "greenhouse",
@@ -281,6 +318,9 @@
   "slug": "rolandberger"
  },
  "Rothschild & Co": {
+  "checked": "2026-12-26"
+ },
+ "Russell Reynolds Associates": {
   "checked": "2026-12-26"
  },
  "SAP": {
@@ -316,6 +356,9 @@
   "checked": "2026-12-26"
  },
  "Sopra Steria": {
+  "checked": "2026-12-26"
+ },
+ "Spencer Stuart": {
   "checked": "2026-12-26"
  },
  "Strategy& (PwC)": {
