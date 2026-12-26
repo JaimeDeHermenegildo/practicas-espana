@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-26",
- "updatedAt": "2026-12-26T15:32+00:00",
+ "updatedAt": "2026-12-26T16:35+00:00",
  "items": [
   {
    "uid": "Social Point|adzuna|6021356334",
@@ -3642,14 +3642,14 @@
   "Banco Santander": "ERROR (HTTP 429); conservadas 0",
   "BBVA": "ERROR (HTTP 429); conservadas 0",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
-  "Citi": "2 prácticas",
+  "Citi": "ERROR (HTTP 429); conservadas 2",
   "Marsh McLennan": "ERROR (HTTP 429); conservadas 0",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
-  "JLL": "0 prácticas (portal sin verificar: funciona)",
+  "JLL": "ERROR (HTTP 429); conservadas 0",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
-  "Dell Technologies": "ERROR (HTTP 422); conservadas 0",
+  "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
   "HP": "ERROR (HTTP 429); conservadas 4",
   "J.P. Morgan": "ERROR (la respuesta no es JSON (¿web caída o bloqueada?)); conservadas 0",
   "Goldman Sachs": "2 prácticas",
