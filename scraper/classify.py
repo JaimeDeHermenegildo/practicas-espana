@@ -19,6 +19,7 @@ INTERN_PATTERNS = [
     r"professional practice", r"rocket program", r"tech program", r"graduate program",
     r"spring (week|insight|into)", r"insight (week|program)", r"full[- ]time analyst",
     r"analyst program", r"advisor program", r"new generation program", r"future talent", r"\bstage\b",
+    r"\bgraduate (20\d\d|programme)\b", r"glow ?up", r"long[- ]term internship", r"\bbecario", r"\bpasantia",
 ]
 EXCLUDE_PATTERNS = [r"internal audit (senior|manager|director)", r"\bsenior\b", r"\bdirector\b", r"\bvice president\b", r"\bhead of\b"]
 
@@ -35,7 +36,7 @@ def type_of(title):
     t = norm(title)
     if "summer" in t:
         return "Summer internship"
-    if re.search(r"off[- ]?cycle|offcycle|seasonal|placement|professional practice", t):
+    if re.search(r"off[- ]?cycle|offcycle|seasonal|placement|professional practice|long[- ]term internship|winter internship", t):
         return "Off-cycle"
     if re.search(r"spring|insight", t):
         return "Spring week / insight"
@@ -53,11 +54,12 @@ AREA_RULES = [
     ("Marketing y comunicación", [r"marketing", r"comunicacion", r"diseno", r"communication"]),
     ("Auditoría", [r"auditor", r"\baudit\b"]),
     ("Real estate", [r"real estate", r"inmobiliari", r"leasing", r"premises"]),
+    ("Private equity y VC", [r"private equity", r"venture capital", r"\bprivate capital\b"]),
     ("Investment Banking", [r"m&a", r"corporate finance", r"investment banking", r"\bibcm\b", r"\bdcm\b", r"\becm\b",
                             r"leveraged", r"capital markets", r"\bibd\b", r"\bfig\b", r"advisory"]),
     ("Global Markets", [r"global markets", r"\bmarkets\b", r"sales (and|&) trading", r"trading", r"debt markets"]),
     ("Corporate banking", [r"corporate banking", r"commercial banking", r"transaction banking", r"\bgtb\b", r"coverage", r"cash management"]),
-    ("Wealth management", [r"wealth", r"private bank", r"asset management"]),
+    ("Wealth management", [r"wealth", r"private bank", r"asset management", r"investment management"]),
     ("Fiscal", [r"fiscal", r"\btax\b"]),
     ("Contabilidad", [r"contabil", r"accounting", r"controlling"]),
     ("Legal", [r"abogad", r"\blegal\b", r"juridic"]),

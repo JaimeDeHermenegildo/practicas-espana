@@ -1,32 +1,49 @@
-"""Configuración: qué empresas se revisan y cómo.
+"""Configuración: qué portales de empleo se leen directamente y cómo.
 
-Para añadir una empresa nueva basta con añadir un bloque a COMPANIES
-usando uno de los tipos de fuente que ya existen (workday, oracle,
-successfactors, bnp).
+La LISTA DE EMPRESAS (con su clasificación Bulge Bracket / Elite Boutique / Boutique / SME)
+está en el Excel empresas.xlsx. Aquí solo se indica, para las empresas que lo tienen,
+el portal de empleo que el robot sabe leer directamente. El resto de empresas del Excel
+se cubren con:
+  - el descubrimiento automático (Greenhouse, Lever, SmartRecruiters, Workable, Ashby, Recruitee) y
+  - Adzuna (si has puesto las claves en GitHub).
+
+"verificado": False = portal deducido pero aún no comprobado en directo; si falla,
+el informe de la ejecución lo dirá y no pasa nada más.
 """
-
-# Identificador interno que Workday usa para "España" (es el mismo en todas las empresas)
-SPAIN_WORKDAY_ID = "bd34c524a6a04ae6915f5d96fa086199"
 
 # Palabras con las que se busca en los portales que tienen buscador
 SEARCH_TERMS = [
     "intern", "internship", "summer", "off-cycle", "graduate", "trainee",
-    "becas", "beca", "prácticas", "practicas", "placement", "practice programme",
+    "becas", "beca", "prácticas", "practicas", "placement",
 ]
 
 COMPANIES = [
     {"name": "Banco Santander", "source": "workday",
-     "host": "santander.wd3.myworkdayjobs.com", "tenant": "santander", "site": "SantanderCareers",
-     "facets": {"locationCountry": [SPAIN_WORKDAY_ID]}},
+     "host": "santander.wd3.myworkdayjobs.com", "tenant": "santander", "site": "SantanderCareers"},
     {"name": "BBVA", "source": "workday",
-     "host": "bbva.wd3.myworkdayjobs.com", "tenant": "bbva", "site": "BBVA",
-     "facets": None},  # sin filtro de país: se filtra por ciudad española
+     "host": "bbva.wd3.myworkdayjobs.com", "tenant": "bbva", "site": "BBVA"},
     {"name": "Deutsche Bank", "source": "workday",
-     "host": "db.wd3.myworkdayjobs.com", "tenant": "db", "site": "DBWebSite",
-     "facets": {"Country": [SPAIN_WORKDAY_ID]}},
+     "host": "db.wd3.myworkdayjobs.com", "tenant": "db", "site": "DBWebSite"},
     {"name": "Citi", "source": "workday",
-     "host": "citi.wd5.myworkdayjobs.com", "tenant": "citi", "site": "2",
-     "facets": None},
+     "host": "citi.wd5.myworkdayjobs.com", "tenant": "citi", "site": "2"},
+    # Marsh McLennan: un solo portal para Marsh, Mercer y Oliver Wyman (la marca va en el título)
+    {"name": "Marsh McLennan", "source": "workday",
+     "host": "mmc.wd1.myworkdayjobs.com", "tenant": "mmc", "site": "MMC",
+     "brands": {"oliver wyman": "Oliver Wyman", "mercer": "Mercer", "marsh": "Marsh"}, "default_brand": "Marsh"},
+    {"name": "BlackRock", "source": "workday", "verificado": False,
+     "host": "blackrock.wd1.myworkdayjobs.com", "tenant": "blackrock", "site": "BlackRock_Professional"},
+    {"name": "Blackstone", "source": "workday", "verificado": False,
+     "host": "blackstone.wd1.myworkdayjobs.com", "tenant": "blackstone", "site": "Blackstone_Careers"},
+    {"name": "JLL", "source": "workday", "verificado": False,
+     "host": "jll.wd1.myworkdayjobs.com", "tenant": "jll", "site": "jllcareers"},
+    {"name": "ING", "source": "workday", "verificado": False,
+     "host": "ing.wd3.myworkdayjobs.com", "tenant": "ing", "site": "ICSGBLCOR"},
+    {"name": "Salesforce", "source": "workday", "verificado": False,
+     "host": "salesforce.wd12.myworkdayjobs.com", "tenant": "salesforce", "site": "External_Career_Site"},
+    {"name": "Dell Technologies", "source": "workday", "verificado": False,
+     "host": "dell.wd1.myworkdayjobs.com", "tenant": "dell", "site": "External"},
+    {"name": "HP", "source": "workday", "verificado": False,
+     "host": "hp.wd5.myworkdayjobs.com", "tenant": "hp", "site": "ExternalCareerSite"},
     {"name": "J.P. Morgan", "source": "oracle",
      "host": "jpmc.fa.oraclecloud.com", "site": "CX_1001",
      "keywords": ["Madrid", "Spain", "Barcelona"],
@@ -35,13 +52,18 @@ COMPANIES = [
      "host": "hdpc.fa.us2.oraclecloud.com", "site": "LateralHiring",
      "keywords": ["Madrid"],
      "public_url": "https://higher.gs.com/roles/{id}"},
+    {"name": "Lazard", "source": "oracle",
+     "host": "icbpjb.fa.ocs.oraclecloud.com", "site": "LazardStudentCareers",
+     "keywords": ["Madrid", "Spain"],
+     "public_url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/{id}"},
     {"name": "KPMG", "source": "successfactors",
      "base": "https://carreras.kpmg.es"},
+    {"name": "EY", "source": "successfactors",
+     "base": "https://careers.ey.com/ey", "link": "https://careers.ey.com",
+     "queries": ["prácticas", "intern", "becas", "off-cycle"], "extra": "&locationsearch=Spain"},
+    {"name": "Evercore", "source": "smartrecruiters", "slug": "Wiser", "title_filter": "Evercore"},
     {"name": "BNP Paribas", "source": "bnp",
      "base": "https://group.bnpparibas/en/careers/all-job-offers/spain"},
-    # Fase 2: todavía sin recolector automático
-    {"name": "HSBC", "source": "pending"},
-    {"name": "Société Générale", "source": "pending"},
 ]
 
 # Texto que se muestra cuando la firma no publica fecha de cierre
@@ -49,6 +71,7 @@ DEADLINE_NOTES = {
     "Goldman Sachs": "Sin fecha: revisión continua (rolling)",
     "J.P. Morgan": "Sin fecha: cierra al cubrirse las plazas",
     "Citi": "Sin fecha: revisión continua (rolling)",
+    "Rothschild & Co": "Sin fecha: «lo antes posible» (rolling)",
 }
 
 # Proceso de selección por firma (se muestra en cada oferta).
@@ -78,7 +101,30 @@ PROCESS = {
     "Banco Santander": {"cv": "Sí", "cover": "No", "video": "Según programa", "tests": "Según programa",
         "steps": ["Solicitud online con CV", "Pruebas y entrevistas según el programa"],
         "src": "candidatos", "srcNote": "Santander no publica un proceso único; revisa la oferta."},
+    "Morgan Stanley": {"cv": "Sí", "cover": "Sí", "video": "No indicado", "tests": "No indicado",
+        "steps": ["Solicitud online con CV y carta de presentación, ambos en inglés", "Entrevistas con el equipo"],
+        "src": "oficial", "srcNote": "Las ofertas de Morgan Stanley en Madrid piden solo CV y carta, en inglés."},
+    "Rothschild & Co": {"cv": "Sí", "cover": "No indicado", "video": "No indicado", "tests": "No indicado",
+        "steps": ["Solicitud online en su portal de candidatos", "Entrevistas con el equipo de Madrid"],
+        "src": "oficial", "srcNote": "La oferta no detalla el proceso; revisa el formulario al inscribirte."},
+    "McKinsey & Company": {"cv": "Sí", "cover": "No", "video": "No", "tests": "McKinsey Solve (juego online)",
+        "steps": ["Solicitud online con CV", "Prueba online McKinsey Solve", "Entrevistas de caso + entrevista personal (PEI)"],
+        "src": "mixta", "srcNote": "McKinsey describe la prueba Solve y las entrevistas en su web; el orden, según candidatos."},
+    "Roland Berger": {"cv": "Sí", "cover": "Sí", "video": "No indicado", "tests": "No indicado",
+        "steps": ["Solicitud online con CV, carta de presentación y expediente académico", "Entrevistas con consultores (casos)"],
+        "src": "mixta", "srcNote": "La carta y el expediente los pide la oferta; las entrevistas de caso, según candidatos."},
+    "Oliver Wyman": {"cv": "Sí", "cover": "Sí", "video": "No indicado", "tests": "Según oficina",
+        "steps": ["Solicitud con CV, carta y expediente académico", "Prueba online (según oficina)", "Entrevistas de caso"],
+        "src": "mixta", "srcNote": "CV, carta y expediente los pide la oferta; prueba y casos, según candidatos."},
+    "Alantra": {"cv": "Sí", "cover": "Sí", "video": "No indicado", "tests": "No indicado",
+        "steps": ["Solicitud con CV y carta de motivación", "Entrevistas con el equipo (respuesta en unas dos semanas)"],
+        "src": "oficial", "srcNote": "Descrito en las ofertas de prácticas de Alantra en Madrid."},
 }
 
 # Máximo de páginas de detalle que se abren por ejecución (para ser respetuosos con las webs)
 MAX_DETAIL_FETCHES = 60
+
+# Descubrimiento automático de portales (Greenhouse, Lever…): peticiones máximas por ejecución
+DISCOVERY_BUDGET = 120
+# Días hasta volver a probar una empresa en la que no se encontró portal
+DISCOVERY_RETRY_DAYS = 30
