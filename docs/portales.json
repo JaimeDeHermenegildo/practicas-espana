@@ -1,5 +1,17 @@
 {
+ "Abanca": {
+  "checked": "2026-12-26"
+ },
+ "Ardian": {
+  "checked": "2026-12-26"
+ },
+ "BBVA Asset Management": {
+  "checked": "2026-12-26"
+ },
  "Banco Sabadell": {
+  "checked": "2026-12-26"
+ },
+ "Bankinter": {
   "checked": "2026-12-26"
  },
  "Barclays": {
@@ -8,7 +20,22 @@
  "BofA Securities": {
   "checked": "2026-12-26"
  },
+ "Brookfield": {
+  "checked": "2026-12-26"
+ },
+ "CVC Capital Partners": {
+  "checked": "2026-12-26"
+ },
  "CaixaBank": {
+  "checked": "2026-12-26"
+ },
+ "CaixaBank Asset Management": {
+  "checked": "2026-12-26"
+ },
+ "Cajamar": {
+  "checked": "2026-12-26"
+ },
+ "Cinven": {
   "checked": "2026-12-26"
  },
  "Commerzbank": {
@@ -19,7 +46,19 @@
   "kind": "greenhouse",
   "slug": "creditagricolecib"
  },
+ "EQT": {
+  "checked": "2026-12-26"
+ },
  "HSBC": {
+  "checked": "2026-12-26"
+ },
+ "Ibercaja": {
+  "checked": "2026-12-26"
+ },
+ "KKR": {
+  "checked": "2026-12-26"
+ },
+ "Kutxabank": {
   "checked": "2026-12-26"
  },
  "MUFG": {
@@ -37,13 +76,24 @@
  "Nomura": {
   "checked": "2026-12-26"
  },
+ "Permira": {
+  "checked": "2026-12-26",
+  "kind": "greenhouse",
+  "slug": "permira"
+ },
  "SMBC": {
+  "checked": "2026-12-26"
+ },
+ "Santander Asset Management": {
   "checked": "2026-12-26"
  },
  "Société Générale": {
   "checked": "2026-12-26"
  },
  "UBS": {
+  "checked": "2026-12-26"
+ },
+ "Unicaja": {
   "checked": "2026-12-26"
  }
 }
