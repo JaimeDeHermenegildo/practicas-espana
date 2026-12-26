@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-26",
- "updatedAt": "2026-12-26T18:39+00:00",
+ "updatedAt": "2026-12-26T19:35+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -3749,7 +3749,7 @@
   "Banco Santander": "ERROR (HTTP 429); conservadas 0",
   "BBVA": "ERROR (HTTP 429); conservadas 0",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
-  "Citi": "2 prácticas",
+  "Citi": "ERROR (HTTP 429); conservadas 2",
   "Marsh McLennan": "ERROR (HTTP 429); conservadas 0",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
@@ -3757,20 +3757,21 @@
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
   "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
-  "HP": "7 prácticas (portal sin verificar: funciona)",
+  "HP": "ERROR (HTTP 429); conservadas 9",
   "J.P. Morgan": "ERROR (la respuesta no es JSON (¿web caída o bloqueada?)); conservadas 0",
   "Goldman Sachs": "2 prácticas",
   "Lazard": "0 prácticas",
-  "KPMG": "ERROR (ConnectTimeout); conservadas 60",
-  "EY": "ERROR (ConnectTimeout); conservadas 23",
+  "KPMG": "60 prácticas",
+  "EY": "20 prácticas",
   "Evercore": "0 prácticas",
   "BNP Paribas": "ERROR (HTTP 403); conservadas 14",
   "Crédit Agricole CIB (greenhouse)": "0 prácticas",
   "Permira (greenhouse)": "0 prácticas",
-  "Telefónica Tech (smartrecruiters)": "0 prácticas",
   "ServiceNow (smartrecruiters)": "0 prácticas",
-  "Portales descubiertos": "4 empresas con portal propio detectado",
+  "Telefónica Tech (smartrecruiters)": "0 prácticas",
+  "Roland Berger (smartrecruiters)": "0 prácticas",
+  "Portales descubiertos": "5 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
-  "Adzuna": "19 prácticas de empresas del Excel (de 750 anuncios revisados)"
+  "Adzuna": "no tocaba en esta hora; conservadas 17"
  }
 }

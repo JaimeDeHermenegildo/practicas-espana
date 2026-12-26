@@ -2,10 +2,16 @@
  "AXA Seguros": {
   "checked": "2026-12-26"
  },
+ "AZ Capital": {
+  "checked": "2026-12-26"
+ },
  "Abanca": {
   "checked": "2026-12-26"
  },
  "Accenture": {
+  "checked": "2026-12-26"
+ },
+ "Alantra": {
   "checked": "2026-12-26"
  },
  "Allianz Seguros": {
@@ -23,7 +29,13 @@
  "Apple": {
   "checked": "2026-12-26"
  },
+ "Arcano Partners": {
+  "checked": "2026-12-26"
+ },
  "Ardian": {
+  "checked": "2026-12-26"
+ },
+ "Arthur D. Little": {
   "checked": "2026-12-26"
  },
  "Atos": {
@@ -100,6 +112,9 @@
  "Deloitte": {
   "checked": "2026-12-26"
  },
+ "Deloitte Legal": {
+  "checked": "2026-12-26"
+ },
  "EQT": {
   "checked": "2026-12-26"
  },
@@ -127,6 +142,9 @@
  "HSBC": {
   "checked": "2026-12-26"
  },
+ "Houlihan Lokey": {
+  "checked": "2026-12-26"
+ },
  "Huawei": {
   "checked": "2026-12-26"
  },
@@ -152,6 +170,9 @@
   "checked": "2026-12-26"
  },
  "KPMG Abogados": {
+  "checked": "2026-12-26"
+ },
+ "Kearney": {
   "checked": "2026-12-26"
  },
  "Kutxabank": {
@@ -208,6 +229,9 @@
  "Oracle": {
   "checked": "2026-12-26"
  },
+ "PJT Partners": {
+  "checked": "2026-12-26"
+ },
  "Permira": {
   "checked": "2026-12-26",
   "kind": "greenhouse",
@@ -217,6 +241,14 @@
   "checked": "2026-12-26"
  },
  "PwC Tax & Legal": {
+  "checked": "2026-12-26"
+ },
+ "Roland Berger": {
+  "checked": "2026-12-26",
+  "kind": "smartrecruiters",
+  "slug": "rolandberger"
+ },
+ "Rothschild & Co": {
   "checked": "2026-12-26"
  },
  "SAP": {
@@ -242,10 +274,16 @@
   "kind": "smartrecruiters",
   "slug": "servicenow"
  },
+ "Simon-Kucher": {
+  "checked": "2026-12-26"
+ },
  "Société Générale": {
   "checked": "2026-12-26"
  },
  "Sopra Steria": {
+  "checked": "2026-12-26"
+ },
+ "Strategy& (PwC)": {
   "checked": "2026-12-26"
  },
  "TCS (Tata Consultancy Services)": {
