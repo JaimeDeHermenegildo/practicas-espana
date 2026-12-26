@@ -1,0 +1,49 @@
+{
+ "Banco Sabadell": {
+  "checked": "2026-12-26"
+ },
+ "Barclays": {
+  "checked": "2026-12-26"
+ },
+ "BofA Securities": {
+  "checked": "2026-12-26"
+ },
+ "CaixaBank": {
+  "checked": "2026-12-26"
+ },
+ "Commerzbank": {
+  "checked": "2026-12-26"
+ },
+ "Crédit Agricole CIB": {
+  "checked": "2026-12-26",
+  "kind": "greenhouse",
+  "slug": "creditagricolecib"
+ },
+ "HSBC": {
+  "checked": "2026-12-26"
+ },
+ "MUFG": {
+  "checked": "2026-12-26"
+ },
+ "Mizuho": {
+  "checked": "2026-12-26"
+ },
+ "Morgan Stanley": {
+  "checked": "2026-12-26"
+ },
+ "Natixis CIB": {
+  "checked": "2026-12-26"
+ },
+ "Nomura": {
+  "checked": "2026-12-26"
+ },
+ "SMBC": {
+  "checked": "2026-12-26"
+ },
+ "Société Générale": {
+  "checked": "2026-12-26"
+ },
+ "UBS": {
+  "checked": "2026-12-26"
+ }
+}
