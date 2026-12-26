@@ -1,5 +1,14 @@
 {
+ "AXA Seguros": {
+  "checked": "2026-12-26"
+ },
  "Abanca": {
+  "checked": "2026-12-26"
+ },
+ "Allianz Seguros": {
+  "checked": "2026-12-26"
+ },
+ "Amundi": {
   "checked": "2026-12-26"
  },
  "Ardian": {
@@ -21,6 +30,9 @@
   "checked": "2026-12-26"
  },
  "Brookfield": {
+  "checked": "2026-12-26"
+ },
+ "CBRE": {
   "checked": "2026-12-26"
  },
  "CVC Capital Partners": {
@@ -46,13 +58,22 @@
   "kind": "greenhouse",
   "slug": "creditagricolecib"
  },
+ "Cushman & Wakefield": {
+  "checked": "2026-12-26"
+ },
  "EQT": {
+  "checked": "2026-12-26"
+ },
+ "Grupo Catalana Occidente": {
   "checked": "2026-12-26"
  },
  "HSBC": {
   "checked": "2026-12-26"
  },
  "Ibercaja": {
+  "checked": "2026-12-26"
+ },
+ "Inmobiliaria Colonial": {
   "checked": "2026-12-26"
  },
  "KKR": {
@@ -64,10 +85,19 @@
  "MUFG": {
   "checked": "2026-12-26"
  },
+ "Mapfre": {
+  "checked": "2026-12-26"
+ },
+ "Merlin Properties": {
+  "checked": "2026-12-26"
+ },
  "Mizuho": {
   "checked": "2026-12-26"
  },
  "Morgan Stanley": {
+  "checked": "2026-12-26"
+ },
+ "Mutua Madrileña": {
   "checked": "2026-12-26"
  },
  "Natixis CIB": {
@@ -84,7 +114,13 @@
  "SMBC": {
   "checked": "2026-12-26"
  },
+ "Santalucía": {
+  "checked": "2026-12-26"
+ },
  "Santander Asset Management": {
+  "checked": "2026-12-26"
+ },
+ "Savills": {
   "checked": "2026-12-26"
  },
  "Société Générale": {
