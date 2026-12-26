@@ -14,6 +14,9 @@
  "Adade e-Consulting": {
   "checked": "2026-12-26"
  },
+ "Adevinta Spain": {
+  "checked": "2026-12-26"
+ },
  "Afi (Analistas Financieros Internacionales)": {
   "checked": "2026-12-26"
  },
@@ -132,6 +135,9 @@
  "Cisco": {
   "checked": "2026-12-26"
  },
+ "Civitatis": {
+  "checked": "2026-12-26"
+ },
  "Clarity AI": {
   "checked": "2026-12-26"
  },
@@ -149,6 +155,9 @@
   "kind": "greenhouse",
   "slug": "creditagricolecib"
  },
+ "Cuatrecasas": {
+  "checked": "2026-12-26"
+ },
  "Cushman & Wakefield": {
   "checked": "2026-12-26"
  },
@@ -162,6 +171,9 @@
   "checked": "2026-12-26"
  },
  "Devo Technology": {
+  "checked": "2026-12-26"
+ },
+ "Docplanner (Doctoralia)": {
   "checked": "2026-12-26"
  },
  "EQT": {
@@ -202,6 +214,9 @@
  "Fujitsu": {
   "checked": "2026-12-26"
  },
+ "Garrigues": {
+  "checked": "2026-12-26"
+ },
  "Generali España": {
   "checked": "2026-12-26"
  },
@@ -227,6 +242,11 @@
  },
  "Heidrick & Struggles": {
   "checked": "2026-12-26"
+ },
+ "Holded": {
+  "checked": "2026-12-26",
+  "kind": "recruitee",
+  "slug": "holded"
  },
  "Houlihan Lokey": {
   "checked": "2026-12-26"
@@ -267,6 +287,9 @@
   "checked": "2026-12-26"
  },
  "Kearney": {
+  "checked": "2026-12-26"
+ },
+ "King (Activision Blizzard)": {
   "checked": "2026-12-26"
  },
  "Korn Ferry": {
@@ -311,6 +334,9 @@
  "Morgan Stanley": {
   "checked": "2026-12-26"
  },
+ "Multiverse Computing": {
+  "checked": "2026-12-26"
+ },
  "Mutua Madrileña": {
   "checked": "2026-12-26"
  },
@@ -338,6 +364,9 @@
  "PKF Attest": {
   "checked": "2026-12-26"
  },
+ "Paack": {
+  "checked": "2026-12-26"
+ },
  "Perk (TravelPerk)": {
   "checked": "2026-12-26"
  },
@@ -350,6 +379,9 @@
   "checked": "2026-12-26"
  },
  "PwC Tax & Legal": {
+  "checked": "2026-12-26"
+ },
+ "Pérez-Llorca": {
   "checked": "2026-12-26"
  },
  "RSM Spain": {
@@ -401,6 +433,9 @@
  "Simon-Kucher": {
   "checked": "2026-12-26"
  },
+ "Social Point": {
+  "checked": "2026-12-26"
+ },
  "Société Générale": {
   "checked": "2026-12-26"
  },
@@ -432,6 +467,9 @@
  "Unicaja": {
   "checked": "2026-12-26"
  },
+ "Uría Menéndez": {
+  "checked": "2026-12-26"
+ },
  "Vodafone España": {
   "checked": "2026-12-26"
  },
@@ -439,6 +477,9 @@
   "checked": "2026-12-26",
   "kind": "greenhouse",
   "slug": "wallapop"
+ },
+ "Wallbox": {
+  "checked": "2026-12-26"
  },
  "Zurich España": {
   "checked": "2026-12-26"
