@@ -1,9 +1,15 @@
 # Prácticas en España: web que se actualiza sola
 
-Este proyecto revisa **cada hora** las webs de empleo de bancos y firmas
-(Santander, BBVA, Deutsche Bank, Citi, J.P. Morgan, Goldman Sachs, KPMG y BNP
-Paribas), detecta las prácticas abiertas en España y publica una web con
-buscador, filtros y el proceso de selección de cada firma.
+Este proyecto revisa **cada hora** las prácticas abiertas en España de las
+**846 firmas** del Excel `empresas.xlsx` (finanzas, consultoría, auditoría,
+tecnología y fiscal), clasificadas en **Bulge Bracket, Elite Boutique, Boutique
+y SME**, y publica una web con buscador, filtros y el proceso de selección.
+
+De dónde salen las ofertas, de más a menos fiable:
+1. **Portales oficiales que el robot lee directamente** (Workday, Oracle, SuccessFactors…): Santander, BBVA, Deutsche Bank, Citi, J.P. Morgan, Goldman Sachs, Lazard, KPMG, EY, BNP Paribas, Marsh/Mercer/Oliver Wyman y otros (lista en `scraper/config.py`).
+2. **Portales que el robot descubre solo** (Greenhouse, Lever, SmartRecruiters, Workable, Ashby, Recruitee): prueba unas 10 empresas en cada ejecución, empezando por las Bulge Bracket, y recuerda lo que encuentra en `docs/portales.json`.
+3. **Ofertas añadidas a mano** en `data/manual.json`.
+4. **Adzuna** (buscador de empleo con API oficial y gratuita) para el resto de empresas del Excel.
 
 Todo funciona **gratis** en GitHub: no necesitas tener el ordenador encendido.
 
@@ -56,14 +62,39 @@ GitHub Pages                →  publica la web en https://TU-USUARIO.github.io/
 
 ---
 
+## Actualizar a la versión de 846 empresas (si ya tenías la web funcionando)
+
+1. Sube estos archivos y carpetas a tu repositorio (**Add file › Upload files**, arrastrando; si te pregunta, reemplaza los que ya existen):
+   - `empresas.xlsx`
+   - las carpetas `scraper`, `site`, `tests` y `data`
+   - `requirements.txt` y `README.md`
+   - **No subas la carpeta `docs`**: la genera el robot.
+2. El archivo de la tarea (`.github/workflows/actualizar.yml`) también cambia. Ábrelo en GitHub, pulsa el lápiz ✏️, borra todo, pega el contenido nuevo y pulsa **Commit changes**.
+3. **Claves de Adzuna** (opcional, pero sin ellas las Boutique y SME casi no tendrán ofertas):
+   1. Crea una cuenta gratis en **developer.adzuna.com** y entra en **Dashboard › API Keys**. Verás un **Application ID** y una **Application Key**.
+   2. En tu repositorio: **Settings › Secrets and variables › Actions › New repository secret**.
+   3. Crea uno llamado `ADZUNA_APP_ID` con el Application ID y otro llamado `ADZUNA_APP_KEY` con la Application Key.
+   Adzuna se consulta cada 6 horas para no pasar de su límite gratuito.
+4. **Actions › Actualizar ofertas › Run workflow**. La primera ejecución tarda unos 10 minutos.
+
+## Cómo añadir o quitar empresas
+
+Edita `empresas.xlsx` en Excel (una hoja por área; columnas Empresa, Tipo de firma / subsector, Clasificación y Sede) y vuelve a subirlo. La columna **Clasificación** debe ser exactamente `Bulge Bracket`, `Elite Boutique`, `Boutique` o `SME`. El robot la lee en cada ejecución.
+
+Para una oferta que veas en otro sitio, añádela a `data/manual.json` copiando un bloque existente (empresa con el mismo nombre que en el Excel, título, ciudad, enlace y `hasta`, la fecha en que deja de mostrarse).
+
 ## Cómo saber si algo falla
 
 - En **Actions**, cada ejecución muestra ✅ o ❌. Haz clic en una y luego en **Revisar las webs de empleo**: al final verás un resumen por empresa, por ejemplo:
   ```
   INFO Deutsche Bank      3 prácticas
   INFO KPMG               61 prácticas
-  INFO J.P. Morgan        ERROR (HTTPError); conservadas 1
+  INFO J.P. Morgan        ERROR (HTTP 503); conservadas 1
+  INFO BlackRock          ERROR (HTTP 404); conservadas 0
+  INFO Glovo (greenhouse) 2 prácticas
+  INFO Adzuna             37 prácticas de empresas del Excel (de 750 anuncios revisados)
   ```
+- `HTTP 404` en un portal marcado como «sin verificar» en `config.py` significa que la dirección deducida no era la buena: pásame el mensaje y la corrijo.
 - **Si una web falla**, el programa **no borra** sus ofertas: conserva las de la revisión anterior y lo indica en el resumen.
 - **Si no encuentra ninguna oferta en total**, no toca la web, por seguridad.
 - Las webs cambian a veces su diseño. Si una empresa da error varias horas seguidas, copia el mensaje de error y pídeme que adapte su lector.
@@ -72,9 +103,13 @@ GitHub Pages                →  publica la web en https://TU-USUARIO.github.io/
 
 | Archivo | Para qué sirve |
 |---|---|
-| `scraper/config.py` | **Lista de empresas** y cómo se lee cada una. También el proceso de selección de cada firma. |
+| `empresas.xlsx` | **Lista de empresas** con su área y su clasificación. |
+| `scraper/config.py` | Portales que se leen directamente y cómo; proceso de selección de cada firma. |
+| `scraper/companies.py` | Lee el Excel y reconoce los nombres de empresa ("PwC España" → PwC). |
+| `data/manual.json` | Ofertas añadidas a mano. |
+| `docs/portales.json` | Portales descubiertos solos (lo escribe el robot). |
 | `scraper/classify.py` | Reglas que deciden si algo es una práctica y su área, tipo y ciudad. Si una oferta sale mal clasificada, se arregla aquí. |
-| `scraper/sources/` | Un lector por tipo de portal: `workday.py`, `oracle.py`, `successfactors.py` (KPMG), `bnp.py`. |
+| `scraper/sources/` | Un lector por tipo de portal: `workday.py`, `oracle.py`, `successfactors.py` (KPMG, EY), `bnp.py`, `publicos.py` (Greenhouse, Lever…) y `adzuna.py`. |
 | `scraper/main.py` | Junta todo: lee, filtra, conserva lo anterior si algo falla y genera la web. |
 | `site/template.html` | El diseño de la web. |
 | `docs/` | Lo que se publica: `index.html` (la web) y `data.json` (los datos). Lo actualiza el programa. |
@@ -92,7 +127,8 @@ Después abre `docs/index.html` en el navegador.
 
 ## Límites que conviene conocer
 
-- **HSBC y Société Générale** aún no tienen lector automático (próxima fase); en la web aparecen como "pendientes".
+- Muchas firmas grandes tienen portales propios que el robot aún no lee (McKinsey, BCG, Deloitte, PwC, Accenture, Rothschild, Morgan Stanley…). Para ellas cuentan Adzuna y las ofertas añadidas a mano; se irán añadiendo lectores.
+- Una firma que aparece en «sin prácticas abiertas» puede tenerlas en un portal que el robot todavía no lee: compruébalo en su web.
 - GitHub puede retrasar unos minutos las tareas programadas cuando hay mucha carga.
 - En repositorios públicos, GitHub pausa las tareas programadas si el repositorio pasa 60 días sin actividad. Los commits automáticos con datos nuevos suelen contar como actividad; si ves que se ha pausado, pulsa **Enable workflow** en la pestaña Actions.
 - El programa se identifica, hace una pausa entre peticiones, solo lee páginas públicas (sin login) y guarda título, ciudad, fechas y enlace, no las descripciones completas.
