@@ -7,8 +7,8 @@ import tempfile
 from datetime import date
 from pathlib import Path
 
-from scraper import classify, main
-from scraper.sources import bnp, successfactors, workday
+from scraper import classify, companies, main
+from scraper.sources import adzuna, bnp, publicos, successfactors, workday
 
 TODAY = date(2026, 12, 5)
 
@@ -50,6 +50,33 @@ def test_parsers():
     check(len(rows) == 1 and rows[0]["slug"] == "coverage-intern-1" and "Madrid" in rows[0]["card"], "lector BNP")
 
 
+def test_companies():
+    cos = companies.load()
+    check(len(cos) > 800, f"Excel: {len(cos)} empresas leídas")
+    check(cos["Goldman Sachs"]["tier"] == "Bulge Bracket" and cos["Lazard"]["tier"] == "Elite Boutique", "Excel: clasificación")
+    check(cos["Deloitte"]["sectors"] == ["Consultoría", "Auditoría"], "Excel: Big Four en varias áreas")
+    m = companies.Matcher(cos)
+    check(m.find("Deloitte Advisory, S.L.") == "Deloitte", "nombres: Deloitte Advisory -> Deloitte")
+    check(m.find("BCG") == "Boston Consulting Group (BCG)", "nombres: BCG")
+    check(m.find("PwC España") == "PwC", "nombres: PwC España")
+    check(m.find("Minsait") == "Indra / Minsait", "nombres: Minsait")
+    check(m.find("Forward Economics SL") == "Forward Economics", "nombres: gana la coincidencia exacta")
+    check(m.find("Panadería López") is None, "nombres: empresas fuera del Excel no entran")
+    check(m.find("Consultores de Gestión Pérez") is None, "nombres: un nombre genérico no basta")
+    facets = [{"facetParameter": "locationMainGroup", "values": [{"facetParameter": "locationCountry", "values": [
+        {"descriptor": "France", "id": "fr1"}, {"descriptor": "Spain", "id": "es1"}]}]}]
+    check(workday.find_spain_facet(facets) == {"locationCountry": ["es1"]}, "Workday: descubre el filtro de España")
+    cfg = {"name": "Marsh McLennan", "brands": {"oliver wyman": "Oliver Wyman", "mercer": "Mercer"}, "default_brand": "Marsh"}
+    check(workday.brand_of(cfg, "Oliver Wyman - Intern Consultant") == "Oliver Wyman", "Workday: marca en el título")
+    ads = [{"id": 1, "title": "Becario/a Auditoría", "company": {"display_name": "Grant Thornton S.L.P."},
+            "location": {"display_name": "Madrid", "area": ["España", "Madrid"]}, "redirect_url": "https://a/1",
+            "created": "2026-12-20T10:00:00Z", "salary_is_predicted": "0", "salary_min": 9000, "salary_max": 12000},
+           {"id": 2, "title": "Becario", "company": {"display_name": "Bar Pepe"}, "location": {}, "redirect_url": "https://a/2"}]
+    rows = adzuna.to_items(ads, m)
+    check(len(rows) == 1 and rows[0]["company"] == "Grant Thornton" and "9.000" in rows[0]["_pay_text"], "Adzuna: solo empresas del Excel, con salario")
+    check(publicos.slugs_for(cos["Clarity AI"])[:2] == ["clarityai", "clarity-ai"], "descubrimiento: identificadores probables")
+
+
 class FakeSrc:
     def __init__(self, rows, detail=None, fail=False):
         self.rows, self.detail, self.fail = rows, detail or {}, fail
@@ -61,6 +88,33 @@ class FakeSrc:
 
     def fetch_detail(self, cfg, item):
         return self.detail.get(item["id"], {})
+
+
+class FakePublic(FakeSrc):
+    KINDS = publicos.KINDS
+
+    def discover(self, company, budget):
+        return ({"kind": "greenhouse", "slug": "glovo"} if company["name"] == "Glovo" else None), 1
+
+
+class FakeAdzuna:
+    @staticmethod
+    def keys():
+        return ("id", "key")
+
+    @staticmethod
+    def due(now, prev):
+        return True
+
+    @staticmethod
+    def fetch_ads():
+        return [{"id": 9, "title": "Prácticas Auditoría Enero 2027", "company": {"display_name": "BDO Auditores"},
+                 "location": {"display_name": "Valencia", "area": ["España", "Valencia"]}, "redirect_url": "https://a/9",
+                 "created": "2026-12-01T00:00:00Z", "description": "Beca remunerada"},
+                {"id": 10, "title": "Rocket Program Madrid - Prácticas Enero 2027", "company": {"display_name": "KPMG"},
+                 "location": {"display_name": "Madrid"}, "redirect_url": "https://a/10"}]
+
+    to_items = staticmethod(adzuna.to_items)
 
 
 def test_pipeline():
@@ -75,31 +129,53 @@ def test_pipeline():
     bn = FakeSrc([{"id": "b1", "title": "Off-cycle M&A Global Banking", "location": "Madrid", "url": "https://x/b1", "_detail": "b"},
                   {"id": "b2", "title": "Coverage Intern", "location": "Madrid, Spain", "url": "https://x/b2", "_detail": "b"}],
                  detail={"b1": {"filled": True}, "b2": {"text": "Beca remunerada", "posted": "2026-11-16", "updated": True}})
-    ok = FakeSrc([], fail=True)  # KPMG "caída": debe conservar las anteriores
+    sf = FakeSrc([{"id": "k1", "for": "KPMG", "title": "Rocket Program Madrid - Prácticas Enero 2027", "location": "Madrid, ES", "url": "https://k/1"}])
+    gh = FakePublic([{"id": "g1", "for": "Glovo", "title": "Finance Intern", "location": "Barcelona, Spain", "url": "https://g/1"}])
+    fail = FakeSrc([], fail=True)
+    cos = companies.load()
+    main.DISCOVERY_BUDGET = 5000
     with tempfile.TemporaryDirectory() as tmp:
-        main.DATA_FILE = Path(tmp) / "data.json"
-        main.HTML_FILE = Path(tmp) / "index.html"
-        main.DATA_FILE.write_text(json.dumps({"items": [{"uid": "KPMG|old", "company": "KPMG", "title": "Rocket Program Madrid - Prácticas Enero 2027",
-                                                        "city": "Madrid", "url": "https://k", "id": 1}]}), encoding="utf-8")
-        data = main.build(today=TODAY, fetchers={"workday": wd, "bnp": bn, "successfactors": ok, "oracle": FakeSrc([])})
-        titles = [i["title"] for i in data["items"]]
+        t = Path(tmp)
+        main.DATA_FILE, main.HTML_FILE, main.ATS_FILE, main.MANUAL_FILE = t / "data.json", t / "index.html", t / "portales.json", t / "manual.json"
+        main.DATA_FILE.write_text(json.dumps({"items": [
+            {"uid": "Goldman Sachs|old", "company": "Goldman Sachs", "title": "2027 | EMEA | Madrid | Investment Banking | Off Cycle Internship",
+             "city": "Madrid", "url": "https://gs", "id": 1, "check": "portal"}]}), encoding="utf-8")
+        main.MANUAL_FILE.write_text(json.dumps([
+            {"company": "Rothschild & Co", "title": "Global Advisory - Spain - Madrid - Long Term Internship (6 months starting January or July 2027)",
+             "city": "Madrid", "url": "https://r", "hasta": "2027-03-31"},
+            {"company": "Lazard", "title": "M&A Intern", "city": "Madrid", "url": "https://l", "hasta": "2026-11-30"}]), encoding="utf-8")
+        data = main.build(today=date(2026, 12, 26), companies=cos, fetchers={"workday": wd, "bnp": bn, "successfactors": sf, "oracle": fail,
+                                                                "smartrecruiters": fail, "publicos": gh, "greenhouse": gh, "adzuna": FakeAdzuna})
+        items = data["items"]
+        titles = [i["title"] for i in items]
         check(any("IBCM DCM" in t for t in titles), "pipeline: entra el off-cycle de DB")
         check(not any("Data Architect" in t for t in titles), "pipeline: fuera puestos que no son prácticas")
         check(not any("Paris" in t for t in titles), "pipeline: fuera ofertas fuera de España")
         check(not any("M&A Global" in t for t in titles), "pipeline: fuera ofertas ya cubiertas (BNP)")
-        cov = next(i for i in data["items"] if i["title"] == "Coverage Intern")
+        cov = next(i for i in items if i["title"] == "Coverage Intern")
         check(cov["pay"] == "Remunerada (sin cifra)" and cov["updated"], "pipeline: remuneración y fecha de BNP")
-        bb = next(i for i in data["items"] if i["company"] == "BBVA")
-        check(bb["deadline"] == "2026-12-25" and bb["city"] == "Bilbao", "pipeline: cierre BBVA")
-        check(any(i["company"] == "KPMG" for i in data["items"]), "pipeline: si una web falla se conservan sus ofertas")
-        check("HSBC" in data["status"] and "Banco Santander" in data["status"], "pipeline: estado de empresas sin ofertas")
+        check(not any(i["company"] == "BBVA" for i in items), "pipeline: fuera las ya cerradas (BBVA 25 dic)")
+        check(any(i["company"] == "Goldman Sachs" for i in items), "pipeline: si una web falla se conservan sus ofertas")
+        g = next(i for i in items if i["company"] == "Glovo")
+        check(g["tier"] == "Elite Boutique" and g["city"] == "Barcelona", "pipeline: portal descubierto (Glovo) con su clasificación")
+        check(json.loads(json.dumps(data["_portales"]))["Glovo"]["kind"] == "greenhouse", "pipeline: se guarda el portal descubierto")
+        r = next(i for i in items if i["company"] == "Rothschild & Co")
+        check(r["check"] == "index" and r["type"] == "Off-cycle" and r["tier"] == "Elite Boutique", "pipeline: ofertas a mano")
+        check(not any(i["company"] == "Lazard" for i in items), "pipeline: las de a mano caducan en su fecha «hasta»")
+        b = next(i for i in items if i["company"] == "BDO")
+        check(b["check"] == "adzuna" and b["city"] == "Valencia" and b["area"] == "Auditoría", "pipeline: Adzuna para empresas sin portal")
+        rk = [i for i in items if i["company"] == "KPMG" and "Rocket" in i["title"]]
+        check(len(rk) == 1 and rk[0]["check"] == "portal", "pipeline: repetida en portal y Adzuna -> gana el portal")
+        check("HSBC" in data["noOffers"]["Bulge Bracket"] and data["companies"] > 800, "pipeline: firmas sin ofertas por tipo")
         main.write(data)
         html = main.HTML_FILE.read_text(encoding="utf-8")
-        check("/*DATA*/" not in html and "Coverage Intern" in html, "pipeline: la web se genera con los datos")
+        check("/*DATA*/" not in html and "Coverage Intern" in html and "_portales" not in html, "pipeline: la web se genera con los datos")
+        check(main.ATS_FILE.exists(), "pipeline: se escribe portales.json")
 
 
 if __name__ == "__main__":
     test_classify()
     test_parsers()
+    test_companies()
     test_pipeline()
     print("\nTodas las pruebas han pasado.")
