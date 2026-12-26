@@ -45,20 +45,27 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 .cat.empty{opacity:.55}
 @media(max-width:1000px){.cats{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:760px){.top .hero{grid-template-columns:1fr}.cats{grid-template-columns:repeat(2,minmax(0,1fr))}.cat{min-height:68px}}
+.tiers{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-bottom:22px;margin-top:-8px}
+.tiers .lbl{font:600 14px Inter,sans-serif;margin-right:4px}
+.tier{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid #0b0c0c;background:transparent;color:#0b0c0c;font:600 14px Inter,sans-serif;cursor:pointer}
+.tier span{font:700 14px "Space Grotesk",sans-serif;opacity:.75}
+.tier[aria-pressed=true]{background:#0b0c0c;color:var(--mint)}
+.tier[aria-pressed=true] span{opacity:1}
 </style>
 <header class="top">
   <div class="wrap hero">
     <div>
-      <h1>Prácticas abiertas hoy en bancos y firmas en España</h1>
-      <p>Ofertas para estudiantes y recién graduados publicadas en las webs de empleo oficiales, con su proceso de selección. Se actualiza solo cada hora; última revisión: <strong id="upd"></strong>. Cada oferta enlaza a la página original.</p>
+      <h1>Prácticas abiertas hoy en las principales firmas de España</h1>
+      <p>Ofertas para estudiantes y recién graduados de <strong id="sCos"></strong> firmas de finanzas, consultoría, auditoría, tecnología y fiscal, con su proceso de selección. Se actualiza solo cada hora; última revisión: <strong id="upd"></strong>. Cada oferta enlaza a la página original.</p>
     </div>
     <div class="stats" aria-label="Resumen">
       <div class="stat"><div class="num" id="sTotal">0</div><span>ofertas abiertas</span></div>
       <div class="stat"><div class="num" id="sNew">0</div><span>nuevas en 7 días</span></div>
-      <div class="stat"><div class="num" id="sFin">0</div><span>de finanzas</span></div>
+      <div class="stat"><div class="num" id="sWith">0</div><span>firmas con ofertas</span></div>
     </div>
   </div>
   <nav class="wrap cats" id="cats" aria-label="Áreas"></nav>
+  <div class="wrap tiers" role="group" aria-label="Tipo de firma"><span class="lbl">Tipo de firma:</span><div id="tiers" style="display:contents"></div></div>
 </header>
 
 <style>
@@ -115,6 +122,7 @@ select,.btn{font:15px Inter,sans-serif;color:var(--ink);background:var(--bg);bor
 <div class="wrap main">
   <aside class="filters" id="filters" aria-label="Filtros">
     <div class="ftitle"><h2>Filtros</h2><button class="btn ghost" id="clear">Limpiar</button></div>
+    <details open><summary>Tipo de firma</summary><div class="opts" id="f-tier"></div></details>
     <details open><summary>Área</summary><input class="fsearch" type="search" data-f="area" placeholder="Buscar área…" aria-label="Buscar en Área" autocomplete="off"><div class="opts" id="f-area"></div></details>
     <details open><summary>Tipo de práctica</summary><input class="fsearch" type="search" data-f="type" placeholder="Buscar tipo…" aria-label="Buscar en Tipo de práctica" autocomplete="off"><div class="opts" id="f-type"></div></details>
     <details open><summary>Remuneración</summary><input class="fsearch" type="search" data-f="pay" placeholder="Buscar…" aria-label="Buscar en Remuneración" autocomplete="off"><div class="opts" id="f-pay"></div></details>
@@ -136,6 +144,7 @@ select,.btn{font:15px Inter,sans-serif;color:var(--ink);background:var(--bg);bor
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
 .tag{font-size:13px;border-radius:6px;padding:2px 8px;background:var(--soft);border:1px solid var(--line);white-space:nowrap}
 .tag.type{background:var(--mint);color:#0b3d22;border-color:transparent;font-weight:500}
+.tag.tierTag{background:transparent;border-color:var(--ink);font-weight:600}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 14px;margin:0 0 10px;font-size:14px}
 .facts div{border-left:2px solid var(--line);padding-left:8px}
 .facts dt{color:var(--mute);font-size:12px}
@@ -177,7 +186,12 @@ details.more p{margin:0;color:var(--mute);font-size:13px}
 .closed .wrap{padding-top:36px;padding-bottom:36px}
 .closed h2{font-size:24px;margin:0 0 6px}
 .closed .wrap>p{margin:0 0 18px;color:var(--mute);max-width:70ch}
-.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;align-items:start}
+.cgrid details{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.cgrid summary{cursor:pointer;font:700 17px "Space Grotesk",sans-serif;display:flex;justify-content:space-between;gap:8px;min-height:32px;align-items:center}
+.cgrid summary span{color:var(--mute);font-weight:500}
+.cgrid ul{list-style:none;margin:10px 0 0;padding:0;font-size:14px;color:var(--mute);max-height:320px;overflow:auto;columns:2;column-gap:14px}
+.cgrid li{break-inside:avoid;padding:2px 0}
 .card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
 .card h3{margin:0 0 6px;font-size:17px}
 .card p{margin:0;font-size:15px;color:var(--mute)}
@@ -187,34 +201,36 @@ details.more p{margin:0;color:var(--mute);font-size:13px}
 <section class="closed" aria-labelledby="closedT">
   <div class="wrap">
     <h2 id="closedT">Sin prácticas abiertas en España ahora mismo</h2>
-    <p>Las seguimos igual que al resto: en cuanto publiquen algo aparecerá en la lista.</p>
+    <p>Las seguimos igual que al resto: en cuanto publiquen algo aparecerá en la lista. Pulsa cada grupo para ver las firmas.</p>
     <div class="cgrid" id="closedGrid"></div>
   </div>
 </section>
 <footer class="wrap method">
   <h2>Cómo se recogen los datos</h2>
-  <p>Un programa revisa cada hora los portales de empleo de cada firma, filtradas a España y a perfiles de estudiante o recién graduado; las ya cubiertas se han quitado. «Vista vía buscador» significa que la oferta está en la web oficial pero no se pudo abrir su portal en directo: confírmala en el enlace. Remuneración y fecha de cierre solo aparecen cuando la firma las publica. El proceso de selección indica su fuente: «web oficial» si lo describe la propia firma, «candidatos» si procede de guías y testimonios, que pueden variar según puesto y oficina. Las iniciales sustituyen a los logos de las empresas.</p>
+  <p>Un programa revisa cada hora los portales de empleo de cada firma, filtradas a España y a perfiles de estudiante o recién graduado; las ya cubiertas se han quitado. Para las firmas sin portal legible se usa Adzuna, un buscador de empleo con API oficial («Vía Adzuna»). «Vista vía buscador» significa que la oferta se encontró en un buscador o agregador y no en el portal en directo: confírmala en el enlace. La clasificación Bulge Bracket / Elite Boutique / Boutique / SME es orientativa. Remuneración y fecha de cierre solo aparecen cuando la firma las publica. El proceso de selección indica su fuente: «web oficial» si lo describe la propia firma, «candidatos» si procede de guías y testimonios, que pueden variar según puesto y oficina. Las iniciales sustituyen a los logos de las empresas.</p>
 </footer>
 
 <script>
 {
 const DATA = /*DATA*/null;
 const TODAY = new Date(DATA.updated + "T12:00:00");
-const FIN = ["Investment Banking","Global Markets","Corporate banking","Wealth management","Real estate"];
+const FIN = ["Investment Banking","Private equity y VC","Global Markets","Corporate banking","Wealth management","Real estate","Finanzas (general)"];
 const CATS = [
   {id:"todas", name:"Todas", desc:"Todas las áreas", test: () => true},
-  {id:"finanzas", name:"Finanzas", desc:"Banca de inversión, mercados, corporate banking, wealth y real estate, más riesgos y compliance bancarios", test: i => FIN.includes(i.area) || (i.area === "Riesgos y compliance" && i.company !== "KPMG")},
-  {id:"consultoria", name:"Consultoría", desc:"Consultoría de negocio, forensic y riesgos, sostenibilidad y sector público", test: i => i.area === "Consultoría" || (i.area === "Riesgos y compliance" && i.company === "KPMG")},
+  {id:"finanzas", name:"Finanzas", desc:"Banca de inversión, private equity, mercados, corporate banking, wealth y real estate, más riesgos y compliance de entidades financieras", test: i => FIN.includes(i.area) || (i.area === "Riesgos y compliance" && i.sector === "Finanzas")},
+  {id:"consultoria", name:"Consultoría", desc:"Consultoría de negocio, forensic y riesgos, sostenibilidad y sector público", test: i => i.area === "Consultoría" || (i.area === "Riesgos y compliance" && i.sector !== "Finanzas")},
   {id:"auditoria", name:"Auditoría", desc:"Auditoría financiera", test: i => i.area === "Auditoría"},
   {id:"contabilidad", name:"Contabilidad y fiscal", desc:"Contabilidad, fiscal y tax", test: i => i.area === "Fiscal" || i.area === "Contabilidad"},
   {id:"tecnologia", name:"Tecnología", desc:"Ciberseguridad, datos, IA, SAP y sistemas", test: i => i.area === "Tecnología y datos"},
   {id:"otras", name:"Otras", desc:"Legal, personas, marketing, operaciones y programas generales", test: i => ["Legal","Personas (RR. HH.)","Marketing y comunicación","Operaciones","Varias áreas"].includes(i.area)},
 ];
-const AREAS = ["Investment Banking","Global Markets","Corporate banking","Wealth management","Real estate","Riesgos y compliance","Consultoría","Auditoría","Fiscal","Tecnología y datos","Legal","Operaciones","Marketing y comunicación","Personas (RR. HH.)","Varias áreas"];
+const AREAS = ["Investment Banking","Private equity y VC","Global Markets","Corporate banking","Wealth management","Real estate","Finanzas (general)","Riesgos y compliance","Consultoría","Auditoría","Fiscal","Contabilidad","Tecnología y datos","Legal","Operaciones","Marketing y comunicación","Personas (RR. HH.)","Varias áreas"];
+const TIERS = ["Bulge Bracket","Elite Boutique","Boutique","SME"];
 const TYPES = ["Summer internship","Off-cycle","Spring week / insight","Graduate programme","Prácticas / beca"];
 const PAYS = ["Salario publicado","Remunerada (sin cifra)","No publicada"];
-const COMPANIES = ["Banco Santander","BNP Paribas","J.P. Morgan","Goldman Sachs","HSBC","Citi","Société Générale","KPMG","BBVA","Deutsche Bank"];
-const MONO = {"Banco Santander":"SAN","BNP Paribas":"BNP","J.P. Morgan":"JPM","Goldman Sachs":"GS","HSBC":"HSBC","Citi":"CITI","Société Générale":"SG","KPMG":"KPMG","BBVA":"BBVA","Deutsche Bank":"DB"};
+const MONO_FIX = {"Banco Santander":"SAN","BNP Paribas":"BNP","J.P. Morgan":"JPM","Goldman Sachs":"GS","Société Générale":"SG","Deutsche Bank":"DB","Morgan Stanley":"MS","Rothschild & Co":"R&Co","McKinsey & Company":"McK","Oliver Wyman":"OW","Roland Berger":"RB","Deloitte":"DTT","Deloitte Legal":"DTT"};
+const SKIP_W = new Set(["de","del","la","el","y","&","and","the","banco","grupo","group","co","company"]);
+const mono = n => { if (MONO_FIX[n]) return MONO_FIX[n]; const clean = n.replace(/\(.*?\)/g, "").trim(); if (/^[A-Z0-9&.+]{2,5}$/.test(clean.replace(/\s/g, ""))) return clean.replace(/\s/g, "").slice(0, 4); const w = clean.split(/[\s\/-]+/).filter(x => x && !SKIP_W.has(x.toLowerCase())); return (w.length > 1 ? w.slice(0, 3).map(x => x[0]).join("") : clean.slice(0, 3)).toUpperCase(); };
 const MES = ["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
 const items = DATA.items;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -229,15 +245,17 @@ let saved = new Set();
 try { saved = new Set(JSON.parse(localStorage.getItem("practicas-saved") || "[]")); } catch (e) {}
 const persist = () => { try { localStorage.setItem("practicas-saved", JSON.stringify([...saved])); } catch (e) {} };
 
-const KEYS = ["area","type","pay","company","city"];
-const fq = { area: "", type: "", pay: "", company: "", city: "" };
-const state = { cat: "todas", q: "", area: new Set(), type: new Set(), pay: new Set(), company: new Set(), city: new Set(), onlyNew: false, onlySaved: false, sort: "new" };
-const CITIES = [...new Set(items.map(i => i.city))].sort((a, b) => items.filter(i => i.city === b).length - items.filter(i => i.city === a).length);
+const KEYS = ["tier","area","type","pay","company","city"];
+const fq = { tier: "", area: "", type: "", pay: "", company: "", city: "" };
+const state = { cat: "todas", q: "", tier: new Set(), area: new Set(), type: new Set(), pay: new Set(), company: new Set(), city: new Set(), onlyNew: false, onlySaved: false, sort: "new" };
+const byCount = k => [...new Set(items.map(i => i[k]))].sort((a, b) => items.filter(i => i[k] === b).length - items.filter(i => i[k] === a).length || String(a).localeCompare(String(b), "es"));
+const CITIES = byCount("city");
+const COMPANIES = byCount("company");
 const catOf = id => CATS.find(c => c.id === id) || CATS[0];
 
 function matches(i, skip) {
   if (!catOf(state.cat).test(i)) return false;
-  if (state.q) { const hay = norm([i.title, i.company, i.city, i.area, i.type].join(" ")); if (!norm(state.q).split(/\s+/).every(w => hay.includes(w))) return false; }
+  if (state.q) { const hay = norm([i.title, i.company, i.city, i.area, i.type, i.tier].join(" ")); if (!norm(state.q).split(/\s+/).every(w => hay.includes(w))) return false; }
   for (const k of KEYS) if (k !== skip && state[k].size && !state[k].has(i[k])) return false;
   if (state.onlyNew && !isNew(i)) return false;
   if (state.onlySaved && !saved.has(i.id)) return false;
@@ -257,10 +275,11 @@ function renderFilter(key, values) {
 }
 
 const mark = (v, good) => `<span class="p ${good ? "y" : "n"}">${esc(v)}</span>`;
+const known = v => !/^(no indicad|según)/i.test(v);
 function procHtml(i) {
   const p = DATA.process[i.company]; if (!p) return "";
   const src = p.src === "oficial" ? "web oficial" : p.src === "mixta" ? "web oficial + candidatos" : "candidatos";
-  return `<div class="proc"><span class="lbl">Proceso:</span>${mark("CV", true)}${mark(p.cover === "No" ? "Sin carta" : "Carta: " + p.cover.toLowerCase(), p.cover !== "No")}${mark(p.video === "No" ? "Sin vídeo-entrevista" : p.video, p.video !== "No")}${mark(p.tests.startsWith("No") ? "Sin tests online" : "Tests: " + p.tests, !p.tests.startsWith("No"))}</div>
+  return `<div class="proc"><span class="lbl">Proceso:</span>${mark("CV", true)}${mark(p.cover === "No" ? "Sin carta" : "Carta: " + p.cover.toLowerCase(), p.cover !== "No" && known(p.cover))}${mark(p.video === "No" ? "Sin vídeo-entrevista" : known(p.video) ? p.video : "Vídeo: " + p.video.toLowerCase(), p.video !== "No" && known(p.video))}${mark(p.tests === "No" || p.tests.startsWith("No (") || p.tests === "No mencionados" ? "Sin tests online" : "Tests: " + p.tests.toLowerCase(), !p.tests.startsWith("No") && known(p.tests))}</div>
   <details class="more"><summary>Ver proceso completo</summary><ol>${p.steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol><p>Fuente: ${src}. ${esc(p.srcNote)}</p></details>`;
 }
 
@@ -275,20 +294,28 @@ function card(i) {
   ];
   const on = saved.has(i.id);
   return `<li class="row">
-    <div class="mono" aria-hidden="true">${MONO[i.company]}</div>
+    <div class="mono" aria-hidden="true">${esc(mono(i.company))}</div>
     <div>
       <h3>${isNew(i) ? '<span class="new">NUEVA</span>' : ""}${esc(i.title)}</h3>
       <p class="co">${esc(i.company)} · ${esc(i.city)}</p>
-      <div class="tags"><span class="tag type">${esc(i.type)}</span><span class="tag">${esc(i.area)}</span></div>
+      <div class="tags"><span class="tag type">${esc(i.type)}</span><span class="tag">${esc(i.area)}</span><span class="tag tierTag">${esc(i.tier)}</span></div>
       <dl class="facts">${facts.map(([k, v, muted, soon]) => `<div class="${muted ? "muted" : ""}${soon ? " soon" : ""}"><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
       ${procHtml(i)}
     </div>
     <div class="acts">
       <a class="go" href="${esc(i.url)}" target="_blank" rel="noopener">Inscribirse <span aria-hidden="true">↗</span><span class="sr"> en la web de ${esc(i.company)} (abre en una pestaña nueva)</span></a>
       <button class="star" data-id="${i.id}" aria-pressed="${on}" aria-label="${on ? "Quitar de guardadas" : "Guardar oferta"}">${on ? "★" : "☆"}</button>
-      <span class="chk">${i.check === "index" ? "Vista vía buscador" : "Comprobada en su web"}</span>
+      <span class="chk">${i.check === "index" ? "Vista vía buscador" : i.check === "adzuna" ? "Vía Adzuna" : "Comprobada en su web"}</span>
     </div>
   </li>`;
+}
+
+function renderTiers() {
+  document.getElementById("tiers").innerHTML = TIERS.map(t => {
+    const n = items.filter(i => i.tier === t && catOf(state.cat).test(i)).length;
+    const on = state.tier.size === 1 && state.tier.has(t);
+    return `<button class="tier" data-t="${esc(t)}" aria-pressed="${on}">${esc(t)} <span>${n}</span></button>`;
+  }).join("");
 }
 
 function renderCats() {
@@ -310,12 +337,12 @@ function render() {
   document.getElementById("resSub").textContent = c.id === "todas" ? "Elige un área arriba para ver solo sus ofertas." : c.desc;
   document.getElementById("list").innerHTML = rows.map(card).join("");
   document.getElementById("empty").hidden = rows.length > 0;
-  renderFilter("area", AREAS); renderFilter("type", TYPES); renderFilter("pay", PAYS); renderFilter("company", COMPANIES); renderFilter("city", CITIES);
+  renderFilter("tier", TIERS); renderFilter("area", AREAS); renderFilter("type", TYPES); renderFilter("pay", PAYS); renderFilter("company", COMPANIES); renderFilter("city", CITIES);
   const act = [];
   for (const k of KEYS) for (const v of state[k]) act.push(`<button class="chip" data-k="${k}" data-v="${esc(v)}" aria-label="Quitar filtro ${esc(v)}">${esc(v)} ✕</button>`);
   document.getElementById("active").innerHTML = act.join("");
   document.getElementById("savedN").textContent = saved.size ? "(" + saved.size + ")" : "";
-  renderCats();
+  renderCats(); renderTiers();
 }
 
 function route(scroll) {
@@ -330,8 +357,16 @@ function route(scroll) {
 try { document.getElementById("upd").textContent = new Date(DATA.updatedAt || DATA.updated).toLocaleString("es-ES", {timeZone: "Europe/Madrid", day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit"}); } catch (e) { document.getElementById("upd").textContent = DATA.updated; }
 document.getElementById("sTotal").textContent = items.length;
 document.getElementById("sNew").textContent = items.filter(isNew).length;
-document.getElementById("sFin").textContent = items.filter(CATS[1].test).length;
-document.getElementById("closedGrid").innerHTML = Object.entries(DATA.status).map(([k, v]) => `<div class="card"><h3>${esc(k)}</h3><p>${esc(v)}</p></div>`).join("");
+document.getElementById("sWith").textContent = new Set(items.map(i => i.company)).size;
+document.getElementById("sCos").textContent = DATA.companies || "";
+const NO = DATA.noOffers || {};
+document.getElementById("closedGrid").innerHTML = TIERS.filter(t => (NO[t] || []).length).map(t => `<details><summary>${esc(t)} <span>${NO[t].length}</span></summary><ul>${NO[t].slice().sort((a, b) => a.localeCompare(b, "es")).map(n => `<li>${esc(n)}</li>`).join("")}</ul></details>`).join("");
+document.getElementById("closedT").textContent = "Sin prácticas abiertas en España ahora mismo (" + TIERS.reduce((s, t) => s + (NO[t] || []).length, 0) + " firmas)";
+document.getElementById("tiers").addEventListener("click", e => {
+  const b = e.target.closest(".tier"); if (!b) return;
+  const t = b.dataset.t, on = state.tier.size === 1 && state.tier.has(t);
+  state.tier.clear(); if (!on) state.tier.add(t); render();
+});
 
 document.getElementById("q").addEventListener("input", e => { state.q = e.target.value.trim(); render(); });
 document.getElementById("sort").addEventListener("change", e => { state.sort = e.target.value; render(); });
