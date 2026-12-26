@@ -11,6 +11,9 @@
  "Allianz Seguros": {
   "checked": "2026-12-26"
  },
+ "Amadeus IT Group": {
+  "checked": "2026-12-26"
+ },
  "Amazon Web Services": {
   "checked": "2026-12-26"
  },
@@ -71,6 +74,9 @@
  "Capgemini Invent": {
   "checked": "2026-12-26"
  },
+ "Cellnex": {
+  "checked": "2026-12-26"
+ },
  "Cinven": {
   "checked": "2026-12-26"
  },
@@ -88,13 +94,22 @@
  "Cushman & Wakefield": {
   "checked": "2026-12-26"
  },
+ "DXC Technology": {
+  "checked": "2026-12-26"
+ },
  "Deloitte": {
   "checked": "2026-12-26"
  },
  "EQT": {
   "checked": "2026-12-26"
  },
+ "EY Abogados": {
+  "checked": "2026-12-26"
+ },
  "Ericsson": {
+  "checked": "2026-12-26"
+ },
+ "Fujitsu": {
   "checked": "2026-12-26"
  },
  "Generali España": {
@@ -136,13 +151,25 @@
  "KKR": {
   "checked": "2026-12-26"
  },
+ "KPMG Abogados": {
+  "checked": "2026-12-26"
+ },
  "Kutxabank": {
+  "checked": "2026-12-26"
+ },
+ "Kyndryl": {
+  "checked": "2026-12-26"
+ },
+ "Lenovo": {
   "checked": "2026-12-26"
  },
  "MUFG": {
   "checked": "2026-12-26"
  },
  "Mapfre": {
+  "checked": "2026-12-26"
+ },
+ "MasOrange": {
   "checked": "2026-12-26"
  },
  "McKinsey & Company": {
@@ -172,6 +199,9 @@
  "Natixis CIB": {
   "checked": "2026-12-26"
  },
+ "Nokia": {
+  "checked": "2026-12-26"
+ },
  "Nomura": {
   "checked": "2026-12-26"
  },
@@ -184,6 +214,9 @@
   "slug": "permira"
  },
  "PwC": {
+  "checked": "2026-12-26"
+ },
+ "PwC Tax & Legal": {
   "checked": "2026-12-26"
  },
  "SAP": {
@@ -204,10 +237,18 @@
  "Savills": {
   "checked": "2026-12-26"
  },
+ "ServiceNow": {
+  "checked": "2026-12-26",
+  "kind": "smartrecruiters",
+  "slug": "servicenow"
+ },
  "Société Générale": {
   "checked": "2026-12-26"
  },
  "Sopra Steria": {
+  "checked": "2026-12-26"
+ },
+ "TCS (Tata Consultancy Services)": {
   "checked": "2026-12-26"
  },
  "Telefónica Tech": {
@@ -219,6 +260,9 @@
   "checked": "2026-12-26"
  },
  "Unicaja": {
+  "checked": "2026-12-26"
+ },
+ "Vodafone España": {
   "checked": "2026-12-26"
  },
  "Zurich España": {
