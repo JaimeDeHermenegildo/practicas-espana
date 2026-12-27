@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "updatedAt": "2026-12-27T00:54+00:00",
+ "updatedAt": "2026-12-27T01:54+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -3870,6 +3870,7 @@
   "BNP Paribas": "ERROR (HTTP 403); conservadas 14",
   "AlixPartners (greenhouse)": "0 prácticas",
   "Cabify (greenhouse)": "0 prácticas",
+  "Clearwater International (greenhouse)": "0 prácticas",
   "Crédit Agricole CIB (greenhouse)": "0 prácticas",
   "Forvis Mazars (greenhouse)": "0 prácticas",
   "Grant Thornton (recruitee)": "0 prácticas",
@@ -3881,9 +3882,8 @@
   "Telefónica Tech (smartrecruiters)": "0 prácticas",
   "Typeform (greenhouse)": "0 prácticas",
   "Wallapop (greenhouse)": "0 prácticas",
-  "Clearwater International (greenhouse)": "0 prácticas",
   "Portales descubiertos": "14 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
-  "Adzuna": "18 prácticas de empresas del Excel (de 750 anuncios revisados)"
+  "Adzuna": "no tocaba en esta hora; conservadas 10"
  }
 }

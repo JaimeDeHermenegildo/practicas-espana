@@ -8,6 +8,9 @@
  "Abanca": {
   "checked": "2026-12-26"
  },
+ "Abante Asesores": {
+  "checked": "2026-12-27"
+ },
  "Accenture": {
   "checked": "2026-12-26"
  },
@@ -36,6 +39,9 @@
  },
  "Allianz Seguros": {
   "checked": "2026-12-26"
+ },
+ "Altamar CAM Partners": {
+  "checked": "2026-12-27"
  },
  "Alvarez & Marsal": {
   "checked": "2026-12-26"
@@ -73,8 +79,14 @@
  "Atos": {
   "checked": "2026-12-26"
  },
+ "Augusta & Co": {
+  "checked": "2026-12-27"
+ },
  "Auren": {
   "checked": "2026-12-26"
+ },
+ "Axon Partners Group": {
+  "checked": "2026-12-27"
  },
  "BBVA Asset Management": {
   "checked": "2026-12-26"
@@ -115,6 +127,9 @@
  "CBRE": {
   "checked": "2026-12-26"
  },
+ "CG Capital Europe": {
+  "checked": "2026-12-27"
+ },
  "CVC Capital Partners": {
   "checked": "2026-12-26"
  },
@@ -137,6 +152,9 @@
  },
  "Capgemini Invent": {
   "checked": "2026-12-26"
+ },
+ "Capital Alianza": {
+  "checked": "2026-12-27"
  },
  "Cellnex": {
   "checked": "2026-12-26"
@@ -292,6 +310,9 @@
  "Idealista": {
   "checked": "2026-12-26"
  },
+ "Inbest GPF": {
+  "checked": "2026-12-27"
+ },
  "Indra / Minsait": {
   "checked": "2026-12-26"
  },
@@ -329,6 +350,9 @@
  },
  "Lenovo": {
   "checked": "2026-12-26"
+ },
+ "MCH Private Equity": {
+  "checked": "2026-12-27"
  },
  "MUFG": {
   "checked": "2026-12-26"
@@ -412,6 +436,12 @@
   "checked": "2026-12-26",
   "kind": "greenhouse",
   "slug": "permira"
+ },
+ "Plenium Partners": {
+  "checked": "2026-12-27"
+ },
+ "Proaltus Capital Partners": {
+  "checked": "2026-12-27"
  },
  "PwC": {
   "checked": "2026-12-26"
