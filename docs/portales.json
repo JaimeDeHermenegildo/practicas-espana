@@ -79,6 +79,9 @@
  "Andersen": {
   "checked": "2026-12-27"
  },
+ "Antares Consulting": {
+  "checked": "2026-12-27"
+ },
  "Apple": {
   "checked": "2026-12-26"
  },
@@ -111,6 +114,11 @@
  },
  "Axon Partners Group": {
   "checked": "2026-12-27"
+ },
+ "Ayming": {
+  "checked": "2026-12-27",
+  "kind": "smartrecruiters",
+  "slug": "ayming"
  },
  "Azora": {
   "checked": "2026-12-27"
@@ -162,6 +170,9 @@
  },
  "Bip": {
   "checked": "2026-12-26"
+ },
+ "Bluecap Management Consulting": {
+  "checked": "2026-12-27"
  },
  "BofA Securities": {
   "checked": "2026-12-26"
@@ -300,6 +311,9 @@
  "Ericsson": {
   "checked": "2026-12-26"
  },
+ "FI Group": {
+  "checked": "2026-12-27"
+ },
  "FTI Consulting": {
   "checked": "2026-12-26"
  },
@@ -384,8 +398,14 @@
  "Ibercaja Gestión": {
   "checked": "2026-12-27"
  },
+ "Iclaves": {
+  "checked": "2026-12-27"
+ },
  "Idealista": {
   "checked": "2026-12-26"
+ },
+ "Improven": {
+  "checked": "2026-12-27"
  },
  "Inbest GPF": {
   "checked": "2026-12-27"
@@ -425,6 +445,9 @@
  "KPMG Abogados": {
   "checked": "2026-12-26"
  },
+ "Kaizen Institute": {
+  "checked": "2026-12-27"
+ },
  "Kearney": {
   "checked": "2026-12-26"
  },
@@ -449,8 +472,14 @@
  "Kyndryl": {
   "checked": "2026-12-26"
  },
+ "Lantern": {
+  "checked": "2026-12-27"
+ },
  "Lenovo": {
   "checked": "2026-12-26"
+ },
+ "Leyton": {
+  "checked": "2026-12-27"
  },
  "Lombard Odier": {
   "checked": "2026-12-27"
@@ -496,6 +525,9 @@
  "Metrovacesa": {
   "checked": "2026-12-27"
  },
+ "Metyis": {
+  "checked": "2026-12-27"
+ },
  "Microsoft": {
   "checked": "2026-12-26"
  },
@@ -531,6 +563,9 @@
  },
  "NTT DATA": {
   "checked": "2026-12-26"
+ },
+ "Nae": {
+  "checked": "2026-12-27"
  },
  "Natixis CIB": {
   "checked": "2026-12-26"
@@ -568,6 +603,9 @@
  "Openbank": {
   "checked": "2026-12-27"
  },
+ "Opinno": {
+  "checked": "2026-12-27"
+ },
  "Oracle": {
   "checked": "2026-12-26"
  },
@@ -579,6 +617,9 @@
  },
  "Paack": {
   "checked": "2026-12-26"
+ },
+ "PeopleMatters": {
+  "checked": "2026-12-27"
  },
  "Perk (TravelPerk)": {
   "checked": "2026-12-26"
@@ -618,11 +659,17 @@
  "RSM Spain": {
   "checked": "2026-12-26"
  },
+ "Reale Seguros": {
+  "checked": "2026-12-27"
+ },
  "Realza Capital": {
   "checked": "2026-12-27"
  },
  "Red Points": {
   "checked": "2026-12-26"
+ },
+ "Redsys": {
+  "checked": "2026-12-27"
  },
  "Renta 4 Banco": {
   "checked": "2026-12-27"
@@ -696,6 +743,9 @@
  },
  "Société Générale": {
   "checked": "2026-12-26"
+ },
+ "Solchaga Recio & Asociados": {
+  "checked": "2026-12-27"
  },
  "Sopra Steria": {
   "checked": "2026-12-26"

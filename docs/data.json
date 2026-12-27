@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "updatedAt": "2026-12-27T07:51+00:00",
+ "updatedAt": "2026-12-27T08:43+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -3902,11 +3902,11 @@
   "Banco Santander": "ERROR (HTTP 429); conservadas 0",
   "BBVA": "ERROR (HTTP 429); conservadas 0",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
-  "Citi": "2 prácticas",
-  "Marsh McLennan": "12 prácticas",
+  "Citi": "ERROR (HTTP 429); conservadas 2",
+  "Marsh McLennan": "ERROR (HTTP 429); conservadas 12",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
-  "JLL": "0 prácticas (portal sin verificar: funciona)",
+  "JLL": "ERROR (HTTP 429); conservadas 0",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
   "Dell Technologies": "ERROR (HTTP 422); conservadas 0",
@@ -3921,11 +3921,13 @@
   "AlixPartners (greenhouse)": "0 prácticas",
   "Cabify (greenhouse)": "0 prácticas",
   "Clearwater International (greenhouse)": "0 prácticas",
+  "Colliers (smartrecruiters)": "0 prácticas",
   "Crédit Agricole CIB (greenhouse)": "0 prácticas",
   "Forvis Mazars (greenhouse)": "0 prácticas",
   "Grant Thornton (recruitee)": "0 prácticas",
   "Holded (recruitee)": "0 prácticas",
   "Jobandtalent (lever)": "0 prácticas",
+  "Línea Directa (smartrecruiters)": "0 prácticas",
   "Permira (greenhouse)": "0 prácticas",
   "Roland Berger (smartrecruiters)": "0 prácticas",
   "ServiceNow (smartrecruiters)": "0 prácticas",
@@ -3933,9 +3935,8 @@
   "Tikehau Capital (smartrecruiters)": "0 prácticas",
   "Typeform (greenhouse)": "0 prácticas",
   "Wallapop (greenhouse)": "0 prácticas",
-  "Colliers (smartrecruiters)": "0 prácticas",
-  "Línea Directa (smartrecruiters)": "0 prácticas",
-  "Portales descubiertos": "17 empresas con portal propio detectado",
+  "Ayming (smartrecruiters)": "0 prácticas",
+  "Portales descubiertos": "18 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
   "Adzuna": "no tocaba en esta hora; conservadas 12"
  }
