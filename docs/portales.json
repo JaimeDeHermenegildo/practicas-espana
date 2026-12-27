@@ -156,6 +156,9 @@
  "Aurica Capital": {
   "checked": "2026-12-27"
  },
+ "Avanade": {
+  "checked": "2026-12-27"
+ },
  "Avincla": {
   "checked": "2026-12-27"
  },
@@ -163,6 +166,9 @@
   "checked": "2026-12-27"
  },
  "Axon Partners Group": {
+  "checked": "2026-12-27"
+ },
+ "Axpe Consulting": {
   "checked": "2026-12-27"
  },
  "Ayesa": {
@@ -222,6 +228,9 @@
   "checked": "2026-12-26"
  },
  "Bestinver": {
+  "checked": "2026-12-27"
+ },
+ "Bilbomática": {
   "checked": "2026-12-27"
  },
  "Bip": {
@@ -289,11 +298,19 @@
  "Capital Alianza": {
   "checked": "2026-12-27"
  },
+ "Capitole Consulting": {
+  "checked": "2026-12-27"
+ },
  "Catella": {
   "checked": "2026-12-27"
  },
  "Cecabank": {
   "checked": "2026-12-27"
+ },
+ "Cegid España": {
+  "checked": "2026-12-27",
+  "kind": "smartrecruiters",
+  "slug": "cegid"
  },
  "Cellnex": {
   "checked": "2026-12-26"
@@ -378,6 +395,9 @@
  },
  "Docplanner (Doctoralia)": {
   "checked": "2026-12-26"
+ },
+ "EPAM Systems": {
+  "checked": "2026-12-27"
  },
  "EQT": {
   "checked": "2026-12-26"
@@ -477,6 +497,9 @@
  },
  "Generali España": {
   "checked": "2026-12-26"
+ },
+ "Globant": {
+  "checked": "2026-12-27"
  },
  "Glovo": {
   "checked": "2026-12-26"
@@ -587,6 +610,9 @@
  "Ipsos": {
   "checked": "2026-12-27"
  },
+ "Izertis": {
+  "checked": "2026-12-27"
+ },
  "JME Ventures": {
   "checked": "2026-12-27"
  },
@@ -612,6 +638,11 @@
  },
  "Kearney": {
   "checked": "2026-12-26"
+ },
+ "Keyrus": {
+  "checked": "2026-12-27",
+  "kind": "smartrecruiters",
+  "slug": "keyrus"
  },
  "Kibo Ventures": {
   "checked": "2026-12-27"
@@ -786,6 +817,9 @@
  "Neinor Homes": {
   "checked": "2026-12-27"
  },
+ "Neoris": {
+  "checked": "2026-12-27"
+ },
  "Nexxus Iberia": {
   "checked": "2026-12-27"
  },
@@ -813,6 +847,9 @@
   "checked": "2026-12-27"
  },
  "Openbank": {
+  "checked": "2026-12-27"
+ },
+ "Openbravo": {
   "checked": "2026-12-27"
  },
  "Opinno": {
@@ -934,6 +971,9 @@
  "SMBC": {
   "checked": "2026-12-26"
  },
+ "Sage España": {
+  "checked": "2026-12-27"
+ },
  "Samaipata": {
   "checked": "2026-12-27"
  },
@@ -1008,6 +1048,9 @@
  "Soreco Audit": {
   "checked": "2026-12-27"
  },
+ "Sothis": {
+  "checked": "2026-12-27"
+ },
  "Spencer Stuart": {
   "checked": "2026-12-26"
  },
@@ -1018,6 +1061,9 @@
   "checked": "2026-12-27"
  },
  "Suma Capital": {
+  "checked": "2026-12-27"
+ },
+ "T-Systems Iberia": {
   "checked": "2026-12-27"
  },
  "TCS (Tata Consultancy Services)": {
@@ -1080,6 +1126,9 @@
  "Uría Menéndez": {
   "checked": "2026-12-26"
  },
+ "VASS": {
+  "checked": "2026-12-27"
+ },
  "Viewnext": {
   "checked": "2026-12-27"
  },
@@ -1106,6 +1155,9 @@
   "slug": "webershandwick"
  },
  "WiZink": {
+  "checked": "2026-12-27"
+ },
+ "Wolters Kluwer Tax & Accounting (a3)": {
   "checked": "2026-12-27"
  },
  "Ysios Capital": {

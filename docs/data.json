@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "updatedAt": "2026-12-27T15:31+00:00",
+ "updatedAt": "2026-12-27T16:35+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -3903,13 +3903,13 @@
   "BBVA": "ERROR (HTTP 429); conservadas 0",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
   "Citi": "ERROR (HTTP 429); conservadas 2",
-  "Marsh McLennan": "12 prácticas",
+  "Marsh McLennan": "ERROR (HTTP 429); conservadas 12",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
-  "JLL": "0 prácticas (portal sin verificar: funciona)",
+  "JLL": "ERROR (HTTP 429); conservadas 0",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
-  "Dell Technologies": "ERROR (HTTP 422); conservadas 0",
+  "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
   "HP": "ERROR (HTTP 429); conservadas 9",
   "J.P. Morgan": "ERROR (la respuesta no es JSON (¿web caída o bloqueada?)); conservadas 0",
   "Goldman Sachs": "2 prácticas",
@@ -3919,6 +3919,7 @@
   "Evercore": "0 prácticas",
   "BNP Paribas": "ERROR (HTTP 403); conservadas 14",
   "AlixPartners (greenhouse)": "0 prácticas",
+  "Aubay (recruitee)": "0 prácticas",
   "Ayming (smartrecruiters)": "0 prácticas",
   "Cabify (greenhouse)": "0 prácticas",
   "Clearwater International (greenhouse)": "0 prácticas",
@@ -3942,8 +3943,9 @@
   "Typeform (greenhouse)": "0 prácticas",
   "Wallapop (greenhouse)": "0 prácticas",
   "Weber Shandwick (greenhouse)": "0 prácticas",
-  "Aubay (recruitee)": "0 prácticas",
-  "Portales descubiertos": "25 empresas con portal propio detectado",
+  "Cegid España (smartrecruiters)": "0 prácticas",
+  "Keyrus (smartrecruiters)": "0 prácticas",
+  "Portales descubiertos": "27 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
   "Adzuna": "no tocaba en esta hora; conservadas 12"
  }
