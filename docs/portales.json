@@ -130,6 +130,9 @@
  "Atrevia": {
   "checked": "2026-12-27"
  },
+ "Audria": {
+  "checked": "2026-12-27"
+ },
  "Augusta & Co": {
   "checked": "2026-12-27"
  },
@@ -140,6 +143,9 @@
   "checked": "2026-12-27"
  },
  "Avincla": {
+  "checked": "2026-12-27"
+ },
+ "Avlon": {
   "checked": "2026-12-27"
  },
  "Axon Partners Group": {
@@ -234,6 +240,9 @@
  "CG Capital Europe": {
   "checked": "2026-12-27"
  },
+ "CGM Auditores": {
+  "checked": "2026-12-27"
+ },
  "CVC Capital Partners": {
   "checked": "2026-12-26"
  },
@@ -306,6 +315,9 @@
  "Corpfin Capital": {
   "checked": "2026-12-27"
  },
+ "Cortés & Pérez": {
+  "checked": "2026-12-27"
+ },
  "Crowe Spain": {
   "checked": "2026-12-26"
  },
@@ -356,6 +368,9 @@
  "EY Abogados": {
   "checked": "2026-12-26"
  },
+ "Ecovis (Grosclaude & Partners)": {
+  "checked": "2026-12-27"
+ },
  "Edelman": {
   "checked": "2026-12-27"
  },
@@ -383,6 +398,9 @@
  "FTI Consulting": {
   "checked": "2026-12-26"
  },
+ "FYI Gap-Elizalde-Audicon": {
+  "checked": "2026-12-27"
+ },
  "Factorial": {
   "checked": "2026-12-26"
  },
@@ -399,6 +417,11 @@
   "checked": "2026-12-26",
   "kind": "greenhouse",
   "slug": "forvismazars"
+ },
+ "Forward": {
+  "checked": "2026-12-27",
+  "kind": "greenhouse",
+  "slug": "forward"
  },
  "Freepik": {
   "checked": "2026-12-26"
@@ -659,6 +682,9 @@
  "Moore Global": {
   "checked": "2026-12-27"
  },
+ "Morera Asesores": {
+  "checked": "2026-12-27"
+ },
  "Morgan Stanley": {
   "checked": "2026-12-26"
  },
@@ -666,6 +692,9 @@
   "checked": "2026-12-26"
  },
  "Mundi Ventures": {
+  "checked": "2026-12-27"
+ },
+ "Munt Audit & Forensic": {
   "checked": "2026-12-27"
  },
  "Mutua Madrileña": {
@@ -763,6 +792,9 @@
   "checked": "2026-12-27"
  },
  "Plenium Partners": {
+  "checked": "2026-12-27"
+ },
+ "Pleta Auditores": {
   "checked": "2026-12-27"
  },
  "Portobello Capital": {
@@ -954,6 +986,9 @@
   "checked": "2026-12-26"
  },
  "UHY Fay & Co": {
+  "checked": "2026-12-27"
+ },
+ "Uniaudit Oliver Camps": {
   "checked": "2026-12-27"
  },
  "Unicaja": {
