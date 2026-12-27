@@ -5,6 +5,9 @@
  "AZ Capital": {
   "checked": "2026-12-26"
  },
+ "Abac Capital": {
+  "checked": "2026-12-27"
+ },
  "Abanca": {
   "checked": "2026-12-26"
  },
@@ -84,6 +87,9 @@
  },
  "Auren": {
   "checked": "2026-12-26"
+ },
+ "Aurica Capital": {
+  "checked": "2026-12-27"
  },
  "Axon Partners Group": {
   "checked": "2026-12-27"
@@ -214,6 +220,9 @@
  "Devo Technology": {
   "checked": "2026-12-26"
  },
+ "Diana Capital": {
+  "checked": "2026-12-27"
+ },
  "Docplanner (Doctoralia)": {
   "checked": "2026-12-26"
  },
@@ -325,10 +334,16 @@
  "Inmobiliaria Colonial": {
   "checked": "2026-12-26"
  },
+ "JME Ventures": {
+  "checked": "2026-12-27"
+ },
  "Jobandtalent": {
   "checked": "2026-12-26",
   "kind": "lever",
   "slug": "jobandtalent"
+ },
+ "K Fund": {
+  "checked": "2026-12-27"
  },
  "KKR": {
   "checked": "2026-12-26"
@@ -338,6 +353,9 @@
  },
  "Kearney": {
   "checked": "2026-12-26"
+ },
+ "Kibo Ventures": {
+  "checked": "2026-12-27"
  },
  "King (Activision Blizzard)": {
   "checked": "2026-12-26"
@@ -417,6 +435,9 @@
  "Nazca Capital": {
   "checked": "2026-12-27"
  },
+ "Nexxus Iberia": {
+  "checked": "2026-12-27"
+ },
  "Nokia": {
   "checked": "2026-12-26"
  },
@@ -476,6 +497,9 @@
  "RSM Spain": {
   "checked": "2026-12-26"
  },
+ "Realza Capital": {
+  "checked": "2026-12-27"
+ },
  "Red Points": {
   "checked": "2026-12-26"
  },
@@ -496,6 +520,9 @@
  "SMBC": {
   "checked": "2026-12-26"
  },
+ "Samaipata": {
+  "checked": "2026-12-27"
+ },
  "Samsung": {
   "checked": "2026-12-26"
  },
@@ -507,6 +534,9 @@
  },
  "Savills": {
   "checked": "2026-12-26"
+ },
+ "Seaya Ventures": {
+  "checked": "2026-12-27"
  },
  "Seedtag": {
   "checked": "2026-12-26"
@@ -545,6 +575,9 @@
  },
  "TCS (Tata Consultancy Services)": {
   "checked": "2026-12-26"
+ },
+ "Talde": {
+  "checked": "2026-12-27"
  },
  "Telefónica Tech": {
   "checked": "2026-12-26",
