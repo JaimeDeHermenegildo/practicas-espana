@@ -82,6 +82,9 @@
  "Antares Consulting": {
   "checked": "2026-12-27"
  },
+ "Aon": {
+  "checked": "2026-12-27"
+ },
  "Apple": {
   "checked": "2026-12-26"
  },
@@ -255,6 +258,9 @@
  "Compass Lexecon": {
   "checked": "2026-12-26"
  },
+ "Control Risks": {
+  "checked": "2026-12-27"
+ },
  "Corpfin Capital": {
   "checked": "2026-12-27"
  },
@@ -311,6 +317,9 @@
  "Ericsson": {
   "checked": "2026-12-26"
  },
+ "Euro-Funding Advisory Group": {
+  "checked": "2026-12-27"
+ },
  "FI Group": {
   "checked": "2026-12-27"
  },
@@ -340,6 +349,11 @@
  "Fujitsu": {
   "checked": "2026-12-26"
  },
+ "GAC Group": {
+  "checked": "2026-12-27",
+  "kind": "recruitee",
+  "slug": "gac"
+ },
  "GBS Finance": {
   "checked": "2026-12-27"
  },
@@ -359,6 +373,9 @@
   "checked": "2026-12-26",
   "kind": "recruitee",
   "slug": "grantthornton"
+ },
+ "Grant Thornton Advisory": {
+  "checked": "2026-12-27"
  },
  "Grupo Catalana Occidente": {
   "checked": "2026-12-26"
@@ -462,6 +479,9 @@
  },
  "Korn Ferry": {
   "checked": "2026-12-26"
+ },
+ "Kroll": {
+  "checked": "2026-12-27"
  },
  "Kutxabank": {
   "checked": "2026-12-26"
@@ -597,6 +617,9 @@
  "Norgestión": {
   "checked": "2026-12-27"
  },
+ "Odgers Berndtson": {
+  "checked": "2026-12-27"
+ },
  "One to One Corporate Finance": {
   "checked": "2026-12-27"
  },
@@ -643,6 +666,11 @@
  },
  "Proaltus Capital Partners": {
   "checked": "2026-12-27"
+ },
+ "Protiviti": {
+  "checked": "2026-12-27",
+  "kind": "recruitee",
+  "slug": "protiviti"
  },
  "PwC": {
   "checked": "2026-12-26"
@@ -721,6 +749,9 @@
  "Seedtag": {
   "checked": "2026-12-26"
  },
+ "Seeliger y Conde": {
+  "checked": "2026-12-27"
+ },
  "ServiceNow": {
   "checked": "2026-12-26",
   "kind": "smartrecruiters",
@@ -765,6 +796,9 @@
  "Talde": {
   "checked": "2026-12-27"
  },
+ "Talengo": {
+  "checked": "2026-12-27"
+ },
  "Telefónica Tech": {
   "checked": "2026-12-26",
   "kind": "smartrecruiters",
@@ -801,6 +835,9 @@
  "Vodafone España": {
   "checked": "2026-12-26"
  },
+ "WTW (Willis Towers Watson)": {
+  "checked": "2026-12-27"
+ },
  "Wallapop": {
   "checked": "2026-12-26",
   "kind": "greenhouse",
@@ -813,6 +850,9 @@
   "checked": "2026-12-27"
  },
  "Ysios Capital": {
+  "checked": "2026-12-27"
+ },
+ "Zabala Innovation": {
   "checked": "2026-12-27"
  },
  "Zurich España": {
