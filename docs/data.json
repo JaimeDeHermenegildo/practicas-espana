@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "updatedAt": "2026-12-27T05:42+00:00",
+ "updatedAt": "2026-12-27T06:51+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -41,6 +41,26 @@
    "id": 7730360,
    "tier": "Elite Boutique",
    "sector": "Tecnología"
+  },
+  {
+   "uid": "Marsh|adzuna|6021739729",
+   "company": "Marsh",
+   "title": "Beca consultoría de inversiones",
+   "url": "https://www.adzuna.es/details/6021739729?utm_medium=api&utm_source=a684852f",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "pay": "No publicada",
+   "payText": null,
+   "detailed": true,
+   "city": "España",
+   "area": "Consultoría",
+   "type": "Prácticas / beca",
+   "start": null,
+   "deadlineNote": "Sin fecha publicada",
+   "check": "adzuna",
+   "id": 7808461,
+   "tier": "Boutique",
+   "sector": "Consultoría"
   },
   {
    "pay": "No publicada",
@@ -183,6 +203,26 @@
    "sector": "Consultoría"
   },
   {
+   "uid": "KPMG|adzuna|6021948118",
+   "company": "KPMG",
+   "title": "Rocket Program Madrid - Prácticas Corporate Finance M&A Sector Financiero - Enero 2027 (Madrid, ES, 28046)",
+   "url": "https://www.adzuna.es/details/6021948118?utm_medium=api&utm_source=a684852f",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "pay": "No publicada",
+   "payText": null,
+   "detailed": true,
+   "city": "Madrid",
+   "area": "Investment Banking",
+   "type": "Prácticas / beca",
+   "start": "2027-01",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "adzuna",
+   "id": 236719,
+   "tier": "Bulge Bracket",
+   "sector": "Consultoría"
+  },
+  {
    "pay": "No publicada",
    "payText": null,
    "start": null,
@@ -220,6 +260,26 @@
    "check": "adzuna",
    "id": 3081684,
    "tier": "Bulge Bracket",
+   "sector": "Tecnología"
+  },
+  {
+   "uid": "Glovo|adzuna|6021948172",
+   "company": "Glovo",
+   "title": "Category Management Intern in Madrid",
+   "url": "https://www.adzuna.es/details/6021948172?utm_medium=api&utm_source=a684852f",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "pay": "No publicada",
+   "payText": null,
+   "detailed": true,
+   "city": "Madrid",
+   "area": "Tecnología y datos",
+   "type": "Prácticas / beca",
+   "start": null,
+   "deadlineNote": "Sin fecha publicada",
+   "check": "adzuna",
+   "id": 8688083,
+   "tier": "Elite Boutique",
    "sector": "Tecnología"
   },
   {
@@ -461,26 +521,6 @@
    "id": 1137216,
    "tier": "Bulge Bracket",
    "sector": "Consultoría"
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": "2025",
-   "first_seen": "2026-12-26",
-   "detailed": true,
-   "posted": "2026-12-24",
-   "city": "Barcelona",
-   "uid": "Cuatrecasas|adzuna|6020008097",
-   "company": "Cuatrecasas",
-   "title": "Prácticas RRHH: Selección de Personal 2025",
-   "url": "https://www.adzuna.es/details/6020008097?utm_medium=api&utm_source=a684852f",
-   "area": "Personas (RR. HH.)",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "adzuna",
-   "id": 5986051,
-   "tier": "Elite Boutique",
-   "sector": "Contabilidad y fiscal"
   },
   {
    "pay": "No publicada",
@@ -2961,7 +3001,6 @@
    "Afianza Asesores",
    "Crowe Spain",
    "RSM Spain",
-   "Glovo",
    "Cabify",
    "Wallapop",
    "Idealista",
@@ -2984,6 +3023,7 @@
    "Paack",
    "King (Activision Blizzard)",
    "Garrigues",
+   "Cuatrecasas",
    "Uría Menéndez",
    "Pérez-Llorca",
    "Gómez-Acebo & Pombo",
@@ -3867,7 +3907,7 @@
   "JLL": "ERROR (HTTP 429); conservadas 0",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
-  "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
+  "Dell Technologies": "ERROR (HTTP 422); conservadas 0",
   "HP": "ERROR (HTTP 429); conservadas 9",
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
@@ -3888,11 +3928,11 @@
   "Roland Berger (smartrecruiters)": "0 prácticas",
   "ServiceNow (smartrecruiters)": "0 prácticas",
   "Telefónica Tech (smartrecruiters)": "0 prácticas",
+  "Tikehau Capital (smartrecruiters)": "0 prácticas",
   "Typeform (greenhouse)": "0 prácticas",
   "Wallapop (greenhouse)": "0 prácticas",
-  "Tikehau Capital (smartrecruiters)": "0 prácticas",
   "Portales descubiertos": "15 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
-  "Adzuna": "no tocaba en esta hora; conservadas 10"
+  "Adzuna": "20 prácticas de empresas del Excel (de 750 anuncios revisados)"
  }
 }
