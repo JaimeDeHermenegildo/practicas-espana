@@ -100,6 +100,9 @@
  "Axon Partners Group": {
   "checked": "2026-12-27"
  },
+ "Azvalor": {
+  "checked": "2026-12-27"
+ },
  "BBVA Asset Management": {
   "checked": "2026-12-26"
  },
@@ -118,11 +121,17 @@
  "Bankinter": {
   "checked": "2026-12-26"
  },
+ "Bankinter Gestión de Activos": {
+  "checked": "2026-12-27"
+ },
  "Barclays": {
   "checked": "2026-12-26"
  },
  "Berkeley Research Group": {
   "checked": "2026-12-26"
+ },
+ "Bestinver": {
+  "checked": "2026-12-27"
  },
  "Bip": {
   "checked": "2026-12-26"
@@ -187,6 +196,9 @@
   "checked": "2026-12-27",
   "kind": "greenhouse",
   "slug": "clearwater"
+ },
+ "Cobas Asset Management": {
+  "checked": "2026-12-27"
  },
  "Commerzbank": {
   "checked": "2026-12-26"
@@ -331,6 +343,9 @@
  "Ibercaja": {
   "checked": "2026-12-26"
  },
+ "Ibercaja Gestión": {
+  "checked": "2026-12-27"
+ },
  "Idealista": {
   "checked": "2026-12-26"
  },
@@ -390,11 +405,17 @@
  "Lenovo": {
   "checked": "2026-12-26"
  },
+ "Lombard Odier": {
+  "checked": "2026-12-27"
+ },
  "MCH Private Equity": {
   "checked": "2026-12-27"
  },
  "MUFG": {
   "checked": "2026-12-26"
+ },
+ "Magallanes Value Investors": {
+  "checked": "2026-12-27"
  },
  "Magnum Capital": {
   "checked": "2026-12-27"
@@ -404,6 +425,9 @@
  },
  "Mapfre": {
   "checked": "2026-12-26"
+ },
+ "March Asset Management": {
+  "checked": "2026-12-27"
  },
  "MasOrange": {
   "checked": "2026-12-26"
@@ -440,6 +464,12 @@
  },
  "Mutua Madrileña": {
   "checked": "2026-12-26"
+ },
+ "Mutuactivos": {
+  "checked": "2026-12-27"
+ },
+ "Muzinich & Co": {
+  "checked": "2026-12-27"
  },
  "NERA Economic Consulting": {
   "checked": "2026-12-26"
@@ -616,6 +646,14 @@
   "checked": "2026-12-26",
   "kind": "smartrecruiters",
   "slug": "telefonicatech"
+ },
+ "Tikehau Capital": {
+  "checked": "2026-12-27",
+  "kind": "smartrecruiters",
+  "slug": "tikehaucapital"
+ },
+ "Trea Asset Management": {
+  "checked": "2026-12-27"
  },
  "Typeform": {
   "checked": "2026-12-26",
