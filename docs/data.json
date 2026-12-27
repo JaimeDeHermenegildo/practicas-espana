@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "updatedAt": "2026-12-27T20:33+00:00",
+ "updatedAt": "2026-12-27T21:32+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -3971,17 +3971,17 @@
  },
  "report": {
   "Banco Santander": "ERROR (HTTP 429); conservadas 0",
-  "BBVA": "4 prácticas",
+  "BBVA": "ERROR (HTTP 429); conservadas 4",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
   "Citi": "ERROR (HTTP 429); conservadas 2",
   "Marsh McLennan": "ERROR (HTTP 429); conservadas 12",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
-  "JLL": "0 prácticas (portal sin verificar: funciona)",
+  "JLL": "ERROR (HTTP 429); conservadas 0",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
   "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
-  "HP": "7 prácticas (portal sin verificar: funciona)",
+  "HP": "ERROR (HTTP 429); conservadas 9",
   "J.P. Morgan": "ERROR (la respuesta no es JSON (¿web caída o bloqueada?)); conservadas 0",
   "Goldman Sachs": "2 prácticas",
   "Lazard": "0 prácticas",
