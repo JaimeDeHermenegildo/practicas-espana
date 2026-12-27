@@ -106,6 +106,9 @@
  "Atos": {
   "checked": "2026-12-26"
  },
+ "Atrevia": {
+  "checked": "2026-12-27"
+ },
  "Augusta & Co": {
   "checked": "2026-12-27"
  },
@@ -185,6 +188,9 @@
  },
  "Brookfield": {
   "checked": "2026-12-26"
+ },
+ "Burson": {
+  "checked": "2026-12-27"
  },
  "CBRE": {
   "checked": "2026-12-26"
@@ -311,11 +317,17 @@
  "EY Abogados": {
   "checked": "2026-12-26"
  },
+ "Edelman": {
+  "checked": "2026-12-27"
+ },
  "Egon Zehnder": {
   "checked": "2026-12-26"
  },
  "Ericsson": {
   "checked": "2026-12-26"
+ },
+ "Estudio de Comunicación": {
+  "checked": "2026-12-27"
  },
  "Euro-Funding Advisory Group": {
   "checked": "2026-12-27"
@@ -359,6 +371,9 @@
  },
  "Garrigues": {
   "checked": "2026-12-26"
+ },
+ "Gartner": {
+  "checked": "2026-12-27"
  },
  "Generali España": {
   "checked": "2026-12-26"
@@ -409,6 +424,12 @@
  "IBM Consulting": {
   "checked": "2026-12-26"
  },
+ "IDC Research España": {
+  "checked": "2026-12-27"
+ },
+ "IQVIA": {
+  "checked": "2026-12-27"
+ },
  "Ibercaja": {
   "checked": "2026-12-26"
  },
@@ -420,6 +441,9 @@
  },
  "Idealista": {
   "checked": "2026-12-26"
+ },
+ "Idom": {
+  "checked": "2026-12-27"
  },
  "Improven": {
   "checked": "2026-12-27"
@@ -445,6 +469,9 @@
  "Invesco": {
   "checked": "2026-12-27"
  },
+ "Ipsos": {
+  "checked": "2026-12-27"
+ },
  "JME Ventures": {
   "checked": "2026-12-27"
  },
@@ -465,6 +492,9 @@
  "Kaizen Institute": {
   "checked": "2026-12-27"
  },
+ "Kantar": {
+  "checked": "2026-12-27"
+ },
  "Kearney": {
   "checked": "2026-12-26"
  },
@@ -480,6 +510,9 @@
  "Korn Ferry": {
   "checked": "2026-12-26"
  },
+ "Kreab": {
+  "checked": "2026-12-27"
+ },
  "Kroll": {
   "checked": "2026-12-27"
  },
@@ -491,6 +524,12 @@
  },
  "Kyndryl": {
   "checked": "2026-12-26"
+ },
+ "LHH (Lee Hecht Harrison)": {
+  "checked": "2026-12-27"
+ },
+ "LLYC (Llorente y Cuenca)": {
+  "checked": "2026-12-27"
  },
  "Lantern": {
   "checked": "2026-12-27"
@@ -607,6 +646,11 @@
  },
  "Nexxus Iberia": {
   "checked": "2026-12-27"
+ },
+ "NielsenIQ": {
+  "checked": "2026-12-27",
+  "kind": "smartrecruiters",
+  "slug": "nielseniq"
  },
  "Nokia": {
   "checked": "2026-12-26"
@@ -812,6 +856,9 @@
  "Tinsa": {
   "checked": "2026-12-27"
  },
+ "Torres y Carrera": {
+  "checked": "2026-12-27"
+ },
  "Trea Asset Management": {
   "checked": "2026-12-27"
  },
@@ -845,6 +892,11 @@
  },
  "Wallbox": {
   "checked": "2026-12-26"
+ },
+ "Weber Shandwick": {
+  "checked": "2026-12-27",
+  "kind": "greenhouse",
+  "slug": "webershandwick"
  },
  "WiZink": {
   "checked": "2026-12-27"
