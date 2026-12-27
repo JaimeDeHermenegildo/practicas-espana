@@ -289,6 +289,9 @@
  "Cajamar": {
   "checked": "2026-12-26"
  },
+ "Canon España": {
+  "checked": "2026-12-27"
+ },
  "Capgemini": {
   "checked": "2026-12-26"
  },
@@ -391,6 +394,9 @@
   "checked": "2026-12-26"
  },
  "Diana Capital": {
+  "checked": "2026-12-27"
+ },
+ "Digi Spain": {
   "checked": "2026-12-27"
  },
  "Docplanner (Doctoralia)": {
@@ -498,6 +504,9 @@
  "Generali España": {
   "checked": "2026-12-26"
  },
+ "Getronics": {
+  "checked": "2026-12-27"
+ },
  "Globant": {
   "checked": "2026-12-27"
  },
@@ -544,6 +553,9 @@
   "kind": "recruitee",
   "slug": "holded"
  },
+ "Hotelbeds": {
+  "checked": "2026-12-27"
+ },
  "Houlihan Lokey": {
   "checked": "2026-12-26"
  },
@@ -575,6 +587,9 @@
   "checked": "2026-12-26"
  },
  "Idom": {
+  "checked": "2026-12-27"
+ },
+ "Ikusi": {
   "checked": "2026-12-27"
  },
  "Improven": {
@@ -692,7 +707,16 @@
  "Leyton": {
   "checked": "2026-12-27"
  },
+ "Lleida.net": {
+  "checked": "2026-12-27"
+ },
+ "Logicalis Spain": {
+  "checked": "2026-12-27"
+ },
  "Lombard Odier": {
+  "checked": "2026-12-27"
+ },
+ "Lyntia": {
   "checked": "2026-12-27"
  },
  "Línea Directa": {
@@ -726,6 +750,9 @@
  },
  "McKinsey & Company": {
   "checked": "2026-12-26"
+ },
+ "Mercadona Tech": {
+  "checked": "2026-12-27"
  },
  "Merlin Properties": {
   "checked": "2026-12-26"
@@ -943,6 +970,9 @@
  "Renta 4 Banco": {
   "checked": "2026-12-27"
  },
+ "Ricoh España": {
+  "checked": "2026-12-27"
+ },
  "Roland Berger": {
   "checked": "2026-12-26",
   "kind": "smartrecruiters",
@@ -962,6 +992,9 @@
  },
  "SAP": {
   "checked": "2026-12-26"
+ },
+ "SEAT:CODE": {
+  "checked": "2026-12-27"
  },
  "SGS": {
   "checked": "2026-12-27",
@@ -1060,6 +1093,9 @@
  "Stratesys": {
   "checked": "2026-12-27"
  },
+ "Stratio": {
+  "checked": "2026-12-27"
+ },
  "Suma Capital": {
   "checked": "2026-12-27"
  },
@@ -1076,6 +1112,9 @@
   "checked": "2026-12-27"
  },
  "Tarlogic Security": {
+  "checked": "2026-12-27"
+ },
+ "Teldat": {
   "checked": "2026-12-27"
  },
  "Telefónica Tech": {
@@ -1123,6 +1162,9 @@
  "Unigest": {
   "checked": "2026-12-27"
  },
+ "Unisys España": {
+  "checked": "2026-12-27"
+ },
  "Uría Menéndez": {
   "checked": "2026-12-26"
  },
@@ -1168,5 +1210,8 @@
  },
  "Zurich España": {
   "checked": "2026-12-26"
+ },
+ "eDreams ODIGEO": {
+  "checked": "2026-12-27"
  }
 }
