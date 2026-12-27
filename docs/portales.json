@@ -224,6 +224,9 @@
  "Barclays": {
   "checked": "2026-12-26"
  },
+ "Bechtle": {
+  "checked": "2026-12-27"
+ },
  "Berkeley Research Group": {
   "checked": "2026-12-26"
  },
@@ -349,6 +352,9 @@
  "Compass Lexecon": {
   "checked": "2026-12-26"
  },
+ "Computacenter": {
+  "checked": "2026-12-27"
+ },
  "Control Risks": {
   "checked": "2026-12-27"
  },
@@ -384,6 +390,14 @@
  "DXC Technology": {
   "checked": "2026-12-26"
  },
+ "Datadog": {
+  "checked": "2026-12-27",
+  "kind": "greenhouse",
+  "slug": "datadog"
+ },
+ "Deimos Space": {
+  "checked": "2026-12-27"
+ },
  "Deloitte": {
   "checked": "2026-12-26"
  },
@@ -414,6 +428,9 @@
  "EY Abogados": {
   "checked": "2026-12-26"
  },
+ "Econocom": {
+  "checked": "2026-12-27"
+ },
  "Ecovis (Grosclaude & Partners)": {
   "checked": "2026-12-27"
  },
@@ -432,10 +449,16 @@
  "Ericsson": {
   "checked": "2026-12-26"
  },
+ "Esprinet Ibérica": {
+  "checked": "2026-12-27"
+ },
  "Estudio de Comunicación": {
   "checked": "2026-12-27"
  },
  "Eudita": {
+  "checked": "2026-12-27"
+ },
+ "Eurecat": {
   "checked": "2026-12-27"
  },
  "Euro-Funding Advisory Group": {
@@ -548,6 +571,9 @@
  "Hiberus": {
   "checked": "2026-12-27"
  },
+ "Hispasat": {
+  "checked": "2026-12-27"
+ },
  "Holded": {
   "checked": "2026-12-26",
   "kind": "recruitee",
@@ -606,6 +632,9 @@
  },
  "Inetum": {
   "checked": "2026-12-26"
+ },
+ "Ingram Micro": {
+  "checked": "2026-12-27"
  },
  "Inmobiliaria Colonial": {
   "checked": "2026-12-26"
@@ -867,6 +896,9 @@
  "OCA Global": {
   "checked": "2026-12-27"
  },
+ "Ocado Technology": {
+  "checked": "2026-12-27"
+ },
  "Odgers Berndtson": {
   "checked": "2026-12-27"
  },
@@ -910,6 +942,9 @@
   "checked": "2026-12-26",
   "kind": "greenhouse",
   "slug": "permira"
+ },
+ "Personio": {
+  "checked": "2026-12-27"
  },
  "Pictet": {
   "checked": "2026-12-27"
@@ -1072,6 +1107,12 @@
  "Société Générale": {
   "checked": "2026-12-26"
  },
+ "Softtek": {
+  "checked": "2026-12-27"
+ },
+ "SoftwareOne": {
+  "checked": "2026-12-27"
+ },
  "Solchaga Recio & Asociados": {
   "checked": "2026-12-27"
  },
@@ -1114,6 +1155,9 @@
  "Tarlogic Security": {
   "checked": "2026-12-27"
  },
+ "Tecnalia": {
+  "checked": "2026-12-27"
+ },
  "Teldat": {
   "checked": "2026-12-27"
  },
@@ -1121,6 +1165,9 @@
   "checked": "2026-12-26",
   "kind": "smartrecruiters",
   "slug": "telefonicatech"
+ },
+ "Thales Alenia Space España": {
+  "checked": "2026-12-27"
  },
  "Tikehau Capital": {
   "checked": "2026-12-27",
@@ -1206,6 +1253,9 @@
   "checked": "2026-12-27"
  },
  "Zabala Innovation": {
+  "checked": "2026-12-27"
+ },
+ "Zendesk": {
   "checked": "2026-12-27"
  },
  "Zurich España": {

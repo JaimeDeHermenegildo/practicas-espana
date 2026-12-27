@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "updatedAt": "2026-12-27T17:30+00:00",
+ "updatedAt": "2026-12-27T18:39+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -260,26 +260,6 @@
    "check": "adzuna",
    "id": 3081684,
    "tier": "Bulge Bracket",
-   "sector": "Tecnología"
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": null,
-   "first_seen": "2026-12-27",
-   "detailed": true,
-   "posted": "2026-12-26",
-   "city": "Madrid",
-   "uid": "Glovo|adzuna|6021948172",
-   "company": "Glovo",
-   "title": "Category Management Intern in Madrid",
-   "url": "https://www.adzuna.es/details/6021948172?utm_medium=api&utm_source=a684852f",
-   "area": "Tecnología y datos",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "adzuna",
-   "id": 8688083,
-   "tier": "Elite Boutique",
    "sector": "Tecnología"
   },
   {
@@ -2259,6 +2239,24 @@
    "sector": "Finanzas"
   },
   {
+   "uid": "Datadog|greenhouse|8114161",
+   "company": "Datadog",
+   "title": "Software Engineering Intern",
+   "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+   "posted": "2026-09-08",
+   "first_seen": "2026-12-27",
+   "city": "Madrid",
+   "area": "Tecnología y datos",
+   "type": "Prácticas / beca",
+   "start": null,
+   "pay": "No publicada",
+   "deadlineNote": "Sin fecha publicada",
+   "check": "portal",
+   "id": 7731192,
+   "tier": "Boutique",
+   "sector": "Tecnología"
+  },
+  {
    "company": "BNP Paribas",
    "title": "Becario/a Assistant (pool de assistants) – BNP Paribas Real Estate",
    "area": "Real estate",
@@ -3003,6 +3001,7 @@
    "Afianza Asesores",
    "Crowe Spain",
    "RSM Spain",
+   "Glovo",
    "Cabify",
    "Wallapop",
    "Idealista",
@@ -3271,7 +3270,6 @@
    "Tecnalia",
    "Eurecat",
    "Ocado Technology",
-   "Datadog",
    "Personio",
    "Zendesk",
    "Softtek",
@@ -3909,7 +3907,7 @@
   "JLL": "ERROR (HTTP 429); conservadas 0",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
-  "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
+  "Dell Technologies": "ERROR (HTTP 422); conservadas 0",
   "HP": "ERROR (HTTP 429); conservadas 9",
   "J.P. Morgan": "ERROR (la respuesta no es JSON (¿web caída o bloqueada?)); conservadas 0",
   "Goldman Sachs": "2 prácticas",
@@ -3945,8 +3943,9 @@
   "Typeform (greenhouse)": "0 prácticas",
   "Wallapop (greenhouse)": "0 prácticas",
   "Weber Shandwick (greenhouse)": "0 prácticas",
-  "Portales descubiertos": "27 empresas con portal propio detectado",
+  "Datadog (greenhouse)": "1 prácticas",
+  "Portales descubiertos": "28 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
-  "Adzuna": "no tocaba en esta hora; conservadas 12"
+  "Adzuna": "19 prácticas de empresas del Excel (de 750 anuncios revisados)"
  }
 }
