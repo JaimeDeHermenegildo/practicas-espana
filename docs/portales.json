@@ -73,6 +73,9 @@
  "Altamar CAM Partners": {
   "checked": "2026-12-27"
  },
+ "Altia": {
+  "checked": "2026-12-27"
+ },
  "Alvarez & Marsal": {
   "checked": "2026-12-26"
  },
@@ -133,6 +136,11 @@
  "Atrevia": {
   "checked": "2026-12-27"
  },
+ "Aubay": {
+  "checked": "2026-12-27",
+  "kind": "recruitee",
+  "slug": "aubay"
+ },
  "Audalia Nexia": {
   "checked": "2026-12-27"
  },
@@ -181,6 +189,9 @@
   "checked": "2026-12-27"
  },
  "BNP Paribas Real Estate": {
+  "checked": "2026-12-27"
+ },
+ "Babel": {
   "checked": "2026-12-27"
  },
  "Bain & Company": {
@@ -386,6 +397,9 @@
  "Egon Zehnder": {
   "checked": "2026-12-26"
  },
+ "Entelgy": {
+  "checked": "2026-12-27"
+ },
  "Eptisa": {
   "checked": "2026-12-27"
  },
@@ -449,6 +463,9 @@
  "GBS Finance": {
   "checked": "2026-12-27"
  },
+ "GMV": {
+  "checked": "2026-12-27"
+ },
  "Gabinete Técnico de Auditoría": {
   "checked": "2026-12-27"
  },
@@ -478,6 +495,9 @@
  "Grupo Catalana Occidente": {
   "checked": "2026-12-26"
  },
+ "Grupo Oesía": {
+  "checked": "2026-12-27"
+ },
  "Gómez-Acebo & Pombo": {
   "checked": "2026-12-27"
  },
@@ -492,6 +512,9 @@
  },
  "Heidrick & Struggles": {
   "checked": "2026-12-26"
+ },
+ "Hiberus": {
+  "checked": "2026-12-27"
  },
  "Holded": {
   "checked": "2026-12-26",
@@ -556,6 +579,9 @@
   "checked": "2026-12-27"
  },
  "Invesco": {
+  "checked": "2026-12-27"
+ },
+ "Inycom": {
   "checked": "2026-12-27"
  },
  "Ipsos": {
@@ -691,6 +717,9 @@
  "Mizuho": {
   "checked": "2026-12-26"
  },
+ "Mnemo": {
+  "checked": "2026-12-27"
+ },
  "Montalbán Atlas Capital": {
   "checked": "2026-12-27"
  },
@@ -801,6 +830,12 @@
  "Paack": {
   "checked": "2026-12-26"
  },
+ "Panda Security (WatchGuard)": {
+  "checked": "2026-12-27"
+ },
+ "Paradigma Digital": {
+  "checked": "2026-12-27"
+ },
  "PeopleMatters": {
   "checked": "2026-12-27"
  },
@@ -813,6 +848,9 @@
   "slug": "permira"
  },
  "Pictet": {
+  "checked": "2026-12-27"
+ },
+ "Plain Concepts": {
   "checked": "2026-12-27"
  },
  "Plenium Partners": {
@@ -882,6 +920,9 @@
  "Russell Reynolds Associates": {
   "checked": "2026-12-26"
  },
+ "S2 Grupo": {
+  "checked": "2026-12-27"
+ },
  "SAP": {
   "checked": "2026-12-26"
  },
@@ -924,6 +965,9 @@
   "checked": "2026-12-26"
  },
  "Seeliger y Conde": {
+  "checked": "2026-12-27"
+ },
+ "Seidor": {
   "checked": "2026-12-27"
  },
  "Sener": {
@@ -970,6 +1014,9 @@
  "Strategy& (PwC)": {
   "checked": "2026-12-26"
  },
+ "Stratesys": {
+  "checked": "2026-12-27"
+ },
  "Suma Capital": {
   "checked": "2026-12-27"
  },
@@ -980,6 +1027,9 @@
   "checked": "2026-12-27"
  },
  "Talengo": {
+  "checked": "2026-12-27"
+ },
+ "Tarlogic Security": {
   "checked": "2026-12-27"
  },
  "Telefónica Tech": {
@@ -1029,6 +1079,9 @@
  },
  "Uría Menéndez": {
   "checked": "2026-12-26"
+ },
+ "Viewnext": {
+  "checked": "2026-12-27"
  },
  "Vir Audit": {
   "checked": "2026-12-27"
