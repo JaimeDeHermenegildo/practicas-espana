@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "updatedAt": "2026-12-27T18:39+00:00",
+ "updatedAt": "2026-12-27T19:36+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -2239,17 +2239,17 @@
    "sector": "Finanzas"
   },
   {
+   "pay": "No publicada",
+   "start": null,
+   "first_seen": "2026-12-27",
+   "posted": "2026-09-08",
+   "city": "Madrid",
    "uid": "Datadog|greenhouse|8114161",
    "company": "Datadog",
    "title": "Software Engineering Intern",
    "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
-   "posted": "2026-09-08",
-   "first_seen": "2026-12-27",
-   "city": "Madrid",
    "area": "Tecnología y datos",
    "type": "Prácticas / beca",
-   "start": null,
-   "pay": "No publicada",
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 7731192,
@@ -3924,6 +3924,7 @@
   "Clearwater International (greenhouse)": "0 prácticas",
   "Colliers (smartrecruiters)": "0 prácticas",
   "Crédit Agricole CIB (greenhouse)": "0 prácticas",
+  "Datadog (greenhouse)": "1 prácticas",
   "Forvis Mazars (greenhouse)": "0 prácticas",
   "Forward (greenhouse)": "0 prácticas",
   "GAC Group (recruitee)": "0 prácticas",
@@ -3943,9 +3944,9 @@
   "Typeform (greenhouse)": "0 prácticas",
   "Wallapop (greenhouse)": "0 prácticas",
   "Weber Shandwick (greenhouse)": "0 prácticas",
-  "Datadog (greenhouse)": "1 prácticas",
-  "Portales descubiertos": "28 empresas con portal propio detectado",
+  "Alten Spain (smartrecruiters)": "0 prácticas",
+  "Portales descubiertos": "29 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
-  "Adzuna": "19 prácticas de empresas del Excel (de 750 anuncios revisados)"
+  "Adzuna": "no tocaba en esta hora; conservadas 11"
  }
 }

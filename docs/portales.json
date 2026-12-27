@@ -53,6 +53,9 @@
  "Afianza Asesores": {
   "checked": "2026-12-26"
  },
+ "Akkodis": {
+  "checked": "2026-12-27"
+ },
  "Alantra": {
   "checked": "2026-12-26"
  },
@@ -72,6 +75,11 @@
  },
  "Altamar CAM Partners": {
   "checked": "2026-12-27"
+ },
+ "Alten Spain": {
+  "checked": "2026-12-27",
+  "kind": "smartrecruiters",
+  "slug": "alten"
  },
  "Altia": {
   "checked": "2026-12-27"
@@ -118,6 +126,9 @@
  "Ardian": {
   "checked": "2026-12-26"
  },
+ "Arsys": {
+  "checked": "2026-12-27"
+ },
  "Arthur D. Little": {
   "checked": "2026-12-26"
  },
@@ -154,6 +165,9 @@
   "checked": "2026-12-26"
  },
  "Aurica Capital": {
+  "checked": "2026-12-27"
+ },
+ "Auxadi": {
   "checked": "2026-12-27"
  },
  "Avanade": {
@@ -275,6 +289,9 @@
  "CGM Auditores": {
   "checked": "2026-12-27"
  },
+ "CSC Corporate Services (Spain)": {
+  "checked": "2026-12-27"
+ },
  "CVC Capital Partners": {
   "checked": "2026-12-26"
  },
@@ -326,6 +343,9 @@
  },
  "Cisco": {
   "checked": "2026-12-26"
+ },
+ "Citco Corporate Management": {
+  "checked": "2026-12-27"
  },
  "Civitatis": {
   "checked": "2026-12-26"
@@ -547,10 +567,22 @@
  "Grant Thornton Advisory": {
   "checked": "2026-12-27"
  },
+ "Grupo Atisa BPO": {
+  "checked": "2026-12-27"
+ },
  "Grupo Catalana Occidente": {
   "checked": "2026-12-26"
  },
+ "Grupo Gefiscal": {
+  "checked": "2026-12-27"
+ },
+ "Grupo Gestoría Pastor": {
+  "checked": "2026-12-27"
+ },
  "Grupo Oesía": {
+  "checked": "2026-12-27"
+ },
+ "Grupo Trevenque": {
   "checked": "2026-12-27"
  },
  "Gómez-Acebo & Pombo": {
@@ -632,6 +664,9 @@
  },
  "Inetum": {
   "checked": "2026-12-26"
+ },
+ "Inforges": {
+  "checked": "2026-12-27"
  },
  "Ingram Micro": {
   "checked": "2026-12-27"
@@ -932,6 +967,9 @@
  "Paradigma Digital": {
   "checked": "2026-12-27"
  },
+ "PcComponentes": {
+  "checked": "2026-12-27"
+ },
  "PeopleMatters": {
   "checked": "2026-12-27"
  },
@@ -964,10 +1002,16 @@
  "PrimeGlobal": {
   "checked": "2026-12-27"
  },
+ "Privalia": {
+  "checked": "2026-12-27"
+ },
  "ProA Capital": {
   "checked": "2026-12-27"
  },
  "Proaltus Capital Partners": {
+  "checked": "2026-12-27"
+ },
+ "Prodware": {
   "checked": "2026-12-27"
  },
  "Protiviti": {
@@ -1146,6 +1190,9 @@
  "TCS (Tata Consultancy Services)": {
   "checked": "2026-12-26"
  },
+ "TMF Group": {
+  "checked": "2026-12-27"
+ },
  "Talde": {
   "checked": "2026-12-27"
  },
@@ -1222,6 +1269,9 @@
   "checked": "2026-12-27"
  },
  "Vir Audit": {
+  "checked": "2026-12-27"
+ },
+ "Vistra": {
   "checked": "2026-12-27"
  },
  "Vodafone España": {
