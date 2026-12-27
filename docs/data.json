@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "updatedAt": "2026-12-27T10:34+00:00",
+ "updatedAt": "2026-12-27T11:38+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -3903,14 +3903,14 @@
   "BBVA": "ERROR (HTTP 429); conservadas 0",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
   "Citi": "ERROR (HTTP 429); conservadas 2",
-  "Marsh McLennan": "12 prácticas",
+  "Marsh McLennan": "ERROR (HTTP 429); conservadas 12",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
-  "JLL": "0 prácticas (portal sin verificar: funciona)",
+  "JLL": "ERROR (HTTP 429); conservadas 0",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
-  "Dell Technologies": "ERROR (HTTP 422); conservadas 0",
-  "HP": "7 prácticas (portal sin verificar: funciona)",
+  "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
+  "HP": "ERROR (HTTP 429); conservadas 9",
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
   "Lazard": "0 prácticas",
@@ -3930,6 +3930,7 @@
   "Holded (recruitee)": "0 prácticas",
   "Jobandtalent (lever)": "0 prácticas",
   "Línea Directa (smartrecruiters)": "0 prácticas",
+  "NielsenIQ (smartrecruiters)": "0 prácticas",
   "Permira (greenhouse)": "0 prácticas",
   "Protiviti (recruitee)": "0 prácticas",
   "Roland Berger (smartrecruiters)": "0 prácticas",
@@ -3938,9 +3939,9 @@
   "Tikehau Capital (smartrecruiters)": "0 prácticas",
   "Typeform (greenhouse)": "0 prácticas",
   "Wallapop (greenhouse)": "0 prácticas",
-  "NielsenIQ (smartrecruiters)": "0 prácticas",
   "Weber Shandwick (greenhouse)": "0 prácticas",
-  "Portales descubiertos": "22 empresas con portal propio detectado",
+  "SGS (smartrecruiters)": "0 prácticas",
+  "Portales descubiertos": "23 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
   "Adzuna": "no tocaba en esta hora; conservadas 12"
  }

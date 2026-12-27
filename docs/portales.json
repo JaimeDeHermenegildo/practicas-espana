@@ -2,6 +2,12 @@
  "A&G Banca Privada": {
   "checked": "2026-12-27"
  },
+ "AECOM": {
+  "checked": "2026-12-27"
+ },
+ "AENOR": {
+  "checked": "2026-12-27"
+ },
  "AXA Seguros": {
   "checked": "2026-12-26"
  },
@@ -88,6 +94,12 @@
  "Apple": {
   "checked": "2026-12-26"
  },
+ "Applus+": {
+  "checked": "2026-12-27"
+ },
+ "Arcadis": {
+  "checked": "2026-12-27"
+ },
  "Arcano Partners": {
   "checked": "2026-12-26"
  },
@@ -96,6 +108,9 @@
  },
  "Arthur D. Little": {
   "checked": "2026-12-26"
+ },
+ "Arup": {
+  "checked": "2026-12-27"
  },
  "Asabys Partners": {
   "checked": "2026-12-27"
@@ -119,6 +134,9 @@
   "checked": "2026-12-27"
  },
  "Axon Partners Group": {
+  "checked": "2026-12-27"
+ },
+ "Ayesa": {
   "checked": "2026-12-27"
  },
  "Ayming": {
@@ -188,6 +206,9 @@
  },
  "Brookfield": {
   "checked": "2026-12-26"
+ },
+ "Bureau Veritas": {
+  "checked": "2026-12-27"
  },
  "Burson": {
   "checked": "2026-12-27"
@@ -287,6 +308,9 @@
  "DC Advisory": {
   "checked": "2026-12-27"
  },
+ "DNV": {
+  "checked": "2026-12-27"
+ },
  "DWS": {
   "checked": "2026-12-27"
  },
@@ -323,10 +347,16 @@
  "Egon Zehnder": {
   "checked": "2026-12-26"
  },
+ "Eptisa": {
+  "checked": "2026-12-27"
+ },
  "Ericsson": {
   "checked": "2026-12-26"
  },
  "Estudio de Comunicación": {
+  "checked": "2026-12-27"
+ },
+ "Eudita": {
   "checked": "2026-12-27"
  },
  "Euro-Funding Advisory Group": {
@@ -398,6 +428,9 @@
  "Gómez-Acebo & Pombo": {
   "checked": "2026-12-27"
  },
+ "HLB España": {
+  "checked": "2026-12-27"
+ },
  "HPE": {
   "checked": "2026-12-26"
  },
@@ -453,6 +486,9 @@
  },
  "Indra / Minsait": {
   "checked": "2026-12-26"
+ },
+ "Ineco": {
+  "checked": "2026-12-27"
  },
  "Inetum": {
   "checked": "2026-12-26"
@@ -661,6 +697,9 @@
  "Norgestión": {
   "checked": "2026-12-27"
  },
+ "OCA Global": {
+  "checked": "2026-12-27"
+ },
  "Odgers Berndtson": {
   "checked": "2026-12-27"
  },
@@ -760,6 +799,11 @@
  "SAP": {
   "checked": "2026-12-26"
  },
+ "SGS": {
+  "checked": "2026-12-27",
+  "kind": "smartrecruiters",
+  "slug": "sgs"
+ },
  "SMBC": {
   "checked": "2026-12-26"
  },
@@ -794,6 +838,9 @@
   "checked": "2026-12-26"
  },
  "Seeliger y Conde": {
+  "checked": "2026-12-27"
+ },
+ "Sener": {
   "checked": "2026-12-27"
  },
  "ServiceNow": {
@@ -866,6 +913,12 @@
   "checked": "2026-12-26",
   "kind": "greenhouse",
   "slug": "typeform"
+ },
+ "Typsa": {
+  "checked": "2026-12-27"
+ },
+ "TÜV SÜD": {
+  "checked": "2026-12-27"
  },
  "UBS": {
   "checked": "2026-12-26"
