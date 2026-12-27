@@ -29,6 +29,9 @@
  "Adevinta Spain": {
   "checked": "2026-12-26"
  },
+ "Aedas Homes": {
+  "checked": "2026-12-27"
+ },
  "Afi (Analistas Financieros Internacionales)": {
   "checked": "2026-12-26"
  },
@@ -109,6 +112,9 @@
  "Axon Partners Group": {
   "checked": "2026-12-27"
  },
+ "Azora": {
+  "checked": "2026-12-27"
+ },
  "Azvalor": {
   "checked": "2026-12-27"
  },
@@ -117,6 +123,12 @@
  },
  "BDO": {
   "checked": "2026-12-26"
+ },
+ "BME (Bolsas y Mercados Españoles)": {
+  "checked": "2026-12-27"
+ },
+ "BNP Paribas Real Estate": {
+  "checked": "2026-12-27"
  },
  "Bain & Company": {
   "checked": "2026-12-26"
@@ -192,6 +204,9 @@
  "Capital Alianza": {
   "checked": "2026-12-27"
  },
+ "Catella": {
+  "checked": "2026-12-27"
+ },
  "Cecabank": {
   "checked": "2026-12-27"
  },
@@ -217,6 +232,11 @@
  },
  "Cobas Asset Management": {
   "checked": "2026-12-27"
+ },
+ "Colliers": {
+  "checked": "2026-12-27",
+  "kind": "smartrecruiters",
+  "slug": "colliers"
  },
  "Commerzbank": {
   "checked": "2026-12-26"
@@ -414,6 +434,9 @@
  "King (Activision Blizzard)": {
   "checked": "2026-12-26"
  },
+ "Knight Frank": {
+  "checked": "2026-12-27"
+ },
  "Korn Ferry": {
   "checked": "2026-12-26"
  },
@@ -431,6 +454,11 @@
  },
  "Lombard Odier": {
   "checked": "2026-12-27"
+ },
+ "Línea Directa": {
+  "checked": "2026-12-27",
+  "kind": "smartrecruiters",
+  "slug": "lineadirecta"
  },
  "MCH Private Equity": {
   "checked": "2026-12-27"
@@ -464,6 +492,9 @@
  },
  "Meta": {
   "checked": "2026-12-26"
+ },
+ "Metrovacesa": {
+  "checked": "2026-12-27"
  },
  "Microsoft": {
   "checked": "2026-12-26"
@@ -514,6 +545,9 @@
   "checked": "2026-12-27"
  },
  "Nazca Capital": {
+  "checked": "2026-12-27"
+ },
+ "Neinor Homes": {
   "checked": "2026-12-27"
  },
  "Nexxus Iberia": {
@@ -622,8 +656,14 @@
  "Santander Asset Management": {
   "checked": "2026-12-26"
  },
+ "Santander Consumer Finance": {
+  "checked": "2026-12-27"
+ },
  "Savills": {
   "checked": "2026-12-26"
+ },
+ "Savills Investment Management": {
+  "checked": "2026-12-27"
  },
  "Schroders": {
   "checked": "2026-12-27"
@@ -685,6 +725,9 @@
   "kind": "smartrecruiters",
   "slug": "tikehaucapital"
  },
+ "Tinsa": {
+  "checked": "2026-12-27"
+ },
  "Trea Asset Management": {
   "checked": "2026-12-27"
  },
@@ -715,6 +758,9 @@
  },
  "Wallbox": {
   "checked": "2026-12-26"
+ },
+ "WiZink": {
+  "checked": "2026-12-27"
  },
  "Ysios Capital": {
   "checked": "2026-12-27"
