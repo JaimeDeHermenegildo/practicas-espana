@@ -26,6 +26,9 @@
  "Alantra": {
   "checked": "2026-12-26"
  },
+ "Albia Capital Partners": {
+  "checked": "2026-12-27"
+ },
  "AlixPartners": {
   "checked": "2026-12-26",
   "kind": "greenhouse",
@@ -43,8 +46,14 @@
  "Amazon Web Services": {
   "checked": "2026-12-26"
  },
+ "Ambers & Co": {
+  "checked": "2026-12-27"
+ },
  "Amundi": {
   "checked": "2026-12-26"
+ },
+ "Andersen": {
+  "checked": "2026-12-27"
  },
  "Apple": {
   "checked": "2026-12-26"
@@ -57,6 +66,9 @@
  },
  "Arthur D. Little": {
   "checked": "2026-12-26"
+ },
+ "Astris Finance Iberia": {
+  "checked": "2026-12-27"
  },
  "Atos": {
   "checked": "2026-12-26"
@@ -141,6 +153,11 @@
  "Clarity AI": {
   "checked": "2026-12-26"
  },
+ "Clearwater International": {
+  "checked": "2026-12-27",
+  "kind": "greenhouse",
+  "slug": "clearwater"
+ },
  "Commerzbank": {
   "checked": "2026-12-26"
  },
@@ -160,6 +177,9 @@
  },
  "Cushman & Wakefield": {
   "checked": "2026-12-26"
+ },
+ "DC Advisory": {
+  "checked": "2026-12-27"
  },
  "DXC Technology": {
   "checked": "2026-12-26"
@@ -214,6 +234,9 @@
  "Fujitsu": {
   "checked": "2026-12-26"
  },
+ "GBS Finance": {
+  "checked": "2026-12-27"
+ },
  "Garrigues": {
   "checked": "2026-12-26"
  },
@@ -233,6 +256,9 @@
  },
  "Grupo Catalana Occidente": {
   "checked": "2026-12-26"
+ },
+ "Gómez-Acebo & Pombo": {
+  "checked": "2026-12-27"
  },
  "HPE": {
   "checked": "2026-12-26"
@@ -331,6 +357,9 @@
  "Mizuho": {
   "checked": "2026-12-26"
  },
+ "Montalbán Atlas Capital": {
+  "checked": "2026-12-27"
+ },
  "Morgan Stanley": {
   "checked": "2026-12-26"
  },
@@ -349,11 +378,20 @@
  "Natixis CIB": {
   "checked": "2026-12-26"
  },
+ "Natixis Partners Iberia": {
+  "checked": "2026-12-27"
+ },
  "Nokia": {
   "checked": "2026-12-26"
  },
  "Nomura": {
   "checked": "2026-12-26"
+ },
+ "Norgestión": {
+  "checked": "2026-12-27"
+ },
+ "One to One Corporate Finance": {
+  "checked": "2026-12-27"
  },
  "Oracle": {
   "checked": "2026-12-26"

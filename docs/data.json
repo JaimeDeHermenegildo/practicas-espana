@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26",
- "updatedAt": "2026-12-26T23:29+00:00",
+ "updated": "2026-12-27",
+ "updatedAt": "2026-12-27T00:54+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -203,19 +203,19 @@
    "sector": "Tecnología"
   },
   {
+   "pay": "No publicada",
+   "payText": null,
+   "start": null,
+   "first_seen": "2026-12-26",
+   "detailed": true,
+   "posted": "2026-12-26",
+   "city": "Madrid",
    "uid": "Ericsson|adzuna|6021948111",
    "company": "Ericsson",
    "title": "Change Maker Internship",
    "url": "https://www.adzuna.es/details/6021948111?utm_medium=api&utm_source=a684852f",
-   "posted": "2026-12-26",
-   "first_seen": "2026-12-26",
-   "pay": "No publicada",
-   "payText": null,
-   "detailed": true,
-   "city": "Madrid",
    "area": "Tecnología y datos",
    "type": "Prácticas / beca",
-   "start": null,
    "deadlineNote": "Sin fecha publicada",
    "check": "adzuna",
    "id": 9395345,
@@ -241,26 +241,6 @@
    "id": 8255894,
    "tier": "Bulge Bracket",
    "sector": "Consultoría"
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": null,
-   "first_seen": "2026-12-26",
-   "detailed": true,
-   "posted": "2026-12-25",
-   "city": "Madrid",
-   "uid": "Glovo|adzuna|6021127354",
-   "company": "Glovo",
-   "title": "Category Management Intern",
-   "url": "https://www.adzuna.es/details/6021127354?utm_medium=api&utm_source=a684852f",
-   "area": "Tecnología y datos",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "adzuna",
-   "id": 6340625,
-   "tier": "Elite Boutique",
-   "sector": "Tecnología"
   },
   {
    "uid": "Marsh McLennan|R_376041",
@@ -2973,6 +2953,7 @@
    "Afianza Asesores",
    "Crowe Spain",
    "RSM Spain",
+   "Glovo",
    "Cabify",
    "Wallapop",
    "Idealista",
@@ -3871,7 +3852,7 @@
   "Banco Santander": "ERROR (HTTP 429); conservadas 0",
   "BBVA": "ERROR (HTTP 429); conservadas 0",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
-  "Citi": "2 prácticas",
+  "Citi": "ERROR (HTTP 429); conservadas 2",
   "Marsh McLennan": "ERROR (HTTP 429); conservadas 12",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
@@ -3892,6 +3873,7 @@
   "Crédit Agricole CIB (greenhouse)": "0 prácticas",
   "Forvis Mazars (greenhouse)": "0 prácticas",
   "Grant Thornton (recruitee)": "0 prácticas",
+  "Holded (recruitee)": "0 prácticas",
   "Jobandtalent (lever)": "0 prácticas",
   "Permira (greenhouse)": "0 prácticas",
   "Roland Berger (smartrecruiters)": "0 prácticas",
@@ -3899,9 +3881,9 @@
   "Telefónica Tech (smartrecruiters)": "0 prácticas",
   "Typeform (greenhouse)": "0 prácticas",
   "Wallapop (greenhouse)": "0 prácticas",
-  "Holded (recruitee)": "0 prácticas",
-  "Portales descubiertos": "13 empresas con portal propio detectado",
+  "Clearwater International (greenhouse)": "0 prácticas",
+  "Portales descubiertos": "14 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
-  "Adzuna": "no tocaba en esta hora; conservadas 11"
+  "Adzuna": "18 prácticas de empresas del Excel (de 750 anuncios revisados)"
  }
 }
