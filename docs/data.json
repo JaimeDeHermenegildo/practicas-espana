@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "updatedAt": "2026-12-28T17:45+00:00",
+ "updatedAt": "2026-12-28T18:47+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -201,46 +201,6 @@
    "id": 2476254,
    "tier": "Bulge Bracket",
    "sector": "Consultoría"
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": "2027-01",
-   "first_seen": "2026-12-27",
-   "detailed": true,
-   "posted": "2026-12-26",
-   "city": "Madrid",
-   "uid": "KPMG|adzuna|6021948118",
-   "company": "KPMG",
-   "title": "Rocket Program Madrid - Prácticas Corporate Finance M&A Sector Financiero - Enero 2027 (Madrid, ES, 28046)",
-   "url": "https://www.adzuna.es/details/6021948118?utm_medium=api&utm_source=a684852f",
-   "area": "Investment Banking",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "adzuna",
-   "id": 236719,
-   "tier": "Bulge Bracket",
-   "sector": "Consultoría"
-  },
-  {
-   "pay": "No publicada",
-   "payText": null,
-   "start": null,
-   "first_seen": "2026-12-26",
-   "detailed": true,
-   "posted": "2026-12-26",
-   "city": "Madrid",
-   "uid": "Ericsson|adzuna|6021948111",
-   "company": "Ericsson",
-   "title": "Change Maker Internship",
-   "url": "https://www.adzuna.es/details/6021948111?utm_medium=api&utm_source=a684852f",
-   "area": "Tecnología y datos",
-   "type": "Prácticas / beca",
-   "deadlineNote": "Sin fecha publicada",
-   "check": "adzuna",
-   "id": 9395345,
-   "tier": "Bulge Bracket",
-   "sector": "Tecnología"
   },
   {
    "pay": "No publicada",
@@ -2966,6 +2926,7 @@
    "Dell Technologies",
    "Huawei",
    "Samsung",
+   "Ericsson",
    "Nokia",
    "Vodafone España",
    "MasOrange",
@@ -3916,16 +3877,16 @@
  },
  "report": {
   "Banco Santander": "ERROR (HTTP 429); conservadas 0",
-  "BBVA": "4 prácticas",
+  "BBVA": "ERROR (HTTP 429); conservadas 4",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
-  "Citi": "2 prácticas",
-  "Marsh McLennan": "11 prácticas",
-  "BlackRock": "0 prácticas (portal sin verificar: funciona)",
+  "Citi": "ERROR (HTTP 429); conservadas 2",
+  "Marsh McLennan": "ERROR (HTTP 429); conservadas 11",
+  "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
-  "JLL": "0 prácticas (portal sin verificar: funciona)",
+  "JLL": "ERROR (HTTP 429); conservadas 0",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
-  "Dell Technologies": "ERROR (HTTP 422); conservadas 0",
+  "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
   "HP": "ERROR (HTTP 429); conservadas 7",
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
@@ -3967,6 +3928,6 @@
   "Weber Shandwick (greenhouse)": "0 prácticas",
   "Portales descubiertos": "31 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
-  "Adzuna": "no tocaba en esta hora; conservadas 5"
+  "Adzuna": "3 prácticas de empresas del Excel (de 750 anuncios revisados)"
  }
 }
