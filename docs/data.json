@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "updatedAt": "2026-12-28T06:00+00:00",
+ "updatedAt": "2026-12-28T07:20+00:00",
  "items": [
   {
    "uid": "SAP|adzuna|6023080430",
@@ -3862,11 +3862,11 @@
   "Marsh McLennan": "ERROR (HTTP 429); conservadas 12",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
-  "JLL": "ERROR (HTTP 429); conservadas 0",
+  "JLL": "0 prácticas (portal sin verificar: funciona)",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
-  "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
-  "HP": "7 prácticas (portal sin verificar: funciona)",
+  "Dell Technologies": "ERROR (HTTP 422); conservadas 0",
+  "HP": "ERROR (HTTP 429); conservadas 7",
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
   "Lazard": "0 prácticas",
@@ -3906,6 +3906,6 @@
   "Weber Shandwick (greenhouse)": "0 prácticas",
   "Portales descubiertos": "30 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
-  "Adzuna": "5 prácticas de empresas del Excel (de 750 anuncios revisados)"
+  "Adzuna": "no tocaba en esta hora; conservadas 5"
  }
 }
