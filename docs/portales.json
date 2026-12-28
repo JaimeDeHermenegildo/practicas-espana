@@ -17,6 +17,12 @@
  "AENOR": {
   "checked": "2026-12-27"
  },
+ "AGB Auditores y Economistas": {
+  "checked": "2026-12-28"
+ },
+ "AGEM Consultores y Auditores": {
+  "checked": "2026-12-28"
+ },
  "AOB Global Auditoría de Cuentas": {
   "checked": "2026-12-28"
  },
@@ -206,7 +212,13 @@
  "Audiconsulting": {
   "checked": "2026-12-28"
  },
+ "Audilegalia": {
+  "checked": "2026-12-28"
+ },
  "Auditores Consultores y Expertos Independientes": {
+  "checked": "2026-12-28"
+ },
+ "Auditores y Consultores del Sur": {
   "checked": "2026-12-28"
  },
  "Auditrust Auditores": {
@@ -397,6 +409,9 @@
  "CVC Capital Partners": {
   "checked": "2026-12-26"
  },
+ "CYO Consultores y Auditores": {
+  "checked": "2026-12-28"
+ },
  "Cabify": {
   "checked": "2026-12-26",
   "kind": "greenhouse",
@@ -454,6 +469,9 @@
  },
  "Cellnex": {
   "checked": "2026-12-26"
+ },
+ "Charman Auditores": {
+  "checked": "2026-12-28"
  },
  "Cinven": {
   "checked": "2026-12-26"
@@ -742,6 +760,9 @@
  "GMV": {
   "checked": "2026-12-27"
  },
+ "GPM Auditors Associats": {
+  "checked": "2026-12-28"
+ },
  "Gabinete Técnico de Auditoría": {
   "checked": "2026-12-27"
  },
@@ -915,6 +936,9 @@
   "checked": "2026-12-26"
  },
  "Intecsa-Inarsa": {
+  "checked": "2026-12-28"
+ },
+ "Inure Audit": {
   "checked": "2026-12-28"
  },
  "Inveready": {
@@ -1320,6 +1344,9 @@
  "Plain Concepts": {
   "checked": "2026-12-27"
  },
+ "Plancontrol Auditores y Consultores": {
+  "checked": "2026-12-28"
+ },
  "Plenium Partners": {
   "checked": "2026-12-27"
  },
@@ -1713,6 +1740,9 @@
  },
  "Zendesk": {
   "checked": "2026-12-27"
+ },
+ "Zenit Auditores y Consultores": {
+  "checked": "2026-12-28"
  },
  "Zubizarreta Consulting": {
   "checked": "2026-12-28"
