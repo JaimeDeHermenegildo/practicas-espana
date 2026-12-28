@@ -107,6 +107,9 @@
  "Aldea Ventures": {
   "checked": "2026-12-27"
  },
+ "Alias Robotics": {
+  "checked": "2026-12-28"
+ },
  "AlixPartners": {
   "checked": "2026-12-26",
   "kind": "greenhouse",
@@ -201,6 +204,9 @@
  "Asabys Partners": {
   "checked": "2026-12-27"
  },
+ "Asal Consultores": {
+  "checked": "2026-12-28"
+ },
  "Asemarce Consulting": {
   "checked": "2026-12-28"
  },
@@ -208,6 +214,9 @@
   "checked": "2026-12-28"
  },
  "Asesoramiento de Ideas y Negocios": {
+  "checked": "2026-12-28"
+ },
+ "Asesoría Torrealday": {
   "checked": "2026-12-28"
  },
  "Astris Finance Iberia": {
@@ -339,6 +348,9 @@
  },
  "Babel": {
   "checked": "2026-12-27"
+ },
+ "Baguenas GM": {
+  "checked": "2026-12-28"
  },
  "Bain & Company": {
   "checked": "2026-12-26"
@@ -633,6 +645,9 @@
  "Consultores de Gestión": {
   "checked": "2026-12-28"
  },
+ "Contabilidad y Gestión del Norte": {
+  "checked": "2026-12-28"
+ },
  "Control Risks": {
   "checked": "2026-12-27"
  },
@@ -646,6 +661,9 @@
   "checked": "2026-12-27"
  },
  "Cortés y Asociados Auditores": {
+  "checked": "2026-12-28"
+ },
+ "CounterCraft": {
   "checked": "2026-12-28"
  },
  "Coverfy": {
@@ -973,6 +991,9 @@
  "Gesconsult": {
   "checked": "2026-12-27"
  },
+ "Gestoría Martí-Pierre": {
+  "checked": "2026-12-28"
+ },
  "Gesvalt": {
   "checked": "2026-12-28"
  },
@@ -1198,6 +1219,9 @@
  },
  "Ipsos": {
   "checked": "2026-12-27"
+ },
+ "Ironchip": {
+  "checked": "2026-12-28"
  },
  "Ironhack": {
   "checked": "2026-12-28"
@@ -1611,6 +1635,11 @@
  "P&A Consultants": {
   "checked": "2026-12-28"
  },
+ "PAL Robotics": {
+  "checked": "2026-12-28",
+  "kind": "smartrecruiters",
+  "slug": "palrobotics"
+ },
  "PJT Partners": {
   "checked": "2026-12-26"
  },
@@ -1775,6 +1804,9 @@
   "checked": "2026-12-28"
  },
  "Rivero Auditores": {
+  "checked": "2026-12-28"
+ },
+ "Robotnik": {
   "checked": "2026-12-28"
  },
  "RocaJunyent": {
@@ -2111,6 +2143,9 @@
  "Viewnext": {
   "checked": "2026-12-27"
  },
+ "Vila Esteve Gestoría": {
+  "checked": "2026-12-28"
+ },
  "Villalba Envid y Cía Auditores": {
   "checked": "2026-12-28"
  },
@@ -2167,6 +2202,9 @@
   "checked": "2026-12-27"
  },
  "Zenit Auditores y Consultores": {
+  "checked": "2026-12-28"
+ },
+ "Zerolynx": {
   "checked": "2026-12-28"
  },
  "Zubizarreta Consulting": {
