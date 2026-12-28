@@ -366,6 +366,9 @@
  "Capital Alianza": {
   "checked": "2026-12-27"
  },
+ "Capital Cell": {
+  "checked": "2026-12-28"
+ },
  "Capitole Consulting": {
   "checked": "2026-12-27"
  },
@@ -541,6 +544,9 @@
  "Esprinet Ibérica": {
   "checked": "2026-12-27"
  },
+ "Esteyco": {
+  "checked": "2026-12-28"
+ },
  "Estudio de Comunicación": {
   "checked": "2026-12-27"
  },
@@ -552,6 +558,9 @@
  },
  "Euro-Funding Advisory Group": {
   "checked": "2026-12-27"
+ },
+ "Euroconsult": {
+  "checked": "2026-12-28"
  },
  "FI Group": {
   "checked": "2026-12-27"
@@ -631,6 +640,9 @@
  "Gesvalt": {
   "checked": "2026-12-28"
  },
+ "Getinsa Payma": {
+  "checked": "2026-12-28"
+ },
  "Getronics": {
   "checked": "2026-12-27"
  },
@@ -704,6 +716,9 @@
  "Houlihan Lokey": {
   "checked": "2026-12-26"
  },
+ "Housers": {
+  "checked": "2026-12-28"
+ },
  "Huawei": {
   "checked": "2026-12-26"
  },
@@ -773,6 +788,9 @@
  "Inmobiliaria Colonial": {
   "checked": "2026-12-26"
  },
+ "Intecsa-Inarsa": {
+  "checked": "2026-12-28"
+ },
  "Inveready": {
   "checked": "2026-12-27"
  },
@@ -784,6 +802,9 @@
  },
  "Inycom": {
   "checked": "2026-12-27"
+ },
+ "Inypsa": {
+  "checked": "2026-12-28"
  },
  "Ipsos": {
   "checked": "2026-12-27"
@@ -816,6 +837,9 @@
  },
  "Kantar": {
   "checked": "2026-12-27"
+ },
+ "Kantox": {
+  "checked": "2026-12-28"
  },
  "Kearney": {
   "checked": "2026-12-26"
@@ -1010,6 +1034,9 @@
  "MyInvestor": {
   "checked": "2026-12-27"
  },
+ "MytripleA": {
+  "checked": "2026-12-28"
+ },
  "NERA Economic Consulting": {
   "checked": "2026-12-26"
  },
@@ -1105,6 +1132,9 @@
  "Paradigma Digital": {
   "checked": "2026-12-27"
  },
+ "Paycomet": {
+  "checked": "2026-12-28"
+ },
  "PcComponentes": {
   "checked": "2026-12-27"
  },
@@ -1151,6 +1181,9 @@
  },
  "Prodware": {
   "checked": "2026-12-27"
+ },
+ "Prointec": {
+  "checked": "2026-12-28"
  },
  "Protiviti": {
   "checked": "2026-12-27",
@@ -1253,6 +1286,11 @@
  },
  "Schroders": {
   "checked": "2026-12-27"
+ },
+ "SeQura": {
+  "checked": "2026-12-28",
+  "kind": "recruitee",
+  "slug": "sequra"
  },
  "Seaya Ventures": {
   "checked": "2026-12-27"
@@ -1377,6 +1415,9 @@
  "Tinsa": {
   "checked": "2026-12-27"
  },
+ "Titulización de Activos SGFT": {
+  "checked": "2026-12-28"
+ },
  "Torres y Carrera": {
   "checked": "2026-12-27"
  },
@@ -1418,6 +1459,9 @@
  "Unisys España": {
   "checked": "2026-12-27"
  },
+ "Urbanitae": {
+  "checked": "2026-12-28"
+ },
  "Uría Menéndez": {
   "checked": "2026-12-26"
  },
@@ -1457,6 +1501,9 @@
   "checked": "2026-12-27",
   "kind": "greenhouse",
   "slug": "webershandwick"
+ },
+ "Wecity": {
+  "checked": "2026-12-28"
  },
  "WiZink": {
   "checked": "2026-12-27"
