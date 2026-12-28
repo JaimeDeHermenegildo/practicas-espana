@@ -14,6 +14,9 @@
  "AENOR": {
   "checked": "2026-12-27"
  },
+ "AOB Global Auditoría de Cuentas": {
+  "checked": "2026-12-28"
+ },
  "AXA Seguros": {
   "checked": "2026-12-26"
  },
@@ -165,6 +168,9 @@
  "Asemco Consultores": {
   "checked": "2026-12-28"
  },
+ "Asesoramiento de Ideas y Negocios": {
+  "checked": "2026-12-28"
+ },
  "Astris Finance Iberia": {
   "checked": "2026-12-27"
  },
@@ -243,6 +249,9 @@
  },
  "BNP Paribas Real Estate": {
   "checked": "2026-12-27"
+ },
+ "BTS Professional Services": {
+  "checked": "2026-12-28"
  },
  "Babel": {
   "checked": "2026-12-27"
@@ -358,6 +367,9 @@
  "CGM Auditores": {
   "checked": "2026-12-27"
  },
+ "CIB Partners": {
+  "checked": "2026-12-28"
+ },
  "CSC Corporate Services (Spain)": {
   "checked": "2026-12-27"
  },
@@ -392,6 +404,9 @@
  },
  "Capital Alianza": {
   "checked": "2026-12-27"
+ },
+ "Capital Auditors and Consultants": {
+  "checked": "2026-12-28"
  },
  "Capital Cell": {
   "checked": "2026-12-28"
@@ -555,6 +570,9 @@
  },
  "Dunas Capital": {
   "checked": "2026-12-27"
+ },
+ "E-Reasons": {
+  "checked": "2026-12-28"
  },
  "EPAM Systems": {
   "checked": "2026-12-27"
@@ -1025,11 +1043,17 @@
   "kind": "smartrecruiters",
   "slug": "lineadirecta"
  },
+ "MAF Auditores": {
+  "checked": "2026-12-28"
+ },
  "MCH Private Equity": {
   "checked": "2026-12-27"
  },
  "MUFG": {
   "checked": "2026-12-26"
+ },
+ "Madrid Management Unlimited": {
+  "checked": "2026-12-28"
  },
  "Magallanes Value Investors": {
   "checked": "2026-12-27"
@@ -1226,6 +1250,9 @@
   "checked": "2026-12-28"
  },
  "P and L Consulting": {
+  "checked": "2026-12-28"
+ },
+ "P&A Consultants": {
   "checked": "2026-12-28"
  },
  "PJT Partners": {
@@ -1605,6 +1632,11 @@
  },
  "Ventura Garcés & López-Ibor": {
   "checked": "2026-12-27"
+ },
+ "Verum Management": {
+  "checked": "2026-12-28",
+  "kind": "smartrecruiters",
+  "slug": "verummanagement"
  },
  "Viewnext": {
   "checked": "2026-12-27"

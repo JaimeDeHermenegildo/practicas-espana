@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "updatedAt": "2026-12-28T07:20+00:00",
+ "updatedAt": "2026-12-28T08:59+00:00",
  "items": [
   {
    "uid": "SAP|adzuna|6023080430",
@@ -3858,11 +3858,11 @@
   "Banco Santander": "ERROR (HTTP 429); conservadas 0",
   "BBVA": "ERROR (HTTP 429); conservadas 4",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
-  "Citi": "2 prácticas",
+  "Citi": "ERROR (HTTP 429); conservadas 2",
   "Marsh McLennan": "ERROR (HTTP 429); conservadas 12",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
-  "JLL": "0 prácticas (portal sin verificar: funciona)",
+  "JLL": "ERROR (HTTP 429); conservadas 0",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
   "Dell Technologies": "ERROR (HTTP 422); conservadas 0",
@@ -3904,7 +3904,8 @@
   "Typeform (greenhouse)": "0 prácticas",
   "Wallapop (greenhouse)": "0 prácticas",
   "Weber Shandwick (greenhouse)": "0 prácticas",
-  "Portales descubiertos": "30 empresas con portal propio detectado",
+  "Verum Management (smartrecruiters)": "0 prácticas",
+  "Portales descubiertos": "31 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
   "Adzuna": "no tocaba en esta hora; conservadas 5"
  }
