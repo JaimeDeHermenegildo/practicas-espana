@@ -5,6 +5,9 @@
  "A&G Banca Privada": {
   "checked": "2026-12-27"
  },
+ "ABA Consultores y Auditores de Cuentas": {
+  "checked": "2026-12-28"
+ },
  "ADN & GRM Audit": {
   "checked": "2026-12-27"
  },
@@ -19,6 +22,9 @@
  },
  "AXA Seguros": {
   "checked": "2026-12-26"
+ },
+ "AYCE Auditores y Consultores": {
+  "checked": "2026-12-28"
  },
  "AZ Capital": {
   "checked": "2026-12-26"
@@ -40,6 +46,9 @@
  },
  "Accenture": {
   "checked": "2026-12-26"
+ },
+ "Activa Auditoría & Consultoría": {
+  "checked": "2026-12-28"
  },
  "Adac": {
   "checked": "2026-12-27"
@@ -193,6 +202,15 @@
  },
  "Audalia Nexia": {
   "checked": "2026-12-27"
+ },
+ "Audiconsulting": {
+  "checked": "2026-12-28"
+ },
+ "Auditores Consultores y Expertos Independientes": {
+  "checked": "2026-12-28"
+ },
+ "Auditrust Auditores": {
+  "checked": "2026-12-28"
  },
  "Audria": {
   "checked": "2026-12-27"
@@ -360,6 +378,9 @@
  },
  "CBRE": {
   "checked": "2026-12-26"
+ },
+ "CET Auditores": {
+  "checked": "2026-12-28"
  },
  "CG Capital Europe": {
   "checked": "2026-12-27"
@@ -1043,6 +1064,9 @@
   "kind": "smartrecruiters",
   "slug": "lineadirecta"
  },
+ "MACG Asesores-Auditores": {
+  "checked": "2026-12-28"
+ },
  "MAF Auditores": {
   "checked": "2026-12-28"
  },
@@ -1304,6 +1328,9 @@
  },
  "Portobello Capital": {
   "checked": "2026-12-27"
+ },
+ "Practia Auditores Mediterráneo": {
+  "checked": "2026-12-28"
  },
  "PrimeGlobal": {
   "checked": "2026-12-27"
@@ -1640,6 +1667,9 @@
  },
  "Viewnext": {
   "checked": "2026-12-27"
+ },
+ "Villalba Envid y Cía Auditores": {
+  "checked": "2026-12-28"
  },
  "Vir Audit": {
   "checked": "2026-12-27"
