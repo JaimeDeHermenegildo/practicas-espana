@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "updatedAt": "2026-12-28T14:53+00:00",
+ "updatedAt": "2026-12-28T15:48+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -103,19 +103,19 @@
    "sector": "Consultoría"
   },
   {
+   "pay": "No publicada",
+   "payText": null,
+   "start": "2027-09",
+   "first_seen": "2026-12-28",
+   "detailed": true,
+   "posted": "2026-12-28",
+   "city": "Madrid",
    "uid": "KPMG|1469472633",
    "company": "KPMG",
    "title": "Graduate Program Strategy & Value Creation - Strategy Madrid - Septiembre 2027",
    "url": "https://carreras.kpmg.es/job/Madrid-Graduate-Program-Strategy-&-Value-Creation-Strategy-Madrid-Septiembre-2027-28046/1469472633/",
-   "posted": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "pay": "No publicada",
-   "payText": null,
-   "detailed": true,
-   "city": "Madrid",
    "area": "Consultoría",
    "type": "Graduate programme",
-   "start": "2027-09",
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 6692423,
@@ -3936,7 +3936,7 @@
  },
  "report": {
   "Banco Santander": "ERROR (HTTP 429); conservadas 0",
-  "BBVA": "4 prácticas",
+  "BBVA": "ERROR (HTTP 429); conservadas 4",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
   "Citi": "ERROR (HTTP 429); conservadas 2",
   "Marsh McLennan": "ERROR (HTTP 429); conservadas 12",
