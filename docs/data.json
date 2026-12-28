@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "updatedAt": "2026-12-28T19:47+00:00",
+ "updatedAt": "2026-12-28T20:39+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -3880,7 +3880,7 @@
   "BBVA": "ERROR (HTTP 429); conservadas 4",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
   "Citi": "ERROR (HTTP 429); conservadas 2",
-  "Marsh McLennan": "ERROR (HTTP 429); conservadas 11",
+  "Marsh McLennan": "11 prácticas",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
   "JLL": "ERROR (HTTP 429); conservadas 0",
@@ -3912,6 +3912,7 @@
   "Holded (recruitee)": "0 prácticas",
   "Jobandtalent (lever)": "0 prácticas",
   "Keyrus (smartrecruiters)": "0 prácticas",
+  "Lodgify (lever)": "0 prácticas",
   "Línea Directa (smartrecruiters)": "0 prácticas",
   "NielsenIQ (smartrecruiters)": "0 prácticas",
   "Permira (greenhouse)": "0 prácticas",
@@ -3926,7 +3927,6 @@
   "Verum Management (smartrecruiters)": "0 prácticas",
   "Wallapop (greenhouse)": "0 prácticas",
   "Weber Shandwick (greenhouse)": "0 prácticas",
-  "Lodgify (lever)": "0 prácticas",
   "Portales descubiertos": "32 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
   "Adzuna": "no tocaba en esta hora; conservadas 3"
