@@ -370,6 +370,9 @@
  "Barclays": {
   "checked": "2026-12-26"
  },
+ "Bdeo": {
+  "checked": "2026-12-28"
+ },
  "Bechtle": {
   "checked": "2026-12-27"
  },
@@ -910,6 +913,9 @@
  "Generali España": {
   "checked": "2026-12-26"
  },
+ "Genially": {
+  "checked": "2026-12-28"
+ },
  "Gesaudit": {
   "checked": "2026-12-28"
  },
@@ -1008,6 +1014,9 @@
   "checked": "2026-12-26"
  },
  "Housers": {
+  "checked": "2026-12-28"
+ },
+ "Housfy": {
   "checked": "2026-12-28"
  },
  "Huawei": {
@@ -1111,6 +1120,9 @@
  },
  "Ipsos": {
   "checked": "2026-12-27"
+ },
+ "Ironhack": {
+  "checked": "2026-12-28"
  },
  "Izertis": {
   "checked": "2026-12-27"
@@ -1230,8 +1242,16 @@
  "Lillo Auditores Asociados": {
   "checked": "2026-12-28"
  },
+ "Lingokids": {
+  "checked": "2026-12-28"
+ },
  "Lleida.net": {
   "checked": "2026-12-27"
+ },
+ "Lodgify": {
+  "checked": "2026-12-28",
+  "kind": "lever",
+  "slug": "lodgify"
  },
  "Logicalis Spain": {
   "checked": "2026-12-27"
@@ -1352,6 +1372,9 @@
  "Moore Ibergrup Auditores": {
   "checked": "2026-12-27"
  },
+ "Morenilla Consultores Auditores": {
+  "checked": "2026-12-28"
+ },
  "Morera Asesores": {
   "checked": "2026-12-27"
  },
@@ -1450,6 +1473,9 @@
  "Odgers Berndtson": {
   "checked": "2026-12-27"
  },
+ "Odilo": {
+  "checked": "2026-12-28"
+ },
  "One Firm Auditores": {
   "checked": "2026-12-28"
  },
@@ -1464,6 +1490,9 @@
  },
  "Openbravo": {
   "checked": "2026-12-27"
+ },
+ "Openchip": {
+  "checked": "2026-12-28"
  },
  "Opinia Auditores": {
   "checked": "2026-12-28"
@@ -1598,6 +1627,9 @@
  "Pérez-Llorca": {
   "checked": "2026-12-26"
  },
+ "Qilimanjaro": {
+  "checked": "2026-12-28"
+ },
  "Queka Real Partners": {
   "checked": "2026-12-27"
  },
@@ -1698,6 +1730,9 @@
  "Santander Consumer Finance": {
   "checked": "2026-12-27"
  },
+ "Sateliot": {
+  "checked": "2026-12-28"
+ },
  "Savills": {
   "checked": "2026-12-26"
  },
@@ -1730,6 +1765,9 @@
  "Seiquer Auditores y Consultores": {
   "checked": "2026-12-28"
  },
+ "Semidynamics": {
+  "checked": "2026-12-28"
+ },
  "Sener": {
   "checked": "2026-12-27"
  },
@@ -1741,11 +1779,17 @@
   "kind": "smartrecruiters",
   "slug": "servicenow"
  },
+ "Sesame HR": {
+  "checked": "2026-12-28"
+ },
  "Sherpa Capital": {
   "checked": "2026-12-27"
  },
  "Sia Partners": {
   "checked": "2026-12-26"
+ },
+ "Signaturit": {
+  "checked": "2026-12-28"
  },
  "Simon-Kucher": {
   "checked": "2026-12-26"
@@ -1802,6 +1846,9 @@
   "checked": "2026-12-27"
  },
  "Syade (Servicio y Consultoría de Empresas)": {
+  "checked": "2026-12-28"
+ },
+ "Sánchez Marichal Auditores": {
   "checked": "2026-12-28"
  },
  "T-Systems Iberia": {
@@ -1935,6 +1982,9 @@
  "Vodafone España": {
   "checked": "2026-12-26"
  },
+ "Voicemod": {
+  "checked": "2026-12-28"
+ },
  "WTW (Willis Towers Watson)": {
   "checked": "2026-12-27"
  },
@@ -1956,6 +2006,9 @@
  },
  "WiZink": {
   "checked": "2026-12-27"
+ },
+ "Woffu": {
+  "checked": "2026-12-28"
  },
  "Wolters Kluwer Tax & Accounting (a3)": {
   "checked": "2026-12-27"
