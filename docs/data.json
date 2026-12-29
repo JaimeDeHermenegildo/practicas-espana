@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-29",
- "updatedAt": "2026-12-29T12:53+00:00",
+ "updatedAt": "2026-12-29T13:57+00:00",
  "items": [
   {
    "uid": "GMV|adzuna|6024071813",
@@ -2683,18 +2683,18 @@
    "sector": "Consultoría"
   },
   {
+   "pay": "No publicada",
+   "payText": null,
+   "start": "2027-01",
+   "first_seen": "2026-12-29",
+   "detailed": true,
+   "city": "Madrid",
    "uid": "EY|1436152133",
    "company": "EY",
    "title": "Prácticas IT Risk - Enero 2027",
    "url": "https://careers.ey.com/ey/job/Madrid-Pr%C3%A1cticas-IT-Risk-Enero-2027-M-28003/1436152133/",
-   "first_seen": "2026-12-29",
-   "pay": "No publicada",
-   "payText": null,
-   "detailed": true,
-   "city": "Madrid",
    "area": "Riesgos y compliance",
    "type": "Prácticas / beca",
-   "start": "2027-01",
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 9634152,
@@ -2778,16 +2778,16 @@
    "sector": "Consultoría"
   },
   {
+   "pay": "No publicada",
+   "start": "2027-01",
+   "first_seen": "2026-12-29",
+   "city": "Barcelona",
    "company": "EY",
    "title": "Prácticas Auditoría Banca/Aseguradoras - Enero 2027",
-   "city": "Barcelona",
    "url": "https://careers.ey.com/ey/job/Barcelona-Pr%C3%A1cticas-Auditor%C3%ADa-BancaAseguradoras-Enero-2027-08017/1460305633/",
    "uid": "EY|manual|https://careers.ey.com/ey/job/Barcelona-Pr%C3%A1cticas-Auditor%C3%ADa-BancaAseguradoras-Enero-2027-08017/1460305633/|Prácticas Auditoría Banca/Aseguradoras - Enero 2027",
-   "first_seen": "2026-12-29",
    "area": "Auditoría",
    "type": "Prácticas / beca",
-   "start": "2027-01",
-   "pay": "No publicada",
    "deadlineNote": "Sin fecha publicada",
    "check": "index",
    "id": 6002159,
@@ -3858,16 +3858,16 @@
  },
  "report": {
   "Banco Santander": "ERROR (HTTP 429); conservadas 0",
-  "BBVA": "ERROR (HTTP 429); conservadas 4",
+  "BBVA": "4 prácticas",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
   "Citi": "ERROR (HTTP 429); conservadas 2",
   "Marsh McLennan": "ERROR (HTTP 429); conservadas 11",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
-  "JLL": "ERROR (HTTP 429); conservadas 0",
+  "JLL": "0 prácticas (portal sin verificar: funciona)",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
-  "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
+  "Dell Technologies": "ERROR (HTTP 422); conservadas 0",
   "HP": "ERROR (HTTP 429); conservadas 7",
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
@@ -3911,6 +3911,6 @@
   "Weber Shandwick (greenhouse)": "0 prácticas",
   "Portales descubiertos": "33 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
-  "Adzuna": "2 prácticas de empresas del Excel (de 750 anuncios revisados)"
+  "Adzuna": "no tocaba en esta hora; conservadas 2"
  }
 }
