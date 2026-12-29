@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28",
- "updatedAt": "2026-12-28T23:39+00:00",
+ "updated": "2026-12-29",
+ "updatedAt": "2026-12-29T01:42+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -3866,7 +3866,7 @@
   "JLL": "ERROR (HTTP 429); conservadas 0",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
-  "Dell Technologies": "ERROR (HTTP 422); conservadas 0",
+  "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
   "HP": "ERROR (HTTP 429); conservadas 7",
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
@@ -3895,6 +3895,7 @@
   "Lodgify (lever)": "0 prácticas",
   "Línea Directa (smartrecruiters)": "0 prácticas",
   "NielsenIQ (smartrecruiters)": "0 prácticas",
+  "PAL Robotics (smartrecruiters)": "0 prácticas",
   "Permira (greenhouse)": "0 prácticas",
   "Protiviti (recruitee)": "0 prácticas",
   "Roland Berger (smartrecruiters)": "0 prácticas",
@@ -3907,7 +3908,6 @@
   "Verum Management (smartrecruiters)": "0 prácticas",
   "Wallapop (greenhouse)": "0 prácticas",
   "Weber Shandwick (greenhouse)": "0 prácticas",
-  "PAL Robotics (smartrecruiters)": "0 prácticas",
   "Portales descubiertos": "33 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
   "Adzuna": "no tocaba en esta hora; conservadas 3"

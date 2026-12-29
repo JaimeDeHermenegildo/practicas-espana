@@ -35,6 +35,9 @@
  "AT Consultores & Auditores": {
   "checked": "2026-12-28"
  },
+ "ATE Asesores de Gestión": {
+  "checked": "2026-12-29"
+ },
  "AXA Seguros": {
   "checked": "2026-12-26"
  },
@@ -633,6 +636,9 @@
  "Computacenter": {
   "checked": "2026-12-27"
  },
+ "Confianz": {
+  "checked": "2026-12-29"
+ },
  "Consejeros y Auditores": {
   "checked": "2026-12-28"
  },
@@ -695,6 +701,9 @@
  "Cushman & Wakefield": {
   "checked": "2026-12-26"
  },
+ "Cànovas 1852": {
+  "checked": "2026-12-29"
+ },
  "Círculo Auditores": {
   "checked": "2026-12-28"
  },
@@ -738,6 +747,9 @@
  },
  "Deloitte Legal": {
   "checked": "2026-12-26"
+ },
+ "Delta Asesores Tributarios y Jurídicos": {
+  "checked": "2026-12-29"
  },
  "Delta Auditores y Consultores 1984": {
   "checked": "2026-12-28"
@@ -1038,6 +1050,9 @@
  "Grant Thornton Advisory": {
   "checked": "2026-12-27"
  },
+ "Grup Carles Gestió i Projectes": {
+  "checked": "2026-12-29"
+ },
  "Grupo Atisa BPO": {
   "checked": "2026-12-27"
  },
@@ -1180,6 +1195,9 @@
  },
  "Inforges": {
   "checked": "2026-12-27"
+ },
+ "Informes y Gestiones Generales": {
+  "checked": "2026-12-29"
  },
  "Ingenia": {
   "checked": "2026-12-28"
@@ -1419,6 +1437,9 @@
  },
  "Marfeel": {
   "checked": "2026-12-28"
+ },
+ "Marosa VAT": {
+  "checked": "2026-12-29"
  },
  "Martínez-Echevarría": {
   "checked": "2026-12-27"
@@ -1794,6 +1815,9 @@
  "Renta 4 Banco": {
   "checked": "2026-12-27"
  },
+ "Ribas Álvarez Assessors i Consultors": {
+  "checked": "2026-12-29"
+ },
  "Ribé Salat Consulting": {
   "checked": "2026-12-28"
  },
@@ -1819,6 +1843,9 @@
   "checked": "2026-12-26",
   "kind": "smartrecruiters",
   "slug": "rolandberger"
+ },
+ "Rosa dels Vents Assessoria": {
+  "checked": "2026-12-29"
  },
  "Rotger Consulting": {
   "checked": "2026-12-28"
@@ -1878,6 +1905,9 @@
  },
  "Satlantis": {
   "checked": "2026-12-28"
+ },
+ "Saumoy Ribó i Baiges Assessors": {
+  "checked": "2026-12-29"
  },
  "Savills": {
   "checked": "2026-12-26"
