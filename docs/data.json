@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "updatedAt": "2026-12-30T15:48+00:00",
+ "updatedAt": "2026-12-30T16:44+00:00",
  "items": [
   {
    "uid": "Mapfre|adzuna|6025076851",
@@ -2063,26 +2063,6 @@
    "sector": "Finanzas"
   },
   {
-   "pay": "Salario publicado",
-   "payText": "€37,600",
-   "start": "2026-09",
-   "first_seen": "2026-12-16",
-   "detailed": true,
-   "posted": "2026-11-30",
-   "city": "Madrid",
-   "uid": "Citi|26996278",
-   "company": "Citi",
-   "title": "Banking, Investment Banking, Placement Analyst, Madrid - Spain 2027",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Madrid--Spain/Banking--Investment-Banking--Placement-Analyst--Madrid---Spain-2027_26996278",
-   "area": "Investment Banking",
-   "type": "Off-cycle",
-   "deadlineNote": "Sin fecha: revisión continua (rolling)",
-   "check": "portal",
-   "id": 5545511,
-   "tier": "Bulge Bracket",
-   "sector": "Finanzas"
-  },
-  {
    "company": "BNP Paribas",
    "title": "Beca OPC (Operational Permanent Control) – Nickel",
    "area": "Riesgos y compliance",
@@ -4057,14 +4037,14 @@
   "Banco Santander": "ERROR (HTTP 429); conservadas 0",
   "BBVA": "ERROR (HTTP 429); conservadas 4",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
-  "Citi": "ERROR (HTTP 429); conservadas 2",
-  "Marsh McLennan": "ERROR (HTTP 429); conservadas 11",
+  "Citi": "1 prácticas",
+  "Marsh McLennan": "11 prácticas",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
-  "JLL": "ERROR (HTTP 429); conservadas 0",
+  "JLL": "0 prácticas (portal sin verificar: funciona)",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
-  "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
+  "Dell Technologies": "ERROR (HTTP 422); conservadas 0",
   "HP": "ERROR (HTTP 429); conservadas 7",
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
