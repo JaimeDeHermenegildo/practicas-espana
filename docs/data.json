@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "updatedAt": "2026-12-30T12:51+00:00",
+ "updatedAt": "2026-12-30T13:57+00:00",
  "items": [
   {
    "uid": "Mapfre|adzuna|6025076851",
@@ -63,19 +63,19 @@
    "sector": "Consultoría"
   },
   {
+   "pay": "No publicada",
+   "payText": null,
+   "start": "2027-09",
+   "first_seen": "2026-12-30",
+   "detailed": true,
+   "posted": "2026-12-30",
+   "city": "Madrid",
    "uid": "KPMG|1469821233",
    "company": "KPMG",
    "title": "Graduate Program Madrid Financial Risk Management - Septiembre 2027",
    "url": "https://carreras.kpmg.es/job/Madrid-Graduate-Program-Madrid-Financial-Risk-Management-Septiembre-2027-28046/1469821233/",
-   "posted": "2026-12-30",
-   "first_seen": "2026-12-30",
-   "pay": "No publicada",
-   "payText": null,
-   "detailed": true,
-   "city": "Madrid",
    "area": "Riesgos y compliance",
    "type": "Graduate programme",
-   "start": "2027-09",
    "deadlineNote": "Sin fecha publicada",
    "check": "portal",
    "id": 6390910,
@@ -4064,7 +4064,7 @@
   "JLL": "ERROR (HTTP 429); conservadas 0",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
-  "Dell Technologies": "ERROR (HTTP 422); conservadas 0",
+  "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
   "HP": "ERROR (HTTP 429); conservadas 7",
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
@@ -4072,7 +4072,7 @@
   "KPMG": "64 prácticas",
   "EY": "19 prácticas",
   "Evercore": "0 prácticas",
-  "BNP Paribas": "ERROR (HTTP 403); conservadas 14",
+  "BNP Paribas": "ERROR (HTTP 403); conservadas 16",
   "AlixPartners (greenhouse)": "0 prácticas",
   "Alten Spain (smartrecruiters)": "0 prácticas",
   "Aubay (recruitee)": "0 prácticas",
@@ -4108,6 +4108,6 @@
   "Weber Shandwick (greenhouse)": "0 prácticas",
   "Portales descubiertos": "33 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
-  "Adzuna": "11 prácticas de empresas del Excel (de 750 anuncios revisados)"
+  "Adzuna": "no tocaba en esta hora; conservadas 11"
  }
 }
