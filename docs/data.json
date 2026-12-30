@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "updatedAt": "2026-12-30T18:47+00:00",
+ "updatedAt": "2026-12-30T19:49+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -4045,7 +4045,7 @@
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
   "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
-  "HP": "7 prácticas (portal sin verificar: funciona)",
+  "HP": "ERROR (HTTP 429); conservadas 7",
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
   "Lazard": "0 prácticas",
@@ -4088,6 +4088,6 @@
   "Weber Shandwick (greenhouse)": "0 prácticas",
   "Portales descubiertos": "33 empresas con portal propio detectado",
   "Añadidas a mano": "34 prácticas",
-  "Adzuna": "11 prácticas de empresas del Excel (de 750 anuncios revisados)"
+  "Adzuna": "no tocaba en esta hora; conservadas 11"
  }
 }
