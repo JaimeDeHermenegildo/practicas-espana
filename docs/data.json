@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "updatedAt": "2026-12-31T22:37+00:00",
+ "updatedAt": "2026-12-31T23:34+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -3918,10 +3918,10 @@
   "BBVA": "ERROR (HTTP 429); conservadas 4",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
   "Citi": "1 prácticas",
-  "Marsh McLennan": "ERROR (HTTP 429); conservadas 10",
+  "Marsh McLennan": "10 prácticas",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
-  "JLL": "0 prácticas (portal sin verificar: funciona)",
+  "JLL": "ERROR (HTTP 429); conservadas 0",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
   "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
@@ -3929,8 +3929,8 @@
   "J.P. Morgan": "0 prácticas",
   "Goldman Sachs": "2 prácticas",
   "Lazard": "0 prácticas",
-  "KPMG": "63 prácticas",
-  "EY": "19 prácticas",
+  "KPMG": "ERROR (ConnectTimeout); conservadas 64",
+  "EY": "ERROR (ConnectTimeout); conservadas 24",
   "Evercore": "0 prácticas",
   "BNP Paribas": "ERROR (HTTP 403); conservadas 16",
   "AlixPartners (greenhouse)": "0 prácticas",
