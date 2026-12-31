@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "updatedAt": "2026-12-31T10:48+00:00",
+ "updatedAt": "2026-12-31T11:43+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -4037,8 +4037,8 @@
   "Banco Santander": "ERROR (HTTP 429); conservadas 0",
   "BBVA": "ERROR (HTTP 429); conservadas 4",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
-  "Citi": "1 prácticas",
-  "Marsh McLennan": "11 prácticas",
+  "Citi": "ERROR (HTTP 429); conservadas 1",
+  "Marsh McLennan": "ERROR (HTTP 429); conservadas 11",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
   "JLL": "0 prácticas (portal sin verificar: funciona)",
