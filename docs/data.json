@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-01",
- "updatedAt": "2027-01-01T08:50+00:00",
+ "updatedAt": "2027-01-01T09:48+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -1426,7 +1426,7 @@
    "start": "2026-12",
    "first_seen": "2026-12-16",
    "detailed": true,
-   "posted": "2026-12-15",
+   "posted": "2026-12-14",
    "city": "Madrid",
    "uid": "Citi|26994570",
    "company": "Citi",
@@ -3954,11 +3954,11 @@
   "Banco Santander": "ERROR (HTTP 429); conservadas 0",
   "BBVA": "ERROR (HTTP 429); conservadas 4",
   "Deutsche Bank": "ERROR (HTTP 429); conservadas 2",
-  "Citi": "ERROR (HTTP 429); conservadas 1",
+  "Citi": "1 prácticas",
   "Marsh McLennan": "ERROR (HTTP 429); conservadas 10",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
-  "JLL": "0 prácticas (portal sin verificar: funciona)",
+  "JLL": "ERROR (HTTP 429); conservadas 0",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
   "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
