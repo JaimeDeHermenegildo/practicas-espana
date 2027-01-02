@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "updatedAt": "2027-01-02T13:44+00:00",
+ "updatedAt": "2027-01-02T14:34+00:00",
  "items": [
   {
    "pay": "No publicada",
@@ -4330,7 +4330,7 @@
   "Marsh McLennan": "ERROR (HTTP 429); conservadas 10",
   "BlackRock": "ERROR (HTTP 429); conservadas 0",
   "Blackstone": "ERROR (HTTP 429); conservadas 0",
-  "JLL": "0 prácticas (portal sin verificar: funciona)",
+  "JLL": "ERROR (HTTP 429); conservadas 0",
   "ING": "ERROR (HTTP 429); conservadas 0",
   "Salesforce": "0 prácticas (portal sin verificar: funciona)",
   "Dell Technologies": "ERROR (HTTP 429); conservadas 0",
